@@ -180,3 +180,5 @@ Base del análisis de impacto: componente ↔ páginas. **Mantener al día en ca
 2026-11-27: por revisión humana, Ciencias Religiosas recupera la misma escala del H1 que Psicología (sin reducción local); nombre largo permite tres renglones sin preposición huérfana. Tags exactos: 11 cuatrimestres, En línea, Clases en Vivo. Ajuste solo local.
 - 2026-12-01: Estudia con nosotros, instancia ecn-visit2-card--solid con naranja del token existente y retrato de Leonel en cabecera; título/subtítulo separados, reserva de altura del título previo para mantener tamaño. Sin cambios a tarjetas compartidas ni a la tarjeta Tour.
 - 2026-12-01: ecn-visit2-card--solid prueba Leonel transparente, título negro, texto oscuro y CTA blanco/morado; solo instancia de Estudia con nosotros. Medidas y contenidos conservados; sin modificaciones globales.
+
+2026-12-01: Revalidación y equivalencia incorpora CTA Contacta a un asesor al final de Tu proceso, naranja con letras blancas y destino contacto.html ya utilizado en la página. Patrón btn-orange existente, estilos de separación/alineación exclusivos de pagina-revalidacion. Solo local, sin capturas.

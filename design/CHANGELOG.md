@@ -1771,3 +1771,5 @@ mover Psicología sin revisarla; quedan propuestos para promoción al componente
 2026-12-01: usuaria aprueba commit, merge y push del título de Ciencias Religiosas con la escala de Psicología y los tags 11 cuatrimestres, En línea y Clases en Vivo. Se integran las páginas nuevas de origin/main sin cambiar pendientes del cliente.
 
 2026-12-01: usuaria aprueba commit, merge y push. Versión final: Tour blanco con botón naranja/texto blanco; Cita lila suave, título negro, modalidad marfil/morado, párrafo carbón y botón transparente con borde morado; Leonel con brazos cruzados y manos naranjas, PNG transparente sobre recuadro marfil sin halo. Solo títulos alineados; tamaños y destinos conservados. Las pruebas intermedias de fondo naranja, halo y retratos previos quedan superadas.
+
+2026-12-01: usuaria aprueba commit, merge y push del CTA Contacta a un asesor al final de Tu proceso en Revalidación y equivalencia. Botón naranja con texto blanco hacia contacto.html, sin otros cambios de contenido o componentes compartidos.

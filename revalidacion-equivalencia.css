@@ -453,3 +453,14 @@
     padding-right: var(--space-4);
   }
 }
+.pagina-revalidacion .rev-proceso-action {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-10);
+}
+.pagina-revalidacion .rev-proceso-action .btn {
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
+  color: var(--color-text-invert);
+}
