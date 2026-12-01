@@ -1305,3 +1305,88 @@
   grid-column:1 / -1;
   grid-row:3;
 }
+
+/* Tour principal y cita secundaria: misma composición, distinto peso de color. */
+.ecn-page .ecn-visit2-card--solid {
+  background: color-mix(in srgb, var(--surface-accent-light) 35%, var(--surface));
+}
+.ecn-page .ecn-visit2-card:not(.ecn-visit2-card--solid) .ecn-visit2-action .btn {
+  background: var(--color-brand-primary);
+  color: var(--color-text-invert);
+  border-color: var(--color-brand-primary);
+}
+.ecn-page .ecn-visit2-card:not(.ecn-visit2-card--solid) .ecn-visit2-action .btn:hover,
+.ecn-page .ecn-visit2-card:not(.ecn-visit2-card--solid) .ecn-visit2-action .btn:focus-visible {
+  background: color-mix(in srgb, var(--color-brand-primary) 90%, var(--surface));
+  color: var(--color-text-invert);
+  border-color: var(--color-brand-primary);
+}
+.ecn-page .ecn-visit2-header--advisor {
+  padding: var(--space-8) var(--space-8) 0;
+  box-sizing: border-box;
+  background: transparent;
+  display: block;
+}
+.ecn-page .ecn-visit2-header--advisor img {
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--surface) 95%, var(--color-brand-primary));
+  object-fit: contain;
+  object-position: center;
+}
+.ecn-page .ecn-visit2-title-slot {
+  position: relative;
+  font-family: var(--font-heading);
+  font-weight: var(--weight-bold);
+  font-size: clamp(var(--heading-4-size), 2.4vw, var(--lead-size));
+  line-height: 1.18;
+}
+/* Reserva exactamente el espacio del encabezado previo, sin crecer la tarjeta. */
+.ecn-page .ecn-visit2-title-slot::before {
+  content: attr(data-size-reference);
+  display: block;
+  visibility: hidden;
+  overflow-wrap: break-word;
+}
+.ecn-page .ecn-visit2-title-copy {
+  position: absolute;
+  inset: auto 0 calc(var(--space-1) * -1);
+}
+.ecn-page .ecn-visit2-modality {
+  display: table;
+  width: fit-content;
+  max-width: 100%;
+  margin: var(--space-1) 0 0;
+  padding: calc(var(--space-1) / 2) var(--space-3);
+  border-radius: var(--radius-button);
+  background: color-mix(in srgb, var(--surface) 95%, var(--color-brand-primary));
+  font-family: var(--font-body);
+  font-weight: var(--weight-semibold);
+  font-size: var(--eyebrow-size);
+  line-height: var(--lh-heading);
+  color: var(--surface-accent);
+}
+
+.ecn-page .ecn-visit2-card--solid .ecn-visit2-body > p {
+  color: color-mix(in srgb, var(--color-text) 85%, var(--surface));
+}
+.ecn-page .ecn-visit2-card--solid .ecn-visit2-body h3 {
+  color: var(--color-text);
+}
+.ecn-page .ecn-visit2-card--solid .ecn-visit2-action .btn {
+  background: transparent;
+  color: var(--surface-accent);
+  border-color: var(--surface-accent);
+}
+.ecn-page .ecn-visit2-card--solid .ecn-visit2-action .btn:hover,
+.ecn-page .ecn-visit2-card--solid .ecn-visit2-action .btn:focus-visible {
+  background: color-mix(in srgb, var(--surface-accent) 8%, transparent);
+  color: var(--surface-accent);
+  border-color: var(--surface-accent);
+}
+
+/* Solo los títulos comparten origen; modalidad y párrafo continúan debajo. */
+@media (min-width: 861px) {
+  .ecn-page .ecn-visit2-title-copy {
+    inset: 0 0 auto;
+  }
+}

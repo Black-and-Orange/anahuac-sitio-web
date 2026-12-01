@@ -895,3 +895,30 @@ Carrusel limitado a: Quirófano; Laboratorio de fisiología; Proteómica y genó
 2026-11-27: por revisión humana, Ciencias Religiosas recupera la misma escala del H1 que Psicología (sin reducción local); nombre largo permite tres renglones sin preposición huérfana. Tags exactos: 11 cuatrimestres, En línea, Clases en Vivo. Ajuste solo local.
 
 2026-12-01: usuaria aprueba commit, merge y push del título de Ciencias Religiosas con la escala de Psicología y los tags 11 cuatrimestres, En línea y Clases en Vivo. Se integran las páginas nuevas de origin/main sin cambiar pendientes del cliente.
+## 2026-12-01 · Cita con asesor en Estudia con nosotros
+
+- Revisión local solicitada: tarjeta naranja #ff5900, Leonel, título Cita con un asesor y subtítulo gris Presencial o Virtual. Sin acciones adicionales. Párrafo y botón conservados literalmente.
+- Mismas dimensiones anteriores verificadas en seis anchos de320 a1440px. Se reutiliza Leonel del formulario de Oferta Académica, sin generar ni editar imágenes. Sin capturas ni publicación. Detalle en specs/estudia-con-nosotros.md.
+
+2026-12-01: revisión de usuaria: manos y dedos de Leonel en naranja, igual que sus brazos. Variante corregida mediante herramienta integrada en assets/leonel-asesor-brazos-cruzados-naranja.png, sin cambiar pose, encuadre ni dimensiones. Prompt: cambiar únicamente manos/dedos beige a naranja del pelaje; conservar hocico beige, rostro, camiseta, brazos cruzados, fondo y composición. Ajuste local.
+## 2026-12-01 · Cita: prueba transparente
+
+- Usuaria autoriza Leonel sin fondo, título negro, textos oscuros y botón blanco/morado. Se integra assets/leonel-asesor-transparente.png (herramienta integrada, manos naranjas) con contain; tarjetas conservan dimensiones exactas en seis anchos. Sin capturas ni publicación. Fondo naranja #ff5900 intacto. Alternativa si pierde contraste: halo marfil detrás del personaje.
+
+2026-12-01: usuaria solicita prueba local de halo marfil suave detrás de Leonel, manteniendo naranja y dimensiones. Gradiente radial con tokens existentes aplicado detrás del PNG transparente, sin modificar imagen ni tipografía. Nueva propuesta de jerarquía tipográfica pendiente de elección. Sin capturas ni publicación.
+
+2026-12-01: usuaria aprueba jerarquía local: modalidad en etiqueta marfil con texto morado, título negro y párrafo gris carbón. Botón blanco/morado y medidas conservados. Halo permanece como prueba, pendiente de decisión de usuaria. Sin capturas ni publicación.
+
+2026-12-01: usuaria solicita retirar halo detrás de Leonel; fondo de imagen transparente, etiqueta marfil, botón y dimensiones intactos. Sin cambios al naranja #ff5900 de la tarjeta. Ajuste local, sin capturas ni publicación.
+
+2026-12-01: usuaria solicita probar fondo marfil plano únicamente detrás de Leonel, con esquinas redondeadas. Se aplica la misma mezcla marfil de la etiqueta al recuadro de imagen; naranja, etiqueta, botón y dimensiones conservados. Sin capturas ni publicación.
+
+2026-12-01: usuaria solicita alinear títulos y comienzo de párrafos de Tour/Cita manteniendo dimensiones y botones, sin cambiar colores. En escritorio se ubica la etiqueta de modalidad encima del título y se ajusta el espacio del párrafo compensando su altura. Ambos títulos, párrafos y botones alineados; medidas anteriores intactas en seis anchos; composición móvil conservada. Sin capturas ni publicación.
+
+2026-12-01: corrección de usuaria: alinear únicamente títulos. Modalidad regresa debajo del título y párrafo debajo de modalidad, sin compensación para emparejar párrafos. Colores, botones y dimensiones intactos. Reemplaza la alineación previa de párrafos. Solo local, sin capturas.
+
+2026-12-01: usuaria aprueba combinación local: Tour conserva fondo blanco y usa botón naranja con texto negro; Cita vuelve a lila suave (mezcla35% surface-accent-light y surface), botón transparente con texto/borde morado. Leonel, recuadro y etiqueta marfil, títulos alineados, textos, destinos y dimensiones conservados. Estados hover/foco coherentes, sin cambios globales. Sin capturas ni publicación. Sustituye el fondo naranja de la tarjeta y el botón blanco de cita de las pruebas anteriores.
+
+2026-12-01: usuaria solicita letras blancas en botón naranja del Tour, incluidos hover y foco. Solo local; demás colores, tamaños y alineación conservados.
+
+2026-12-01: usuaria aprueba commit, merge y push. Versión final: Tour blanco con botón naranja/texto blanco; Cita lila suave, título negro, modalidad marfil/morado, párrafo carbón y botón transparente con borde morado; Leonel con brazos cruzados y manos naranjas, PNG transparente sobre recuadro marfil sin halo. Solo títulos alineados; tamaños y destinos conservados. Las pruebas intermedias de fondo naranja, halo y retratos previos quedan superadas.
