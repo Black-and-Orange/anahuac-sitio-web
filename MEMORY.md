@@ -891,3 +891,7 @@ Carrusel limitado a: Quirófano; Laboratorio de fisiología; Proteómica y genó
 - Enlaces locales disponibles conectados; privacidad enlaza al directorio institucional consultado desde la página oficial. No se incorporan precios, contactos ni datos nuevos de la referencia. Especificación: specs/licenciatura-ciencias-religiosas.md.
 
 - 2026-11-27: usuaria autoriza publicar los ajustes revisados de Ciencias Religiosas. Integrar origin/main con área-ejecutivas y conservar su enlace; datos e imágenes pendientes permanecen para cliente.
+
+2026-11-27: por revisión humana, Ciencias Religiosas recupera la misma escala del H1 que Psicología (sin reducción local); nombre largo permite tres renglones sin preposición huérfana. Tags exactos: 11 cuatrimestres, En línea, Clases en Vivo. Ajuste solo local.
+
+2026-12-01: usuaria aprueba commit, merge y push del título de Ciencias Religiosas con la escala de Psicología y los tags 11 cuatrimestres, En línea y Clases en Vivo. Se integran las páginas nuevas de origin/main sin cambiar pendientes del cliente.

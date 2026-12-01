@@ -1767,3 +1767,5 @@ mover Psicología sin revisarla; quedan propuestos para promoción al componente
 - Corrige enlaces de privacidad y proceso de admisión. Validación responsive sin desbordamientos; revisión humana aprobada y publicación autorizada.
 
 2026-11-27: Usuaria autoriza commit, merge y push de Educación como página en revisión. Se conservan pendientes explícitos de testimonios, claustro, convenios, campus e integración del formulario; no se presentan como información confirmada. Se incorpora al índice con En revisión.
+
+2026-12-01: usuaria aprueba commit, merge y push del título de Ciencias Religiosas con la escala de Psicología y los tags 11 cuatrimestres, En línea y Clases en Vivo. Se integran las páginas nuevas de origin/main sin cambiar pendientes del cliente.

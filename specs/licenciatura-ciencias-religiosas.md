@@ -30,3 +30,7 @@ RVOE/documento; conexión y destinatario del formulario; periodo de ingreso; des
 27nov2026: título compacto del molde de Educación tras detectar tres renglones en320 y1181px. Barrido final de32 anchos sin huérfanas ni desbordamientos, botones en paralelo y tres tarjetas en una fila por encima de600px. Ocho FAQ y FAQPage idénticos; interacción del acordeón correcta; formulario desactivado, recursos locales presentes y sin errores JavaScript. npm run validate y git diff --check correctos. Sin capturas. Sin publicación.
 
 27nov2026: usuaria aprueba la revisión y solicita commit, merge y push. Se integra el área de Ejecutivas actualizada y su enlace. Se conservan los pendientes explícitos del cliente.
+
+2026-11-27: por revisión humana, Ciencias Religiosas recupera la misma escala del H1 que Psicología (sin reducción local); nombre largo permite tres renglones sin preposición huérfana. Tags exactos: 11 cuatrimestres, En línea, Clases en Vivo. Ajuste solo local.
+
+2026-12-01: usuaria aprueba commit, merge y push del título de Ciencias Religiosas con la escala de Psicología y los tags 11 cuatrimestres, En línea y Clases en Vivo. Se integran las páginas nuevas de origin/main sin cambiar pendientes del cliente.

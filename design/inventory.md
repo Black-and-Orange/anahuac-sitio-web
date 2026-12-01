@@ -176,3 +176,5 @@ Base del análisis de impacto: componente ↔ páginas. **Mantener al día en ca
 
 - 2026-11-26: Educación incorpora experience/experience-card y lic-form/solicita con estructura del molde; formulario desactivado en propuesta local.
 - 2026-11-27: Ciencias Religiosas reutiliza la composición aprobada en Educación: hero compacto/botones paralelos, pasos-grid de tres tarjetas, lic-faq con ocho preguntas, experience con contenido a distancia, lic-form desactivado y etiqueta RVOE pendiente. Ajustes exclusivos de pagina-religiosas, sin cambios a componentes globales ni imágenes.
+
+2026-11-27: por revisión humana, Ciencias Religiosas recupera la misma escala del H1 que Psicología (sin reducción local); nombre largo permite tres renglones sin preposición huérfana. Tags exactos: 11 cuatrimestres, En línea, Clases en Vivo. Ajuste solo local.
