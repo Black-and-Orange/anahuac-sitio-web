@@ -926,3 +926,7 @@ Carrusel limitado a: Quirófano; Laboratorio de fisiología; Proteómica y genó
 2026-12-01: Revalidación y equivalencia incorpora CTA Contacta a un asesor al final de Tu proceso, naranja con letras blancas y destino contacto.html ya utilizado en la página. Patrón btn-orange existente, estilos de separación/alineación exclusivos de pagina-revalidacion. Solo local, sin capturas.
 
 2026-12-01: usuaria aprueba commit, merge y push del CTA Contacta a un asesor al final de Tu proceso en Revalidación y equivalencia. Botón naranja con texto blanco hacia contacto.html, sin otros cambios de contenido o componentes compartidos.
+
+2026-12-02: usuaria pide acortar introducción de afinidad. Nuevo texto: Estudia teología, Sagrada Escritura y filosofía para vivir tu fe y compartirla. Esta carrera es para ti si te reconoces en lo siguiente. Se retiran repeticiones de universidad, modalidad, duración y RVOE, conservadas en otras secciones. Solo local.
+
+2026-12-02: usuaria aprueba commit, merge y push del párrafo breve de afinidad en Ciencias Religiosas. Sin cambios de diseño ni datos restantes.

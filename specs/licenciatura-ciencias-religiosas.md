@@ -34,3 +34,7 @@ RVOE/documento; conexión y destinatario del formulario; periodo de ingreso; des
 2026-11-27: por revisión humana, Ciencias Religiosas recupera la misma escala del H1 que Psicología (sin reducción local); nombre largo permite tres renglones sin preposición huérfana. Tags exactos: 11 cuatrimestres, En línea, Clases en Vivo. Ajuste solo local.
 
 2026-12-01: usuaria aprueba commit, merge y push del título de Ciencias Religiosas con la escala de Psicología y los tags 11 cuatrimestres, En línea y Clases en Vivo. Se integran las páginas nuevas de origin/main sin cambiar pendientes del cliente.
+
+2026-12-02: usuaria pide acortar introducción de afinidad. Nuevo texto: Estudia teología, Sagrada Escritura y filosofía para vivir tu fe y compartirla. Esta carrera es para ti si te reconoces en lo siguiente. Se retiran repeticiones de universidad, modalidad, duración y RVOE, conservadas en otras secciones. Solo local.
+
+2026-12-02: usuaria aprueba commit, merge y push del párrafo breve de afinidad en Ciencias Religiosas. Sin cambios de diseño ni datos restantes.
