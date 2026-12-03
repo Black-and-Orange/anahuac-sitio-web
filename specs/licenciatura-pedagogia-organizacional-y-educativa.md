@@ -1,7 +1,7 @@
 # Licenciatura en Pedagogía Organizacional y Educativa · ficha de página
 
 - Archivo: `licenciatura-pedagogia-organizacional-y-educativa.html` + `licenciatura-pedagogia-organizacional-y-educativa.css`; imágenes en `assets/pedagogia-organizacional-y-educativa/`.
-- Molde: `psicologia.html` (misma área, Ciencias Sociales y Derecho), por la misma vía que Derecho y Relaciones Internacionales. Mismos módulos, mismo orden, mismo diseño; `psicologia.html` no se tocó. La hoja propia solo trae: «Lo que sabrás hacer» bajo el perfil, showcase de Instalaciones (en Psicología vive en `psicologia-anim.css`) y tarjetas de internacionalización sin logotipo. El plan tiene 8 semestres, la rejilla por defecto.
+- Molde: `psicologia.html` (misma área, Ciencias Sociales y Derecho), por la misma vía que Derecho y Relaciones Internacionales. Mismos módulos, mismo orden, mismo diseño; `psicologia.html` no se tocó. La hoja propia solo trae: «Lo que sabrás hacer» bajo el perfil, y showcase de Instalaciones (en Psicología vive en `psicologia-anim.css`). El plan tiene 8 semestres, la rejilla por defecto.
 - H1 con `data-max-lines="3"` (como Ciencias Religiosas): bajo 400 px cae en «Licenciatura en / Pedagogía Organizacional / y Educativa», sin huérfana. `check:titulos` pasa en 32 anchuras.
 - Estado: en revisión (prototipo, `noindex,nofollow`). Creada el 3-dic-2026 (MARA-307, sigue a MARA-299).
 
@@ -20,11 +20,17 @@
 | Perfil | Folleto pp. 19-20 en segunda persona. 393 créditos (Profesional 297 + Anáhuac 54 + Interdisciplinario 42). |
 | Plan | Folleto p. 21 igual a la página oficial: 8 semestres (42, 45, 54, 51, 54, 45, 51, 51 créditos). Cuatro electivas profesionales = Minor. |
 | Campo laboral | Folleto p. 20 en 6 ámbitos; dirección escolar y emprendimiento: entrevista. La intro responde «¿solo podré ser maestro?». |
-| Internacional | Folleto p. 22 y entrevista. Sin doble titulación ni cifra de convenios. |
+| Franja morada | Al cierre de Campo laboral, componente `.campo-band--cta-lateral` (como Ingeniería Industrial para la Dirección), a pedido de la clienta el 3-dic-2026 en lugar del módulo de doble titulación. CIEES y prácticas (folleto), intercambios (entrevista). |
 | Instalaciones | Campus Norte. Fotos del folleto. |
 | Historias | Iolanda Orozco con liga a su video (Egresados destacados de la página oficial). Resto pendiente. |
 | Colaboradores | Folleto p. 5: profesorado y sectores con convenio. Sin nombres de instituciones ni logotipos. |
 | FAQ | 10 preguntas con su FAQPage; mismo texto en acordeón y marcado. Incluye «¿Qué hace un pedagogo…?» por la búsqueda «qué hace un pedagogo» (revisión SEO del 24-nov-2026). |
+
+## Cambios de la clienta (3-dic-2026)
+
+- Texto bajo el H2 de «¿Es para ti?» más corto: «Aprende a diseñar, dirigir y evaluar proyectos educativos en escuelas, empresas y organizaciones.»
+- El módulo de doble titulación se cambia por la franja morada con CTA lateral, porque esta licenciatura no tiene dobles titulaciones.
+- Intro de «¿Con quién te formas?» más corta.
 
 ## Lo que no se usó
 
