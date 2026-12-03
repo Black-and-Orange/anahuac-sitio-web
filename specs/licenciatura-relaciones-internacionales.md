@@ -19,7 +19,7 @@
 | Perfil | Folleto pp. 7-8 en segunda persona. 378 créditos (Profesional 282 + Anáhuac 54 + Interdisciplinario 42). |
 | Plan | Folleto p. 9 igual a la página oficial: 8 semestres (36, 42, 54, 48, 51, 51, 48, 48 créditos). |
 | Campo laboral | Folleto p. 8 en 6 ámbitos; la intro responde la objeción «solo puedo ser embajador» (entrevista). |
-| Internacional | Folleto p. 10 y entrevista. Sin cifra de convenios (ver abajo). |
+| Internacional | Banda de cierre `.campo-band--cta-lateral` (la de Ingeniería Industrial para la Dirección), por revisión de María Paula del 03-dic-2026: el módulo de doble titulación no se adapta sin el doble grado con Essex confirmado. Texto con datos ya sustentados en la página (idiomas, modelo de Naciones Unidas, prácticas, intercambio). Sin cifra de convenios. |
 | Instalaciones | Bicampus (folleto p. 3). Fotos del folleto. |
 | Historias | Guillermo Zamora con su cargo, tal como lo publica la página oficial, y liga a su historia. Resto pendiente. |
 | Colaboradores | Intro de la entrevista y folleto p. 5. Logos con la variante «logotipo pendiente». |
@@ -47,3 +47,7 @@
 7. URL pública del RVOE.
 8. Formulario sin conexión a HubSpot.
 9. Ruta de navegación al área: queda como en Psicología hasta que exista la página del área.
+
+## Cambios por revisión
+
+- 03-dic-2026 (María Paula, MARA-305): la sección de internacionalización pasa a banda de cierre; el párrafo de «¿Con quién te formas?» se reduce a una oración (las asociaciones ya aparecen en el bloque «Vinculación y membresías»).
