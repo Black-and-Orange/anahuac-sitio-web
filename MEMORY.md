@@ -930,3 +930,5 @@ Carrusel limitado a: Quirófano; Laboratorio de fisiología; Proteómica y genó
 2026-12-02: usuaria pide acortar introducción de afinidad. Nuevo texto: Estudia teología, Sagrada Escritura y filosofía para vivir tu fe y compartirla. Esta carrera es para ti si te reconoces en lo siguiente. Se retiran repeticiones de universidad, modalidad, duración y RVOE, conservadas en otras secciones. Solo local.
 
 2026-12-02: usuaria aprueba commit, merge y push del párrafo breve de afinidad en Ciencias Religiosas. Sin cambios de diseño ni datos restantes.
+
+2026-12-03: Derecho (MARA-303) nace como licenciatura-derecho.html sobre el molde de Psicología. Fuentes: folleto de la Facultad, entrevista, plan de comunicación y, solo como datos, el documento de cambios de la Facultad (la clienta pidió no tomar sus propuestas de PDF, costos ni flujo). Sin retratos de relleno para personas reales: silueta neutra (assets/derecho/docente-pendiente.svg). IE University fuera por estar en competencia. Detalle y pendientes en specs/licenciatura-derecho.md.
