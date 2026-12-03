@@ -1,0 +1,54 @@
+/* =============================================================================
+   LICENCIATURA EN PEDAGOGÍA ORGANIZACIONAL Y EDUCATIVA — hoja de página
+
+   Esta hoja NO define componentes. El molde entero vive en psicologia.css (la
+   página es copia de psicologia.html, de la misma área, por la misma vía que
+   Derecho y Relaciones Internacionales) y el `<body>` lleva `pagina-carrera`,
+   así que hereda las correcciones del molde. Aquí solo están las desviaciones
+   que impone el contenido, con el alcance
+   `.pagina-pedagogia-organizacional-y-educativa`:
+
+     a) la lista «Lo que sabrás hacer» dentro de la tarjeta de perfil de egreso,
+     b) Instalaciones en dos fotos grandes lado a lado: en Psicología esa regla
+        vive en psicologia-anim.css con el alcance `.pagina-psicologia`, que esta
+        página no carga; se copia tal cual (igual que en Relaciones
+        Internacionales),
+     c) las tarjetas de internacionalización no llevan logotipo ni país: el
+        texto ocupa la tarjeta.
+
+   El plan tiene 8 semestres, que es la rejilla por defecto del molde.
+   Si alguna regla se repitiera en otra carrera, su sitio pasaría a ser el
+   componente en psicologia.css.
+   ========================================================================== */
+
+/* a) «Lo que sabrás hacer» bajo el perfil */
+.pagina-pedagogia-organizacional-y-educativa .pe-fortalezas-label {
+  margin: 24px 0 12px;
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+/* b) Instalaciones: showcase de 2 fotos (copia de psicologia-anim.css) */
+.pagina-pedagogia-organizacional-y-educativa .lic-inst-showcase {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.pagina-pedagogia-organizacional-y-educativa .lic-inst-showcase .lic-inst-foto {
+  aspect-ratio: 16 / 10;
+}
+
+@media (max-width: 760px) {
+  .pagina-pedagogia-organizacional-y-educativa .lic-inst-showcase {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* c) Tarjetas de internacionalización sin cabecera de logotipo */
+.pagina-pedagogia-organizacional-y-educativa .dt-card {
+  justify-content: space-between;
+}
