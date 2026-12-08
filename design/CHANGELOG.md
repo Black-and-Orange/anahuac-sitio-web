@@ -1773,3 +1773,5 @@ mover Psicología sin revisarla; quedan propuestos para promoción al componente
 2026-12-01: usuaria aprueba commit, merge y push. Versión final: Tour blanco con botón naranja/texto blanco; Cita lila suave, título negro, modalidad marfil/morado, párrafo carbón y botón transparente con borde morado; Leonel con brazos cruzados y manos naranjas, PNG transparente sobre recuadro marfil sin halo. Solo títulos alineados; tamaños y destinos conservados. Las pruebas intermedias de fondo naranja, halo y retratos previos quedan superadas.
 
 2026-12-01: usuaria aprueba commit, merge y push del CTA Contacta a un asesor al final de Tu proceso en Revalidación y equivalencia. Botón naranja con texto blanco hacia contacto.html, sin otros cambios de contenido o componentes compartidos.
+
+2026-12-08: usuaria aprueba commit, merge y push del índice sincronizado con columna Aprobado del Excel.60 páginas:12 autorizadas,39 en revisión,4 pendientes cliente,2 sin respuesta,2 en ajustes y1 por aprobar final. Educación, Ciencias Religiosas y Administración de Negocios En revisión coordinador. Costos y becas excluida.

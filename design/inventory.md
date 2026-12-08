@@ -182,3 +182,5 @@ Base del análisis de impacto: componente ↔ páginas. **Mantener al día en ca
 - 2026-12-01: ecn-visit2-card--solid prueba Leonel transparente, título negro, texto oscuro y CTA blanco/morado; solo instancia de Estudia con nosotros. Medidas y contenidos conservados; sin modificaciones globales.
 
 2026-12-01: Revalidación y equivalencia incorpora CTA Contacta a un asesor al final de Tu proceso, naranja con letras blancas y destino contacto.html ya utilizado en la página. Patrón btn-orange existente, estilos de separación/alineación exclusivos de pagina-revalidacion. Solo local, sin capturas.
+
+2026-12-08: índice sincronizado con columna Aprobado del Excel,60 páginas:12 autorizadas,39 en revisión,4 pendientes cliente,2 sin respuesta,2 en ajustes y1 por aprobar final. Educación, Ciencias Religiosas y Administración de Negocios pasan a En revisión coordinador por indicación de usuaria; reflejado también en Excel E59:E61. Costos y becas sigue excluida. Índice local pendiente de publicación.
