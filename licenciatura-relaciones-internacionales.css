@@ -31,6 +31,19 @@
   text-decoration: underline;
 }
 
+/* b) Fortalezas del egresado en celular: chips compactos para que la
+   tarjeta no se alargue ni deje huecos (pedido de María Paula, 08-dic-2026) */
+@media (max-width: 600px) {
+  .pagina-relaciones-internacionales .ri-fortalezas-chips {
+    gap: 8px;
+  }
+  .pagina-relaciones-internacionales .ri-fortalezas-chips .lic-chip {
+    padding: 6px 12px;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+}
+
 /* c) Instalaciones: showcase de 2 fotos (copia de psicologia-anim.css) */
 .pagina-relaciones-internacionales .lic-inst-showcase {
   display: grid;
