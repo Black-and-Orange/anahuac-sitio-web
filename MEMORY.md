@@ -944,3 +944,17 @@ Carrusel limitado a: Quirófano; Laboratorio de fisiología; Proteómica y genó
 2026-12-08: índice sincronizado con columna Aprobado del Excel,60 páginas:12 autorizadas,39 en revisión,4 pendientes cliente,2 sin respuesta,2 en ajustes y1 por aprobar final. Educación, Ciencias Religiosas y Administración de Negocios pasan a En revisión coordinador por indicación de usuaria; reflejado también en Excel E59:E61. Costos y becas sigue excluida. Índice local pendiente de publicación.
 
 2026-12-08: usuaria aprueba commit, merge y push del índice sincronizado con columna Aprobado del Excel.60 páginas:12 autorizadas,39 en revisión,4 pendientes cliente,2 sin respuesta,2 en ajustes y1 por aprobar final. Educación, Ciencias Religiosas y Administración de Negocios En revisión coordinador. Costos y becas excluida.
+
+2026-12-08: por comentarios de usuaria, introducción de Revalidación y equivalencia aclara admisión previa como requisito y reconocimiento de materias sujeto a revisión/aprobación del departamento. Se sustituye la promesa de validar estudios por posibilidad de solicitar el trámite, sin nota al pie que oculte la condición. Ajuste solo local.
+
+2026-12-08: se compacta la introducción por revisión de usuaria: admisión previa y aprobación del departamento permanecen explícitas en33 palabras, sin reducir tipografía ni cambiar layout. Solo local.
+
+2026-12-08: comentario de cliente corrige paso1: ID es el mismo del proceso de admisión y aspirante ya debe estar admitido; no se solicita ni lo proporciona Ventanilla única. Título Usa tu ID de admisión, texto y enlace a proceso de admisión; se corrigen también orientación Ventanillas, FAQ y datos estructurados HowTo/FAQ para eliminar indicaciones contradictorias. Ajuste local.
+
+2026-12-08: comentario de cliente en Ventanillas únicas: secuencia explícita primero estar admitido y después consultar la Ventanilla de escuela/facultad, con ID del proceso de admisión. Directorio y enlaces conservados. Solo local.
+
+2026-12-08: FAQ Cómo empiezo el trámite explicita que para iniciar revalidación/equivalencia deben estar admitidos. Después documentos/formularioDAE con mismoID de admisión y orientación en Ventanilla. Respuesta visible y FAQPage sincronizados. Solo local.
+
+2026-12-08: comentario de cliente en Estudiantes internacionales: admisión y pago de inscripción previos al envío de carta institucional para solicitar visa. Se aclara brevemente en primer punto y contacto existente de Ximena se orienta a carta/visa. Sin garantizar aprobación migratoria ni cambiar requisitos restantes, correo o WhatsApp. Información de proceso interno aportada por cliente; solo local.
+
+2026-12-08: usuaria autoriza commit, merge y push de aclaraciones de Revalidación: admisión previa, ID del proceso de admisión, reconocimiento sujeto a aprobación, orientación posterior en Ventanilla, FAQ/HowTo consistentes y carta para visa tras pago de inscripción con contacto de Ximena. Sin cambios de diseño.
