@@ -1779,3 +1779,5 @@ mover Psicología sin revisarla; quedan propuestos para promoción al componente
 2026-12-08: usuaria autoriza commit, merge y push de aclaraciones de Revalidación: admisión previa, ID del proceso de admisión, reconocimiento sujeto a aprobación, orientación posterior en Ventanilla, FAQ/HowTo consistentes y carta para visa tras pago de inscripción con contacto de Ximena. Sin cambios de diseño.
 
 2026-12-09: usuaria autoriza commit, merge y push del índice: Revalidación y equivalencia EN REVISIÓN FINAL,38 en revisión y2 en etapa final,60 páginas en total.
+
+2026-12-09: usuaria autoriza commit, merge y push del índice con áreas Negocios y Economía, Ejecutivas y Artes y Humanidades en Pendiente páginas para ajustar, igual que Ingeniería y Ciencias.35 en revisión,5 en ajustes y60 páginas totales.

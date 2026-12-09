@@ -966,3 +966,7 @@ Carrusel limitado a: Quirófano; Laboratorio de fisiología; Proteómica y genó
 2026-12-09: usuaria solicita Revalidación y equivalencia EN REVISIÓN FINAL en índice. Conteo38 en revisión y2 en etapa final (incluye Estudia por aprobar final), total60sin cambios. Ajuste local pendiente de publicación.
 
 2026-12-09: usuaria autoriza commit, merge y push del índice: Revalidación y equivalencia EN REVISIÓN FINAL,38 en revisión y2 en etapa final,60 páginas en total.
+
+2026-12-09: usuaria solicita copiar etiqueta azul Pendiente páginas para ajustar de Ingeniería y Ciencias a áreas Negocios y Economía, Ejecutivas y Artes y Humanidades. Conteo35 en revisión y5 en ajustes; total60sin cambios. Índice local, pendiente de publicación.
+
+2026-12-09: usuaria autoriza commit, merge y push del índice con áreas Negocios y Economía, Ejecutivas y Artes y Humanidades en Pendiente páginas para ajustar, igual que Ingeniería y Ciencias.35 en revisión,5 en ajustes y60 páginas totales.

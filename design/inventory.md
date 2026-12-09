@@ -186,3 +186,5 @@ Base del análisis de impacto: componente ↔ páginas. **Mantener al día en ca
 2026-12-08: índice sincronizado con columna Aprobado del Excel,60 páginas:12 autorizadas,39 en revisión,4 pendientes cliente,2 sin respuesta,2 en ajustes y1 por aprobar final. Educación, Ciencias Religiosas y Administración de Negocios pasan a En revisión coordinador por indicación de usuaria; reflejado también en Excel E59:E61. Costos y becas sigue excluida. Índice local pendiente de publicación.
 
 2026-12-09: usuaria solicita Revalidación y equivalencia EN REVISIÓN FINAL en índice. Conteo38 en revisión y2 en etapa final (incluye Estudia por aprobar final), total60sin cambios. Ajuste local pendiente de publicación.
+
+2026-12-09: usuaria solicita copiar etiqueta azul Pendiente páginas para ajustar de Ingeniería y Ciencias a áreas Negocios y Economía, Ejecutivas y Artes y Humanidades. Conteo35 en revisión y5 en ajustes; total60sin cambios. Índice local, pendiente de publicación.
