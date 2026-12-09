@@ -962,3 +962,7 @@ Carrusel limitado a: Quirófano; Laboratorio de fisiología; Proteómica y genó
 2026-12-08: usuaria autoriza conectar Contacta a un asesor a foraneos.html#contacto-asesores. Actualizados botón final de Tu proceso y tarjeta homónima de Siguiente paso para mantener destino consistente. Texto y estilos intactos, ancla existente verificada. Solo local.
 
 2026-12-09: usuaria autoriza commit, merge y push de los dos enlaces de asesoría en Revalidación hacia foraneos.html#contacto-asesores; destino existente verificado y sin cambios visuales.
+
+2026-12-09: usuaria solicita Revalidación y equivalencia EN REVISIÓN FINAL en índice. Conteo38 en revisión y2 en etapa final (incluye Estudia por aprobar final), total60sin cambios. Ajuste local pendiente de publicación.
+
+2026-12-09: usuaria autoriza commit, merge y push del índice: Revalidación y equivalencia EN REVISIÓN FINAL,38 en revisión y2 en etapa final,60 páginas en total.

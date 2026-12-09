@@ -1777,3 +1777,5 @@ mover Psicología sin revisarla; quedan propuestos para promoción al componente
 2026-12-08: usuaria aprueba commit, merge y push del índice sincronizado con columna Aprobado del Excel.60 páginas:12 autorizadas,39 en revisión,4 pendientes cliente,2 sin respuesta,2 en ajustes y1 por aprobar final. Educación, Ciencias Religiosas y Administración de Negocios En revisión coordinador. Costos y becas excluida.
 
 2026-12-08: usuaria autoriza commit, merge y push de aclaraciones de Revalidación: admisión previa, ID del proceso de admisión, reconocimiento sujeto a aprobación, orientación posterior en Ventanilla, FAQ/HowTo consistentes y carta para visa tras pago de inscripción con contacto de Ximena. Sin cambios de diseño.
+
+2026-12-09: usuaria autoriza commit, merge y push del índice: Revalidación y equivalencia EN REVISIÓN FINAL,38 en revisión y2 en etapa final,60 páginas en total.
