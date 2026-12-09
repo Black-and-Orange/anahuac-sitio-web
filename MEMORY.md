@@ -958,3 +958,7 @@ Carrusel limitado a: Quirófano; Laboratorio de fisiología; Proteómica y genó
 2026-12-08: comentario de cliente en Estudiantes internacionales: admisión y pago de inscripción previos al envío de carta institucional para solicitar visa. Se aclara brevemente en primer punto y contacto existente de Ximena se orienta a carta/visa. Sin garantizar aprobación migratoria ni cambiar requisitos restantes, correo o WhatsApp. Información de proceso interno aportada por cliente; solo local.
 
 2026-12-08: usuaria autoriza commit, merge y push de aclaraciones de Revalidación: admisión previa, ID del proceso de admisión, reconocimiento sujeto a aprobación, orientación posterior en Ventanilla, FAQ/HowTo consistentes y carta para visa tras pago de inscripción con contacto de Ximena. Sin cambios de diseño.
+
+2026-12-08: usuaria autoriza conectar Contacta a un asesor a foraneos.html#contacto-asesores. Actualizados botón final de Tu proceso y tarjeta homónima de Siguiente paso para mantener destino consistente. Texto y estilos intactos, ancla existente verificada. Solo local.
+
+2026-12-09: usuaria autoriza commit, merge y push de los dos enlaces de asesoría en Revalidación hacia foraneos.html#contacto-asesores; destino existente verificado y sin cambios visuales.
