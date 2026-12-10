@@ -54,3 +54,5 @@ Quien revisa aprobó Música Contemporánea el 2-dic-2026 y pidió seguir con Te
 7. Programa de liderazgo CULMEN (Arte y Cultura): mismo pendiente que en Artes Visuales.
 8. Formulario sin conexión a HubSpot; campus fijo en Norte.
 9. Teatro y Actuación no tiene tarjeta en `oferta-academica.html`; no se agregó porque no se pidió.
+
+2026-12-10: por solicitud de usuaria, se retiran 8 rótulos redundantes Semestre1… dentro de los paneles de materias, igual que Artes Visuales. Pestañas, selector móvil y materias intactos. Solo local.

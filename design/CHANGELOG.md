@@ -1791,3 +1791,5 @@ mover Psicología sin revisarla; quedan propuestos para promoción al componente
 2026-12-10: revisión humana aprueba etiqueta naranja PENDIENTE LOGOS de Terapia Física y Rehabilitación en índice y actualización del conteo como pendiente de cliente.
 
 2026-12-10: revisión humana aprueba ajustes de contenido de Artes Visuales: encabezados redundantes de semestre retirados y respuesta comparativa con Diseño Gráfico sustituida por texto de usuaria.
+
+2026-12-10: usuaria autoriza commit, merge y push de Música Contemporánea y Teatro y Actuación: retiro de nueve y ocho rótulos redundantes de semestre en paneles de materias, respectivamente; navegación y asignaturas intactas.

@@ -1000,3 +1000,7 @@ Carrusel limitado a: Quirófano; Laboratorio de fisiología; Proteómica y genó
 2026-12-10: usuaria reemplaza íntegramente la respuesta sobre diferencia entre Artes Visuales y Diseño Gráfico. Texto aprobado aplicado literalmente en FAQ visible y FAQPage; distingue expresión artística y comunicación visual, sin referencia a Diseño Multimedia. Solo local.
 
 2026-12-10: usuaria autoriza commit, merge y push de Artes Visuales: retirar ocho rótulos redundantes de semestre y reemplazar respuesta Artes Visuales/Diseño Gráfico en HTML y FAQPage; plantilla intacta.
+
+2026-12-10: usuaria solicita aplicar limpieza de rótulos redundantes de semestre a Música Contemporánea (9) y Teatro y Actuación (8). Solo se retiran párrafos plan-sem-creditos de materias; navegación, contenido y plantilla intactos. Solo local.
+
+2026-12-10: usuaria autoriza commit, merge y push de Música Contemporánea y Teatro y Actuación: retiro de nueve y ocho rótulos redundantes de semestre en paneles de materias, respectivamente; navegación y asignaturas intactas.
