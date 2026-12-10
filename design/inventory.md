@@ -188,3 +188,7 @@ Base del análisis de impacto: componente ↔ páginas. **Mantener al día en ca
 2026-12-09: usuaria solicita Revalidación y equivalencia EN REVISIÓN FINAL en índice. Conteo38 en revisión y2 en etapa final (incluye Estudia por aprobar final), total60sin cambios. Ajuste local pendiente de publicación.
 
 2026-12-09: usuaria solicita copiar etiqueta azul Pendiente páginas para ajustar de Ingeniería y Ciencias a áreas Negocios y Economía, Ejecutivas y Artes y Humanidades. Conteo35 en revisión y5 en ajustes; total60sin cambios. Índice local, pendiente de publicación.
+
+2026-12-10: Business & Wealth Management se coteja con folleto web(1) entregado por usuaria. Nombre comercial intacto;45 materias en9 cuatrimestres verificadas. C7 Estadía empresarial sin I conforme al nuevo folleto; descripción patrimonial corregida (valuación no es posterior a C7). Se agrega descarga íntegra del folleto. Intro compactada y textos de compatibilidad laboral ajustados. No se publican años de duración ni créditos por inconsistencias internas del folleto; acreditaciones no se amplían. Solo local, sin capturas.
+
+2026-12-10: revisión de usuaria: retirar tags45 materias/AACSB del hero, introducción breve de afinidad, restaurar bloques Profesional/Anáhuac/Interdisciplinario de leyenda del folleto sin créditos inconsistentes, marcar cinco materias Anáhuac por color de fuente y quitar grupo Acreditaciones del programa del módulo de colaboradores. No se asignan materias al bloque interdisciplinario sin desglose inequívoco. Mantener nombre y demás secciones. Solo local.

@@ -1781,3 +1781,5 @@ mover Psicología sin revisarla; quedan propuestos para promoción al componente
 2026-12-09: usuaria autoriza commit, merge y push del índice: Revalidación y equivalencia EN REVISIÓN FINAL,38 en revisión y2 en etapa final,60 páginas en total.
 
 2026-12-09: usuaria autoriza commit, merge y push del índice con áreas Negocios y Economía, Ejecutivas y Artes y Humanidades en Pendiente páginas para ajustar, igual que Ingeniería y Ciencias.35 en revisión,5 en ajustes y60 páginas totales.
+
+2026-12-10: usuaria autoriza commit, merge y push de revisión de Business & Wealth Management con folleto:45 materias/9 cuatrimestres, nombre comercial intacto, bloques originales, introducción breve, retiro de tags materias/acreditación y grupo de acreditaciones en colaboradores; descarga del folleto y aclaraciones de fuentes documentadas.
