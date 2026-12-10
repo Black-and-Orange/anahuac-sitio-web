@@ -1004,3 +1004,7 @@ Carrusel limitado a: Quirófano; Laboratorio de fisiología; Proteómica y genó
 2026-12-10: usuaria solicita aplicar limpieza de rótulos redundantes de semestre a Música Contemporánea (9) y Teatro y Actuación (8). Solo se retiran párrafos plan-sem-creditos de materias; navegación, contenido y plantilla intactos. Solo local.
 
 2026-12-10: usuaria autoriza commit, merge y push de Música Contemporánea y Teatro y Actuación: retiro de nueve y ocho rótulos redundantes de semestre en paneles de materias, respectivamente; navegación y asignaturas intactas.
+
+2026-12-10: usuaria solicita EN REVISIÓN COORDINADOR para Artes Visuales, Música Contemporánea y Teatro y Actuación en el índice. Se conserva etiqueta morada is-review y conteo34 en revisión;60 páginas totales. Solo local.
+
+2026-12-10: usuaria autoriza commit, merge y push del índice con Artes Visuales, Música Contemporánea y Teatro y Actuación EN REVISIÓN COORDINADOR. Etiquetas moradas y conteos conservados.

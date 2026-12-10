@@ -210,3 +210,5 @@ Base del análisis de impacto: componente ↔ páginas. **Mantener al día en ca
 2026-12-10: usuaria reemplaza íntegramente la respuesta sobre diferencia entre Artes Visuales y Diseño Gráfico. Texto aprobado aplicado literalmente en FAQ visible y FAQPage; distingue expresión artística y comunicación visual, sin referencia a Diseño Multimedia. Solo local.
 
 2026-12-10: usuaria solicita aplicar limpieza de rótulos redundantes de semestre a Música Contemporánea (9) y Teatro y Actuación (8). Solo se retiran párrafos plan-sem-creditos de materias; navegación, contenido y plantilla intactos. Solo local.
+
+2026-12-10: usuaria solicita EN REVISIÓN COORDINADOR para Artes Visuales, Música Contemporánea y Teatro y Actuación en el índice. Se conserva etiqueta morada is-review y conteo34 en revisión;60 páginas totales. Solo local.
