@@ -1785,3 +1785,5 @@ mover Psicología sin revisarla; quedan propuestos para promoción al componente
 2026-12-10: usuaria autoriza commit, merge y push de revisión de Business & Wealth Management con folleto:45 materias/9 cuatrimestres, nombre comercial intacto, bloques originales, introducción breve, retiro de tags materias/acreditación y grupo de acreditaciones en colaboradores; descarga del folleto y aclaraciones de fuentes documentadas.
 
 2026-12-10: revisión humana autoriza publicar índice con Business & Wealth Management POR ENVIAR usando etiqueta naranja existente; conteo y fecha actualizados.
+
+2026-12-10: revisión humana aprueba contenido de Terapia Física y Rehabilitación: correcciones nominales, especialidades, herramientas, tecnología, historias y docentes; sin cambios de estilos ni módulos.

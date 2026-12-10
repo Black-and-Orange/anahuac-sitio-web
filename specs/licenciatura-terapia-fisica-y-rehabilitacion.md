@@ -179,7 +179,7 @@
   | **Semestre 3** | Principios de biomecánica · Fisiología del ejercicio · Desarrollo del sistema motor · Fisiología II · Rehabilitación funcional · Examinación en terapia física y rehabilitación · Farmacología y algología · Liderazgo y desarrollo personal **(A)** · Ética **(A)** |
   | **Semestre 4** | **Prácticum I: Examinación y evaluación en terapia física** · Biomecánica y análisis de la marcha · Neuropatología · Fisiopatología sistémica · Patología musculoesquelética · Diseño experimental · Ciencias del movimiento · Humanismo clásico y contemporáneo **(A)** · Habilidades para el emprendimiento **(E)** |
   | **Semestre 5** | **Prácticum II: Diagnóstico, pronóstico e intervención en terapia física** · Terapia manual · Hidroterapia · Modalidades terapéuticas · Razonamiento clínico I · Ejercicios terapéuticos · Electiva profesional I · Persona y trascendencia **(A)** · Emprendimiento e innovación **(E)** · Taller o actividad electiva II **(E)** |
-  | **Semestre 6** | Atención intrahospitalaria · **Clínica de rehabilitación musculoesquelética** · Ortesis y prótesis · **Clínica de neurorrehabilitación en adultos** · Electiva profesional II · Razonamiento clínico II · Factores psicocomportamentales · Liderazgo y equipos de alto desempeño **(A)** · Asignatura electiva interdisciplinaria II **(E)** |
+  | **Semestre 6** | Atención intrahospitalaria · **Clínica de rehabilitación musculoesquelética** · Órtesis y prótesis · **Clínica de neurorrehabilitación en adultos** · Electiva profesional II · Razonamiento clínico II · Factores psicocomportamentales · Liderazgo y equipos de alto desempeño **(A)** · Asignatura electiva interdisciplinaria II **(E)** |
   | **Semestre 7** | Gestión y dirección de servicios de salud · **Clínica de rehabilitación cardiopulmonar** · **Clínica de rehabilitación deportiva** · **Clínica de rehabilitación geriátrica** · Electiva profesional III · Razonamiento clínico III · Formación universitaria A · Asignatura electiva Anáhuac I **(E)** · Asignatura electiva interdisciplinaria III **(E)** |
   | **Semestre 8** | **Clínica de rehabilitación intrahospitalaria** · **Clínica de rehabilitación pediátrica** · **Clínica de rehabilitación tegumentaria** · Razonamiento clínico IV · Electiva profesional IV · Formación universitaria B · Asignatura electiva Anáhuac II **(E)** · Responsabilidad social y sustentabilidad **(E)** · Taller o actividad electiva III **(E)** |
   | **Servicio social 9** | Periodo de servicio social supervisado, con acompañamiento de un tutor. |
@@ -210,7 +210,7 @@
 - **Preview:** formato 4:5, alt descriptivo por ámbito (p. ej. «Fisioterapeuta egresada de la Anáhuac México trabajando con una deportista en rehabilitación»).
 - **Banda destacada (`campo-band`):**
   - **H3:** «Egresadas que ya están en el alto rendimiento»
-  - Texto: «**Daniela Cueva** fue fisioterapeuta de la selección mexicana de gimnasia artística en el Campeonato Mundial de Stuttgart 2019. **María Artes** fue nombrada, a los 23 años, jefa del departamento de Fisioterapia de la Escuela Nacional de Danza Clásica y Contemporánea.» **[VERIFICAR]**
+  - Texto: «**Daniela Cueva** fue fisioterapeuta de la selección mexicana de gimnasia artística en el Campeonato Mundial de Stuttgart 2019. **María Arrez Sánchez** fue nombrada, a los 23 años, jefa del departamento de Fisioterapia de la Escuela Nacional de Danza Clásica y Contemporánea.» **[VERIFICAR]**
   - CTAs: «Iniciar proceso de admisión» (`btn btn-orange`) → `/admision-general` · «Solicitar más información» (`btn btn-light`) → `#solicita`
 
 ---
@@ -239,7 +239,7 @@
 **Componente:** `stories` de Inicio, tal cual, con el H2 ajustado.
 
 - **H2:** «Historias Anáhuac México» · **Bajada:** «Leones Anáhuac México que han transformado sus vidas con nosotros»
-- **[PENDIENTE: testimonios reales.]** ⚠️ No inventes personas ni citas. ⚠️ No uses aquí a Daniela Cueva ni a María Artes (ya están en M6). Plantilla: «"[cita en primera persona]" — [Nombre], egresado(a) de Terapia Física y Rehabilitación, generación [año], Campus Norte.»
+- **[PENDIENTE: testimonios reales.]** ⚠️ No inventes personas ni citas. ⚠️ No uses aquí a Daniela Cueva ni a María Arrez Sánchez (ya están en M6). Plantilla: «"[cita en primera persona]" — [Nombre], egresado(a) de Terapia Física y Rehabilitación, generación [año], Campus Norte.»
 
 ---
 
@@ -282,7 +282,7 @@
 - **Acordeón (7 preguntas):**
   1. **«¿Cuántos años dura la carrera de Terapia Física y Rehabilitación?»** → «El plan académico dura 8 semestres, es decir, 4 años, en modalidad presencial en Campus Norte. Al terminarlo, realizas un año de servicio social con acompañamiento de un tutor.»
   2. **«¿Qué es la terapia física y rehabilitación?»** → «Es la disciplina de la salud que evalúa, diagnostica e interviene en los problemas derivados de la disfunción del movimiento, para desarrollar, mantener y restaurar la movilidad y la funcionalidad de las personas durante todo su ciclo de vida.»
-  3. **«¿Qué materias se ven en la carrera de fisioterapia?»** → «Cursarás materias como Anatomía musculoesquelética, Neuroanatomía, Biomecánica y análisis de la marcha, Terapia manual, Hidroterapia, Ortesis y prótesis y Razonamiento clínico, además de dos Prácticum y ocho clínicas de rehabilitación por especialidad.»
+  3. **«¿Qué materias se ven en la carrera de fisioterapia?»** → «Cursarás materias como Anatomía musculoesquelética, Neuroanatomía, Biomecánica y análisis de la marcha, Terapia manual, Hidroterapia, Órtesis y prótesis y Razonamiento clínico, además de dos Prácticum y ocho clínicas de rehabilitación por especialidad.»
   4. **«¿Desde qué semestre se atienden pacientes?»** → «Desde 4º semestre, con el Prácticum I, examinas y evalúas pacientes reales en la Clínica de Terapia Física y Rehabilitación de la universidad, bajo supervisión docente.»
   5. **«¿Tendré suficiente práctica clínica?»** → «Sí. Después de tus dos Prácticum, entre 6º y 8º semestre rotas por ocho clínicas de rehabilitación —musculoesquelética, neurológica en adultos, cardiopulmonar, deportiva, geriátrica, intrahospitalaria, pediátrica y tegumentaria— y cierras tu formación con un año de servicio social supervisado.»
   6. **«¿En qué puedo trabajar al terminar la carrera de fisioterapia?»** → «Puedes ejercer en hospitales e instituciones de salud públicas y privadas, centros de rehabilitación, centros deportivos, centros geriátricos e instituciones educativas, en investigación y en la gestión de políticas públicas de salud, o abrir tu propia clínica.»
@@ -369,3 +369,9 @@ Header
 13 Solicita información (formulario de material, campus fijo Norte)
 14 Footer + Newsletter
 ```
+
+2026-12-10: revisión de usuaria: áreas separadas de poblaciones en tarjeta existente Áreas de la fisioterapia, con nueve áreas aportadas; se mantienen seis tarjetas. Afinidad: cuatro tags de Herramientas de intervención (ejercicio y entrenamiento funcional; terapia manual y agentes físicos; educación; prescripción de aditamentos) y cuatro de Tecnología y aditamentos (realidad virtual; exoesqueletos; órtesis; prótesis). No se afirma disponibilidad de estas tecnologías en campus. World Physiotherapy 2023 respalda ejercicio, actividad física y educación; lista de áreas y tecnología tomada de comentarios de usuaria, sin atribuir lista exacta al PDF: https://world.physio/sites/default/files/2024-01/PS-2023-Description.pdf. Esta revisión prevalece sobre textos anteriores. Solo local.
+
+2026-12-10: Historias Anáhuac México integra cinco trayectorias breves en tercera persona, sin citas inventadas: María Arrez Sánchez (jefatura de Fisioterapia en escuela de danza a los23 años), Daniela Cueva (Mundial de gimnasia Stuttgart2019), Niria Lorelú Priego Guarneros (docencia, Impacta y servicio social Cruz Azul), Irina Segura Escobar (Vesalio Clinic y experiencia internacional), Mariana Jiménez Osorio (fisioterapia pediátrica, Atención Temprana e investigación). Fuente: información entregada por usuaria. Se retira sexta fila vacía; se conserva patrón alternado de filas/tarjetas. Fotografías reales de egresadas y contexto continúan pendientes; imágenes heredadas son de maqueta, no retratos atribuidos. Esta revisión sustituye instrucción anterior de reservar egresadas solo a Campo laboral. Solo local.
+
+2026-12-10: usuaria proporciona tres perfiles docentes. Se sustituyen seis tarjetas vacías por María Dolores Rius Suárez (rehabilitación cardiaca, Instituto Nacional de Cardiología, docencia e investigación), Estrella Jalife Galante (piso pélvico femenino y presidencia de sociedad profesional) y Miguel Ángel Martínez Camacho (fisioterapia intensiva y coordinación en Hospital General de México). Semblanzas de20–23 palabras, sin cédulas ni currículums extensos; no se atribuyen grados en trámite. Fotografías pendientes con iniciales. Molde y estilos intactos. Fuente: Texto pegado.txt entregado por usuaria. Solo local.
