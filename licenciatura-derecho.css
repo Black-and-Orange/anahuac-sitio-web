@@ -10,7 +10,7 @@
      a) el plan tiene 10 semestres: las pestañas van en dos filas de 5 en lugar
         de 8 + 2,
      b) la nota de asignaturas regionales bajo las pestañas,
-     c) la lista de fortalezas dentro de la tarjeta de perfil de egreso,
+     c) (sin uso: las fortalezas ahora son una tarjeta de «¿Por qué?»),
      d) la tarjeta de Estados Unidos del módulo de doble titulación lleva cuatro
         logotipos (programa 5+1) en lugar de uno,
      e) los chips del podcast Legañol son ligas,
@@ -42,14 +42,7 @@
   color: var(--color-text-secondary);
 }
 
-/* c) Fortalezas del egresado bajo el perfil */
-.pagina-derecho .derecho-fortalezas-label {
-  margin: 24px 0 12px;
-  font-family: var(--font-heading);
-  font-size: 18px;
-  font-weight: 600;
-  color: var(--color-text);
-}
+/* c) (retirada el 10-dic-2026: las fortalezas pasaron a una tarjeta de «¿Por qué?», con los chips del molde) */
 
 /* d) Varios logotipos en una sola pastilla blanca */
 .pagina-derecho .dt-logo--grupo {
@@ -108,5 +101,14 @@
   .pagina-derecho .dt-logo--grupo img {
     max-width: 56px;
     max-height: 24px;
+  }
+}
+
+/* g) Chips de la tarjeta de fortalezas: una línea por chip («Análisis e
+   interpretación de normas» se partía en dos a 390px). Por debajo de 360px no
+   cabe en una línea y vuelve a partirse para no salirse de la tarjeta. */
+@media (min-width: 360px) {
+  .pagina-derecho .porque-card-chips .lic-chip {
+    white-space: nowrap;
   }
 }
