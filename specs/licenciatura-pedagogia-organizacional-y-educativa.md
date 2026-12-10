@@ -1,7 +1,7 @@
 # Licenciatura en Pedagogía Organizacional y Educativa · ficha de página
 
 - Archivo: `licenciatura-pedagogia-organizacional-y-educativa.html` + `licenciatura-pedagogia-organizacional-y-educativa.css`; imágenes en `assets/pedagogia-organizacional-y-educativa/`.
-- Molde: `psicologia.html` (misma área, Ciencias Sociales y Derecho), por la misma vía que Derecho y Relaciones Internacionales. Mismos módulos, mismo orden, mismo diseño; `psicologia.html` no se tocó. La hoja propia solo trae: «Lo que sabrás hacer» bajo el perfil, y showcase de Instalaciones (en Psicología vive en `psicologia-anim.css`). El plan tiene 8 semestres, la rejilla por defecto.
+- Molde: `psicologia.html` (misma área, Ciencias Sociales y Derecho), por la misma vía que Derecho y Relaciones Internacionales. Mismos módulos, mismo orden, mismo diseño; `psicologia.html` no se tocó. La hoja propia solo trae el showcase de Instalaciones (en Psicología vive en `psicologia-anim.css`). El plan tiene 8 semestres, la rejilla por defecto.
 - H1 con `data-max-lines="3"` (como Ciencias Religiosas): bajo 400 px cae en «Licenciatura en / Pedagogía Organizacional / y Educativa», sin huérfana. `check:titulos` pasa en 32 anchuras.
 - Estado: en revisión (prototipo, `noindex,nofollow`). Creada el 3-dic-2026 (MARA-307, sigue a MARA-299).
 
@@ -21,7 +21,7 @@
 | Plan | Folleto p. 21 igual a la página oficial: 8 semestres (42, 45, 54, 51, 54, 45, 51, 51 créditos). Cuatro electivas profesionales = Minor. |
 | Campo laboral | Folleto p. 20 en 6 ámbitos; dirección escolar y emprendimiento: entrevista. La intro responde «¿solo podré ser maestro?». |
 | Franja morada | Al cierre de Campo laboral, componente `.campo-band--cta-lateral` (como Ingeniería Industrial para la Dirección), a pedido de la clienta el 3-dic-2026 en lugar del módulo de doble titulación. CIEES y prácticas (folleto), intercambios (entrevista). |
-| Instalaciones | Campus Norte. Fotos del folleto. |
+| Instalaciones | Campus Norte. Fotos del folleto. Entrada: «Conoce los espacios donde la pedagogía se aprende y se practica…» con los dos espacios que muestran las fotos (pedido de la clienta, 10-dic-2026; las fuentes no nombran espacios propios de la Facultad). |
 | Historias | Iolanda Orozco con liga a su video (Egresados destacados de la página oficial). Resto pendiente. |
 | Colaboradores | Folleto p. 5: profesorado y sectores con convenio. Sin nombres de instituciones ni logotipos. |
 | FAQ | 10 preguntas con su FAQPage; mismo texto en acordeón y marcado. Incluye «¿Qué hace un pedagogo…?» por la búsqueda «qué hace un pedagogo» (revisión SEO del 24-nov-2026). |
@@ -51,3 +51,8 @@
 5. URL pública del RVOE.
 6. Formulario sin conexión a HubSpot.
 7. Ruta de navegación al área: queda como en Psicología hasta que exista la página del área.
+
+## Cambios del 10-dic-2026 (clienta, MARA-307)
+
+- «Lo que sabrás hacer» sale del perfil de egreso y pasa a una tarjeta de «¿Por qué estudiar…?», antes del Hackatón (mismo patrón que las fortalezas de Derecho).
+- Entrada de Instalaciones reescrita al estilo de Psicología, sin nombrar espacios que las fuentes no traen.

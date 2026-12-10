@@ -8,7 +8,7 @@
    que impone el contenido, con el alcance
    `.pagina-pedagogia-organizacional-y-educativa`:
 
-     a) la lista «Lo que sabrás hacer» dentro de la tarjeta de perfil de egreso,
+     a) (sin uso: «Lo que sabrás hacer» ahora es una tarjeta de «¿Por qué?»),
      b) Instalaciones en dos fotos grandes lado a lado: en Psicología esa regla
         vive en psicologia-anim.css con el alcance `.pagina-psicologia`, que esta
         página no carga; se copia tal cual (igual que en Relaciones
@@ -21,14 +21,7 @@
    componente en psicologia.css.
    ========================================================================== */
 
-/* a) «Lo que sabrás hacer» bajo el perfil */
-.pagina-pedagogia-organizacional-y-educativa .pe-fortalezas-label {
-  margin: 24px 0 12px;
-  font-family: var(--font-heading);
-  font-size: 18px;
-  font-weight: 600;
-  color: var(--color-text);
-}
+/* a) (retirada el 10-dic-2026: «Lo que sabrás hacer» pasó a una tarjeta de «¿Por qué?», con los chips del molde) */
 
 /* b) Instalaciones: showcase de 2 fotos (copia de psicologia-anim.css) */
 .pagina-pedagogia-organizacional-y-educativa .lic-inst-showcase {
