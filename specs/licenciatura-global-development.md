@@ -52,5 +52,6 @@
 ## Ajustes de la clienta (10-dic-2026, MARA-309)
 - Entrada de Instalaciones reescrita al estilo de Psicología.
 - «Lo que sabrás hacer» pasa del perfil de egreso a una tarjeta de «¿Por qué estudiar…?».
+- Se quitó el bloque «Medios donde participan profesores y alumnos» (segunda revisión, 10-dic-2026).
 - Frase naranja del hero: tres verbos («Analiza. Diseña. Dirige.», del perfil de egreso).
 - Campus Norte y Sur en chip, metadatos, FAQ, dirección del marcado y formulario.
