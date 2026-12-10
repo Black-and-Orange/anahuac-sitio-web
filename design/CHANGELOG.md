@@ -1789,3 +1789,5 @@ mover Psicología sin revisarla; quedan propuestos para promoción al componente
 2026-12-10: revisión humana aprueba contenido de Terapia Física y Rehabilitación: correcciones nominales, especialidades, herramientas, tecnología, historias y docentes; sin cambios de estilos ni módulos.
 
 2026-12-10: revisión humana aprueba etiqueta naranja PENDIENTE LOGOS de Terapia Física y Rehabilitación en índice y actualización del conteo como pendiente de cliente.
+
+2026-12-10: revisión humana aprueba ajustes de contenido de Artes Visuales: encabezados redundantes de semestre retirados y respuesta comparativa con Diseño Gráfico sustituida por texto de usuaria.

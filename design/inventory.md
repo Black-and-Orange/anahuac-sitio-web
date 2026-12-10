@@ -204,3 +204,7 @@ Base del análisis de impacto: componente ↔ páginas. **Mantener al día en ca
 2026-12-10: usuaria proporciona tres perfiles docentes. Se sustituyen seis tarjetas vacías por María Dolores Rius Suárez (rehabilitación cardiaca, Instituto Nacional de Cardiología, docencia e investigación), Estrella Jalife Galante (piso pélvico femenino y presidencia de sociedad profesional) y Miguel Ángel Martínez Camacho (fisioterapia intensiva y coordinación en Hospital General de México). Semblanzas de20–23 palabras, sin cédulas ni currículums extensos; no se atribuyen grados en trámite. Fotografías pendientes con iniciales. Molde y estilos intactos. Fuente: Texto pegado.txt entregado por usuaria. Solo local.
 
 2026-12-10: usuaria solicita Terapia Física y Rehabilitación PENDIENTE LOGOS en índice, etiqueta naranja is-pending agrupada como pendiente de cliente. Resumen pasa a5 pendientes de cliente y4 en ajustes, total60sin cambios. Solo local.
+
+2026-12-10: usuaria solicita retirar los textos Semestre1 a Semestre8 dentro de los paneles de materias de Artes Visuales. Eliminados ocho párrafos plan-sem-creditos redundantes; pestañas, selector móvil y materias intactos. Solo local.
+
+2026-12-10: usuaria reemplaza íntegramente la respuesta sobre diferencia entre Artes Visuales y Diseño Gráfico. Texto aprobado aplicado literalmente en FAQ visible y FAQPage; distingue expresión artística y comunicación visual, sin referencia a Diseño Multimedia. Solo local.

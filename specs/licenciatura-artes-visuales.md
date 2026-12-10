@@ -45,3 +45,9 @@ Es la carrera creativa del prototipo más parecida: 8 semestres, plan por semest
 5. Cargo de Gonzalo Ortega: la página actual dice «Director de la Facultad»; el folleto y el levantamiento hablan de «Escuela de Artes». Se usó «Director de la Escuela de Artes».
 6. Programa de liderazgo CULMEN (Arte y Cultura): mismo pendiente que CREA en Comunicación.
 7. Formulario sin conexión a HubSpot; campus fijo en Norte.
+
+2026-12-10: usuaria solicita retirar los textos Semestre1 a Semestre8 dentro de los paneles de materias de Artes Visuales. Eliminados ocho párrafos plan-sem-creditos redundantes; pestañas, selector móvil y materias intactos. Solo local.
+
+2026-12-10: usuaria reemplaza íntegramente la respuesta sobre diferencia entre Artes Visuales y Diseño Gráfico. Texto aprobado aplicado literalmente en FAQ visible y FAQPage; distingue expresión artística y comunicación visual, sin referencia a Diseño Multimedia. Solo local.
+
+Respuesta vigente: Artes Visuales se enfoca en la creación y expresión artística. A través de disciplinas como dibujo, pintura, grabado, escultura y fotografía, desarrollas un lenguaje propio y aprendes a crear, gestionar y exhibir obra artística. Diseño Gráfico se centra en la comunicación visual y el desarrollo de conceptos gráficos para transmitir mensajes mediante recursos como la imagen, la tipografía y la identidad visual. Ambas licenciaturas te permiten explorar distintos procesos creativos y desarrollar proyectos con aplicaciones profesionales propias.

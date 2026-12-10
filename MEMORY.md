@@ -994,3 +994,9 @@ Carrusel limitado a: Quirófano; Laboratorio de fisiología; Proteómica y genó
 2026-12-10: usuaria solicita Terapia Física y Rehabilitación PENDIENTE LOGOS en índice, etiqueta naranja is-pending agrupada como pendiente de cliente. Resumen pasa a5 pendientes de cliente y4 en ajustes, total60sin cambios. Solo local.
 
 2026-12-10: usuaria autoriza commit, merge y push del índice con Terapia Física y Rehabilitación PENDIENTE LOGOS. Conteo5 pendientes de cliente y4 en ajustes;60 páginas.
+
+2026-12-10: usuaria solicita retirar los textos Semestre1 a Semestre8 dentro de los paneles de materias de Artes Visuales. Eliminados ocho párrafos plan-sem-creditos redundantes; pestañas, selector móvil y materias intactos. Solo local.
+
+2026-12-10: usuaria reemplaza íntegramente la respuesta sobre diferencia entre Artes Visuales y Diseño Gráfico. Texto aprobado aplicado literalmente en FAQ visible y FAQPage; distingue expresión artística y comunicación visual, sin referencia a Diseño Multimedia. Solo local.
+
+2026-12-10: usuaria autoriza commit, merge y push de Artes Visuales: retirar ocho rótulos redundantes de semestre y reemplazar respuesta Artes Visuales/Diseño Gráfico en HTML y FAQPage; plantilla intacta.
