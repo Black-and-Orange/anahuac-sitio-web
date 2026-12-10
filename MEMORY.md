@@ -990,3 +990,7 @@ Carrusel limitado a: Quirófano; Laboratorio de fisiología; Proteómica y genó
 2026-12-10: usuaria proporciona tres perfiles docentes. Se sustituyen seis tarjetas vacías por María Dolores Rius Suárez (rehabilitación cardiaca, Instituto Nacional de Cardiología, docencia e investigación), Estrella Jalife Galante (piso pélvico femenino y presidencia de sociedad profesional) y Miguel Ángel Martínez Camacho (fisioterapia intensiva y coordinación en Hospital General de México). Semblanzas de20–23 palabras, sin cédulas ni currículums extensos; no se atribuyen grados en trámite. Fotografías pendientes con iniciales. Molde y estilos intactos. Fuente: Texto pegado.txt entregado por usuaria. Solo local.
 
 2026-12-10: usuaria autoriza publicar todos los ajustes de Terapia Física y Rehabilitación: Órtesis, María Arrez Sánchez, áreas separadas de población, dos grupos de cuatro tags, cinco historias y tres perfiles docentes resumidos. Se conservan plantilla y pendientes de fotografías.
+
+2026-12-10: usuaria solicita Terapia Física y Rehabilitación PENDIENTE LOGOS en índice, etiqueta naranja is-pending agrupada como pendiente de cliente. Resumen pasa a5 pendientes de cliente y4 en ajustes, total60sin cambios. Solo local.
+
+2026-12-10: usuaria autoriza commit, merge y push del índice con Terapia Física y Rehabilitación PENDIENTE LOGOS. Conteo5 pendientes de cliente y4 en ajustes;60 páginas.
