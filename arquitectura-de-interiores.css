@@ -1,0 +1,414 @@
+/* =============================================================================
+   LICENCIATURA EN ARQUITECTURA — hoja de página
+
+   Esta hoja NO define componentes. El molde entero —hero, afinidad, porqué,
+   plan, campo, campus, historias, colaboradores, pasos, FAQ, experiencia y
+   formulario— vive en psicologia.css y se reutiliza tal cual.
+
+   El `<body>` lleva además `pagina-carrera`, así que la página nace con las diez
+   correcciones del molde promovidas el 2026-08-31 (medida de línea, escala de
+   titulares, CTA del hero, ritmo vertical, campus alineado, FAQ acotado, campo
+   bloqueado, botón centrado y perfil de egreso). **No las repitas aquí.**
+
+   Aquí solo están las desviaciones que impone el contenido de Comunicación:
+
+     a) las 9 pestañas del plan van por ÁREA TEMÁTICA y no por semestre, con
+        rótulos que son frases largas y sin número,
+     b) el módulo de campus abre con la lista de instalaciones de la Facultad,
+        que es el activo más fuerte de la carrera,
+     c) los cuatro grupos de M9 son heterogéneos: logotipos, chips y texto suelto,
+     d) el hero lleva un subtítulo que el molde no tiene,
+     e) los huecos de fotografía, mientras no haya banco de imágenes.
+
+   Si alguna de estas desviaciones se repitiera en otra carrera, su sitio dejaría
+   de ser esta hoja y pasaría a ser el componente en psicologia.css.
+
+   Escala de espaciado del sitio: 20 / 40 / 60 / 100 en macro y 6 / 8 / 12 / 16 /
+   20 / 24 / 28 en micro.
+   ========================================================================== */
+
+/* -----------------------------------------------------------------------------
+   0. (retirada) HUECOS DE FOTOGRAFÍA
+
+   Aquí vivía la variante `.media-pendiente` y sus modificadores: el tratamiento
+   de hueco marcado —contorno punteado y la escena escrita dentro— con el que la
+   página se montó mientras no hubo una sola fotografía.
+
+   Deja de hacer falta el 2026-08-31: con las 14 fotos de la sesión RUA 2022,
+   repetidas donde hizo falta por decisión de la clienta, no queda ningún hueco.
+   La regla se retira en vez de quedarse huérfana; está en el historial de
+   `design/CHANGELOG.md` si hay que reponerla.
+
+   ⚠️ Que no haya huecos NO significa que la fotografía esté resuelta. Lo que
+   falta y por qué, en `assets/arquitectura/README.md`.
+   -------------------------------------------------------------------------- */
+
+/* La cabecera de Instalaciones va alineada a la izquierda, como el resto de los
+   encabezados de sección del molde. Solo conserva su margen inferior; la
+   alineación y el ancho los hereda de `.section-intro.wide` (flex-start, 100%). */
+.pagina-arquitectura-interiores .lic-campus .section-intro {
+  margin-bottom: 60px;
+}
+
+/* -----------------------------------------------------------------------------
+   5. INSTALACIONES DE LA FACULTAD — DESLIZADOR DE TARJETAS (imagen + título)
+
+   Mismo componente que el deslizador de instalaciones de Ciencias de la Salud:
+   reutiliza `data-campus-slider` (JS en script.js) y lo prefija con
+   `.arqi-inst-slider` para no tocar el deslizador de miniaturas de campus.
+   Cada tarjeta es una foto grande con el nombre del espacio debajo, sin cuerpo.
+   -------------------------------------------------------------------------- */
+.pagina-arquitectura-interiores .arqi-inst-slider {
+  margin-bottom: 60px;
+}
+
+.pagina-arquitectura-interiores .arqi-inst-slider .campus-slides {
+  gap: 20px;
+}
+
+.pagina-arquitectura-interiores .arqi-inst-slider .campus-slides > li {
+  flex: 0 0 calc((100% - 40px) / 3);
+  aspect-ratio: auto;
+  align-self: stretch;
+  border-radius: 0;
+  overflow: visible;
+}
+
+.pagina-arquitectura-interiores .arqi-inst-slider .campus-slides > li > .arqi-inst-card {
+  height: 100%;
+}
+
+/* Flechas siempre visibles y más grandes (mismo criterio que en el módulo de
+   Ciencias de la Salud). */
+.pagina-arquitectura-interiores .arqi-inst-slider .campus-slider-arrow {
+  width: 44px;
+  height: 44px;
+  background: var(--purple-2);
+  opacity: 1;
+  box-shadow: 0 4px 14px rgba(67, 47, 100, 0.28);
+}
+
+.pagina-arquitectura-interiores .arqi-inst-slider .campus-slider-arrow svg {
+  width: 20px;
+  height: 20px;
+}
+
+.pagina-arquitectura-interiores .arqi-inst-slider .campus-slider-arrow:hover {
+  background: var(--purple-1);
+}
+
+.pagina-arquitectura-interiores .arqi-inst-slider .campus-slider-prev {
+  left: -22px;
+}
+
+.pagina-arquitectura-interiores .arqi-inst-slider .campus-slider-next {
+  right: -22px;
+}
+
+.pagina-arquitectura-interiores .arqi-inst-slider .campus-slider-dots {
+  margin-top: 24px;
+}
+
+/* CTA bajo el deslizador: agenda un tour / cita virtual. */
+.pagina-arquitectura-interiores .arqi-inst-cta {
+  margin: 32px 0 0;
+  text-align: center;
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--color-text);
+}
+
+.pagina-arquitectura-interiores .arqi-inst-cta a {
+  color: var(--orange);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 180ms ease;
+}
+
+.pagina-arquitectura-interiores .arqi-inst-cta a:hover {
+  color: var(--purple-2);
+}
+
+/* Tarjeta: foto que sangra arriba + título debajo, sin cuerpo. */
+.pagina-arquitectura-interiores .arqi-inst-card {
+  padding: 0 0 24px;
+  overflow: hidden;
+}
+
+.pagina-arquitectura-interiores .arqi-inst-foto {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.pagina-arquitectura-interiores .arqi-inst-card h3 {
+  margin: 20px 0 0;
+  padding: 0 26px;
+  font-family: var(--font-heading);
+  font-size: 20px;
+  line-height: 1.25;
+  font-weight: 600;
+  text-wrap: balance;
+}
+
+@media (max-width: 1180px) {
+  .pagina-arquitectura-interiores .arqi-inst-slider .campus-slides > li {
+    flex: 0 0 calc((100% - 20px) / 2);
+  }
+}
+
+@media (max-width: 760px) {
+  .pagina-arquitectura-interiores .arqi-inst-slider .campus-slides > li {
+    flex: 0 0 86%;
+  }
+
+  .pagina-arquitectura-interiores .arqi-inst-slider .campus-slider-arrow {
+    opacity: 1;
+    width: 38px;
+    height: 38px;
+  }
+
+  .pagina-arquitectura-interiores .arqi-inst-slider .campus-slider-prev {
+    left: 8px;
+  }
+
+  .pagina-arquitectura-interiores .arqi-inst-slider .campus-slider-next {
+    right: 8px;
+  }
+}
+
+/* -----------------------------------------------------------------------------
+   6. LOS CUATRO GRUPOS DE M9 SON HETEROGÉNEOS
+
+   El molde da por hecho que todo grupo de `colab-aliados` es una rejilla de
+   logotipos. Aquí solo el primero lo es: el segundo son chips de destino y el
+   tercero es un párrafo suelto. Cada uno necesita su texto de apoyo antes de su
+   contenido, cosa que el molde tampoco contempla.
+   -------------------------------------------------------------------------- */
+.pagina-arquitectura-interiores .arqi-colab-grupo-texto {
+  margin: 0 0 16px;
+  max-width: 62ch;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  letter-spacing: 0.2px;
+  color: var(--color-text);
+  text-wrap: pretty;
+}
+
+.pagina-arquitectura-interiores .arqi-colab-grupo-texto strong {
+  font-weight: 600;
+}
+
+/* La nota del claustro cierra el carrusel, no lo encabeza: va debajo y al
+   tamaño de nota al pie. */
+.pagina-arquitectura-interiores .arqi-colab-nota {
+  margin: 20px 0 0;
+  max-width: 62ch;
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.6;
+  letter-spacing: 0.2px;
+  color: var(--color-text-secondary);
+}
+
+/* El carrusel muestra 4 tiles por vista (7 en total → 2 filas: 4 + 3), que el
+   JS recorre con las flechas. Baja a 2 columnas en tablet y a 1 en móvil. */
+.pagina-arquitectura-interiores .colab-logos {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+@media (max-width: 900px) {
+  .pagina-arquitectura-interiores .colab-logos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .pagina-arquitectura-interiores .colab-logos {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* -----------------------------------------------------------------------------
+   7. (retirada) EL AVATAR VACÍO DEL CLAUSTRO
+
+   Aquí vivía el tratamiento de hueco para `.docente-avatar` vacío: el molde lo
+   pinta como un disco de 200px relleno del acento de la tarjeta, y sin foto
+   quedaban cuatro discos macizos que eran lo más contrastado del módulo sin
+   comunicar nada.
+
+   Deja de hacer falta el 2026-08-31: por decisión de la clienta, el claustro usa
+   los mismos seis retratos de relleno que nutricion.html. La regla se retira en
+   vez de quedarse huérfana. Si esos retratos se quitaran, hay que reponerla —
+   está en el historial de `design/CHANGELOG.md`.
+   -------------------------------------------------------------------------- */
+
+/* -----------------------------------------------------------------------------
+   8. LA BAJADA DE HISTORIAS NO SE ALINEABA CON SU PROPIO TITULAR
+
+   Medido: el H2 «Historias Anáhuac» arranca en x=100 y su bajada en x=434, con
+   las dos a `text-align: start`. No es texto centrado: es el bloque el que está
+   desplazado, porque la corrección 1 del molde acota la bajada a 62ch y le deja
+   `margin-inline: auto` para «conservar el centrado». El titular no está
+   centrado, así que ese auto no conserva nada: descuadra.
+
+   Se alinea con el titular, como el resto de la página.
+
+   ⚠️ Es un defecto de la regla 1 promovida hoy, no de esta página: Psicología y
+   Nutrición lo tienen igual. Se acota aquí para no tocar el molde sin revisarlo
+   y queda propuesto para su propia pasada. Ver design/CHANGELOG.md.
+   -------------------------------------------------------------------------- */
+.pagina-arquitectura-interiores .stories .section-intro > p:not(.tagline) {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* -----------------------------------------------------------------------------
+   9. EL RECORTE DE LA FOTO DEL FORMULARIO
+
+   `lic-form-media` es un 4:5 y la foto que le tocó es apaisada (1000×750): al
+   recortarla al centro, que es lo que hace el molde, la estudiante se salía por
+   la derecha y quedaba media pantalla de monitores vacíos.
+
+   El encuadre se corre a la derecha para conservarla. Es un ajuste de esta foto
+   concreta: si se sustituye por una vertical, esta regla se retira.
+   -------------------------------------------------------------------------- */
+.pagina-arquitectura-interiores .arqi-form-foto {
+  object-position: 72% center;
+}
+
+/* -----------------------------------------------------------------------------
+   10. LOGO «A» DE LA BANDA DE DOBLE TITULACIÓN
+
+   La banda lleva el monograma «A» de la Anáhuac (naranja sobre morado). Se
+   muestra más grande que un logotipo de partner (150px) para que funcione como
+   ancla visual; sin recorte, porque es un símbolo con transparencia. */
+.pagina-arquitectura-interiores .arqi-doble-logo {
+  width: 240px;
+  height: auto;
+  align-self: center;
+}
+
+/* La banda es `flex-wrap: wrap` y su columna de texto no declara `flex`: se le
+   reparte el espacio restante para que quede como una fila (logo | texto). */
+.pagina-arquitectura-interiores .campo-band--doble .campo-doble-copy {
+  flex: 1;
+}
+
+@media (max-width: 900px) {
+  .pagina-arquitectura-interiores .arqi-doble-logo {
+    width: 170px;
+  }
+}
+
+/* -----------------------------------------------------------------------------
+   11. (promovida) EL H1 DEJABA «EN» SOLO EN UN RENGLÓN
+
+   Al montar Gastronomía resultó que su titular —11 caracteres en la última
+   palabra— se rompe en los MISMOS tres tramos y pide los MISMOS valores que este.
+   No era «la palabra», entonces: es que la escala del molde no aguanta una última
+   palabra de 11 caracteres o más.
+
+   La regla sube a `psicologia.css` como variante opt-in `lic-hero--titulo-largo`,
+   que esta página pide en su `<section class="lic-hero">`. Es opt-in porque
+   Psicología y Nutrición no la necesitan.
+   -------------------------------------------------------------------------- */
+
+/* -----------------------------------------------------------------------------
+   PROPUESTA ALTERNA DEL «¿POR QUÉ?» (.arqi-porque2)
+
+   Dos columnas: a la izquierda un carrusel (reutiliza `campus-slider`) que queda
+   fijo (sticky) mientras a la derecha las seis razones —tarjetas `.porque-card`—
+   aparecen con `.reveal` conforme se hace scroll. Mismo espíritu que el módulo
+   "experience" del Home.
+   -------------------------------------------------------------------------- */
+.pagina-arquitectura-interiores .arqi-porque2-layout {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 48px;
+  align-items: start;
+  margin-top: 48px;
+}
+
+.pagina-arquitectura-interiores .arqi-porque2-media {
+  position: sticky;
+  top: 100px;
+}
+
+/* Redondea solo el viewport (que ya recorta las imágenes); así los dots, que
+   viven debajo dentro de .campus-slider, no quedan cortados. */
+.pagina-arquitectura-interiores .arqi-porque2-media .campus-slider-viewport {
+  border-radius: var(--radius);
+}
+
+.pagina-arquitectura-interiores .arqi-porque2-media .campus-slides > li {
+  flex: 0 0 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 0;
+  overflow: hidden;
+}
+
+.pagina-arquitectura-interiores .arqi-porque2-media .campus-slides > li img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Flechas siempre visibles y con peso, como en el deslizador de instalaciones. */
+.pagina-arquitectura-interiores .arqi-porque2-media .campus-slider-arrow {
+  width: 42px;
+  height: 42px;
+  background: var(--purple-2);
+  opacity: 1;
+  box-shadow: 0 4px 14px rgba(67, 47, 100, 0.28);
+}
+
+.pagina-arquitectura-interiores .arqi-porque2-media .campus-slider-arrow svg {
+  width: 20px;
+  height: 20px;
+}
+
+.pagina-arquitectura-interiores .arqi-porque2-media .campus-slider-arrow:hover {
+  background: var(--purple-1);
+}
+
+.pagina-arquitectura-interiores .arqi-porque2-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+@media (max-width: 900px) {
+  .pagina-arquitectura-interiores .arqi-porque2-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .pagina-arquitectura-interiores .arqi-porque2-media {
+    position: static;
+  }
+}
+
+/* Enlace «Ver instalaciones» bajo el carrusel de la propuesta alterna. */
+.pagina-arquitectura-interiores .arqi-porque2-link {
+  display: inline-flex;
+  margin-top: 20px;
+}
+
+/* ----- Plan de estudios: columnas ----- */
+/* Las materias de Arquitectura tienen nombres largos (p. ej. «Proyectos I:
+   Fundamentos de diseño y composición»), que con 3 columnas iguales partían
+   en dos renglones. Se ensancha la primera columna —donde siempre caen los
+   títulos «Proyectos»— y se reduce el gap para que quepan en una sola línea
+   y la columna central quede alineada a la derecha. */
+@media (min-width: 901px) {
+  .pagina-arquitectura-interiores .plan-sem-list {
+    grid-template-columns: 1.3fr 1fr 1fr;
+    column-gap: 18px;
+  }
+}
