@@ -16,14 +16,14 @@
 
 | Módulo | Qué se tomó y de dónde |
 |---|---|
-| Hero | Claim: frase de campaña del dossier. Chips: 8 semestres, bilingüe, presencial, Campus Norte. Foto: folleto p. 4. |
+| Hero | Claim: frase de campaña del dossier. Claim: «Analiza. Diseña. Dirige.» (10-dic-2026). Chips: 8 semestres, bilingüe, presencial, Campus Norte y Sur. Foto: folleto p. 4. |
 | ¿Es para ti? | Respuesta directa (plan de comunicación y dossier). Tarjetas: perfil del aspirante (entrevista) y «Who is this program for?» (página oficial). Chips: materias del plan que destaca la entrevista. |
 | ¿Por qué? | Primera en México (folleto p. 3, entrevista, plan); bilingüe 40–50 %, al menos 22 materias, sin tercer idioma (folleto p. 3, entrevista); hackatón anual (folleto p. 3); proyectos de impacto social (plan, folleto p. 5; enfoque: entrevista); radio, revista e investigación (folleto p. 3, entrevista); sin EGEL (folleto p. 3). |
 | Perfil | Folleto pp. 4-5 en segunda persona. 339 créditos (Profesional 243 + Anáhuac 54 + Interdisciplinario 42). |
 | Plan | Folleto p. 5, leído por columnas: 42, 42, 42, 42, 42, 45, 42, 42 créditos. Las dos «Regional» quedan como «Asignatura regional». |
 | Campo laboral | Folleto p. 5 y dossier en 6 ámbitos. La intro responde la objeción «nadie conoce la carrera» (entrevista). |
 | Internacional | Banda de cierre, solo con datos ya sustentados en la página. |
-| Instalaciones | Campus Norte. Fotos del folleto. |
+| Instalaciones | Campus Norte y Sur. Entrada con salas de trabajo, Radio Anáhuac y centro de investigación global (entrevista). Fotos del folleto. |
 | Historias | Todo pendiente: la carrera es nueva y no tiene egresados. |
 | Colaboradores | Profesores en medios y coautoría (folleto p. 3, entrevista). Vinculación: COMEXI y AmCham (folleto p. 3). Medios: folleto p. 3. |
 | FAQ | 10 preguntas con su FAQPage; mismo texto en acordeón y marcado. Incluye la diferencia con Relaciones Internacionales (entrevista) y el requisito de inglés (folleto p. 3, página oficial). |
@@ -40,7 +40,7 @@
 
 ## Pendientes
 
-1. Confirmar el campus con la Facultad: catálogo y página oficial dicen Campus Norte; el folleto no lo dice.
+1. ~~Campus~~ Resuelto el 10-dic-2026: la clienta confirmó Campus Norte y Sur.
 2. Lista de docentes con cargo y foto real.
 3. Testimonios con permiso (primera generación, coordinador o profesores).
 4. Logotipos de COMEXI, AmCham y medios.
@@ -48,3 +48,9 @@
 6. URL pública del RVOE.
 7. Formulario sin conexión a HubSpot.
 8. Ruta de navegación al área: queda como en Psicología hasta que exista la página del área.
+
+## Ajustes de la clienta (10-dic-2026, MARA-309)
+- Entrada de Instalaciones reescrita al estilo de Psicología.
+- «Lo que sabrás hacer» pasa del perfil de egreso a una tarjeta de «¿Por qué estudiar…?».
+- Frase naranja del hero: tres verbos («Analiza. Diseña. Dirige.», del perfil de egreso).
+- Campus Norte y Sur en chip, metadatos, FAQ, dirección del marcado y formulario.
