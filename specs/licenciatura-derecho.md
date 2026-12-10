@@ -1,7 +1,7 @@
 # Licenciatura en Derecho · ficha de página
 
 - Archivo: `licenciatura-derecho.html` + `licenciatura-derecho.css`; imágenes en `assets/derecho/`.
-- Molde: `psicologia.html` (misma área, Ciencias Sociales y Derecho). Mismos módulos, mismo orden, mismo diseño; `psicologia.html` no se tocó. La hoja propia solo trae lo que impone Derecho: 10 pestañas (5 + 5), nota de regionales, fortalezas bajo el perfil, cuatro logos en la tarjeta de Estados Unidos, chips de Legañol como ligas y el showcase de Instalaciones (en Psicología vive en `psicologia-anim.css`, que esta página no carga).
+- Molde: `psicologia.html` (misma área, Ciencias Sociales y Derecho). Mismos módulos, mismo orden, mismo diseño; `psicologia.html` no se tocó. La hoja propia solo trae lo que impone Derecho: 10 pestañas (5 + 5), nota de regionales, cuatro logos en la tarjeta de Estados Unidos, chips de Legañol como ligas y el showcase de Instalaciones (en Psicología vive en `psicologia-anim.css`, que esta página no carga).
 - Estado: en revisión (prototipo, `noindex,nofollow`). Creada el 3-dic-2026 (MARA-303, sigue a MARA-299).
 
 ## Fuentes
@@ -17,13 +17,13 @@
 | Hero | Claim «Investiga. Argumenta. Defiende.» (folleto p. 7). Chips: 10 semestres, presencial, Norte - Sur. Video de la Facultad de la página oficial (YouTube `_SjpNtkbXuo`). Foto: cabecera de la página oficial. |
 | ¿Es para ti? | Respuesta directa (entrevista: método de caso, dignidad de la persona). Tarjetas: motivaciones de la entrevista y mensaje clave 1 del plan. Chips: ramas de la entrevista. |
 | ¿Por qué? | Método de caso (entrevista); juicios orales (folleto p. 4, entrevista); +70 convenios y trabajo desde 3.er semestre (entrevista); CONFEDE (folleto p. 9) y «Lisa y Llana» (folleto p. 3); ejercer fuera (entrevista, página oficial); Legañol (documento de cambios). |
-| Perfil | Folleto p. 7 en segunda persona; fortalezas de la entrevista. 507 créditos (Profesional 411 + Anáhuac 54 + Interdisciplinario 42). |
+| Perfil | Folleto p. 7 en segunda persona. Las fortalezas de la entrevista van como tarjeta en «¿Por qué estudiar Derecho en la Anáhuac?» (pedido de la clienta, 10-dic-2026). 507 créditos (Profesional 411 + Anáhuac 54 + Interdisciplinario 42). |
 | Plan | Folleto p. 9, igual a la página oficial: 10 semestres; cada uno cuadra con su total (45, 54×6, 51, 48, 39). Regionales en nota. |
 | Campo laboral | Folleto p. 8, en 7 ámbitos; la intro responde la objeción «¿carrera saturada?» del plan. |
 | Internacional | Texto de la entrevista. Programa 5+1 (página oficial; Saint Mary's lo agrega el documento de cambios). Nebrija: 3 títulos (página oficial), 7 años (documento de cambios). |
 | Instalaciones | Sala de juicios orales (folleto, plan) y aulas equipadas (entrevista). |
 | Claustro | Director desde el 1-jun-2026 (documento de cambios; foto del micrositio). Coordinadora académica bicampus (página oficial). Sin retratos de relleno: silueta neutra. |
-| Vinculación | 17 logos del mosaico del micrositio; 11 convenios internacionales del micrositio; 6 destinos de intercambio del documento de cambios. |
+| Vinculación | 17 logos del mosaico del micrositio; 11 convenios internacionales del micrositio. Solo convenios y vinculaciones: el grupo de destinos de intercambio se quitó por pedido de la clienta (10-dic-2026). |
 | FAQ | 10 preguntas con su FAQPage; mismo texto en acordeón y marcado. |
 
 ## Lo que no se usó
