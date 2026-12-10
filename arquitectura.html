@@ -1,0 +1,1520 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Licenciatura en Arquitectura | Universidad Anáhuac México</title>
+    <meta
+      name="description"
+      content="Estudia la Licenciatura en Arquitectura en la Universidad Anáhuac México: diseña y construye espacios sostenibles con tecnología de fabricación digital. Conoce el plan."
+    />
+    <meta property="og:title" content="Licenciatura en Arquitectura — Universidad Anáhuac México" />
+    <meta
+      property="og:description"
+      content="Planea, innova y construye. Diseña espacios sostenibles con tecnología de fabricación digital en el FabLab y un taller de proyectos desde el primer día."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&family=Zilla+Slab:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/svg+xml" href="assets/logotipo-anahuac-web.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <!-- El molde entero vive en psicologia.css: esta página no estrena
+         componentes. arquitectura.css solo lleva las desviaciones de retícula
+         que impone su contenido (10 pestañas por semestre, el slider de
+         instalaciones de la Facultad y los grupos de texto de M9). -->
+    <link rel="stylesheet" href="psicologia.css" />
+    <link rel="stylesheet" href="arquitectura.css" />
+
+    <!-- Datos estructurados: BreadcrumbList, Course y CollegeOrUniversity.
+         El FAQPage va junto a su módulo (11). -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "Inicio.html" },
+          { "@type": "ListItem", "position": 2, "name": "Oferta Académica", "item": "oferta-academica.html" },
+          { "@type": "ListItem", "position": 3, "name": "Comunicación, Arquitectura y Diseño" },
+          { "@type": "ListItem", "position": 4, "name": "Arquitectura" }
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Course",
+        "name": "Licenciatura en Arquitectura",
+        "description": "Como egresado de Arquitectura de la Anáhuac das soluciones a los grandes retos del espacio habitable: diseñas y ejecutas proyectos, coordinas obras y desarrollas espacios inmobiliarios, tanto en despachos y constructoras como en el sector público, la academia y la investigación.",
+        "timeRequired": "P5Y",
+        "educationalCredentialAwarded": "Licenciatura",
+        "numberOfCredits": 439.5,
+        "provider": {
+          "@type": "CollegeOrUniversity",
+          "name": "Universidad Anáhuac México",
+          "url": "https://www.anahuac.mx/mexico/",
+          "address": [
+            {
+              "@type": "PostalAddress",
+              "name": "Campus Norte",
+              "streetAddress": "Av. Universidad Anáhuac 46, Lomas Anáhuac",
+              "addressLocality": "Huixquilucan",
+              "addressRegion": "Estado de México",
+              "addressCountry": "MX"
+            },
+            {
+              "@type": "PostalAddress",
+              "name": "Campus Sur",
+              "streetAddress": "Av. de los Tanques 865, Torres de Potrero",
+              "addressLocality": "Álvaro Obregón",
+              "addressRegion": "Ciudad de México",
+              "addressCountry": "MX"
+            }
+          ]
+        }
+      }
+    </script>
+  </head>
+  <!-- Dos alcances en el body y cada uno hace algo distinto:
+
+       `pagina-carrera` es el del MOLDE YA CORREGIDO. Trae de entrada las diez
+       correcciones que subieron a psicologia.css el 2026-08-31 —medida de línea,
+       escala de titulares, CTA del hero, ritmo vertical, campus alineado, FAQ
+       acotado, campo bloqueado del formulario, texto de botón centrado y el
+       perfil de egreso en escritorio y en móvil—. Esta página nace con ellas: no
+       repitas esa revisión aquí. Lo comparte con psicologia.html y nutricion.html.
+
+       `pagina-arquitectura` acota a esta página lo suyo propio, que vive en
+       arquitectura.css: las 10 pestañas por semestre, el slider de
+       instalaciones de la Facultad y los grupos de texto de M9.
+
+       Ver design/CHANGELOG.md (2026-08-31) para el detalle de la promoción. -->
+  <body class="pagina-carrera pagina-arquitectura">
+    <header class="site-header">
+      <a class="logo-link" href="Inicio.html" aria-label="Universidad Anáhuac México">
+        <img src="assets/logo-anahuac.svg" alt="Anáhuac México" />
+      </a>
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <a href="oferta-academica.html" class="is-active">Licenciaturas</a>
+        <div class="nav-dropdown">
+          <button type="button" aria-expanded="false">
+            <span class="arrow-down"></span>
+            Admisiones
+          </button>
+          <div class="dropdown-panel" role="menu">
+            <a href="proceso-de-admision.html" role="menuitem">Proceso de admisión</a>
+            <a href="#" role="menuitem">Fechas de examen</a>
+            <a href="#" role="menuitem">Revalidación y equivalencia</a>
+            <a href="#" role="menuitem">Curso para examen de admisión</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button type="button" aria-expanded="false">
+            <span class="arrow-down"></span>
+            Costos y apoyos
+          </button>
+          <div class="dropdown-panel" role="menu">
+            <a href="apoyos-economicos.html" role="menuitem">Apoyos económicos</a>
+            <a href="#" role="menuitem">Financiamiento</a>
+            <a href="#" role="menuitem">Concursos</a>
+          </div>
+        </div>
+        <div class="nav-dropdown">
+          <button type="button" aria-expanded="false">
+            <span class="arrow-down"></span>
+            Vida universitaria
+          </button>
+          <div class="dropdown-panel" role="menu">
+            <a href="estudia-con-nosotros.html" role="menuitem">Estudia con nosotros</a>
+            <a href="estudia-con-nosotros.html#experiencia" role="menuitem">Experiencia</a>
+            <a href="estudia-con-nosotros.html#eventos" role="menuitem">Eventos</a>
+            <a href="foraneos.html" role="menuitem">Foráneos</a>
+            <a href="campus-norte.html" role="menuitem">Campus Norte</a>
+            <a href="campus-sur.html" role="menuitem">Campus Sur</a>
+          </div>
+        </div>
+        <a href="#">Foráneos</a>
+      </nav>
+
+      <a class="btn btn-dark nav-contact" href="#solicita">Contacto</a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <div class="mobile-menu" aria-hidden="true">
+      <div class="mobile-menu-panel">
+        <a href="oferta-academica.html" class="is-active">Licenciaturas</a>
+        <button class="mobile-subnav" type="button" aria-expanded="false">
+          <span class="arrow-down"></span>
+          Admisiones
+        </button>
+        <div class="mobile-submenu">
+          <a href="proceso-de-admision.html">Proceso de admisión</a>
+          <a href="#">Fechas de examen</a>
+          <a href="#">Revalidación y equivalencia</a>
+          <a href="#">Curso para examen de admisión</a>
+        </div>
+        <button class="mobile-subnav" type="button" aria-expanded="false">
+          <span class="arrow-down"></span>
+          Costos y apoyos
+        </button>
+        <div class="mobile-submenu">
+          <a href="apoyos-economicos.html">Apoyos económicos</a>
+          <a href="#">Financiamiento</a>
+          <a href="#">Concursos</a>
+        </div>
+        <button class="mobile-subnav" type="button" aria-expanded="false">
+          <span class="arrow-down"></span>
+          Vida universitaria
+        </button>
+        <div class="mobile-submenu">
+          <a href="estudia-con-nosotros.html">Estudia con nosotros</a>
+          <a href="estudia-con-nosotros.html#experiencia">Experiencia</a>
+          <a href="estudia-con-nosotros.html#eventos">Eventos</a>
+          <a href="campus-norte.html">Campus Norte</a>
+          <a href="campus-sur.html">Campus Sur</a>
+        </div>
+        <a href="#">Foráneos</a>
+        <a class="btn btn-dark mobile-contact" href="#solicita">Contacto</a>
+      </div>
+    </div>
+
+    <main>
+      <!-- ===== 1. HERO · [AIDA: Atención] =====
+           Exactamente 3 chips y sin chip de RVOE: el RVOE vive como enlace
+           discreto al cierre del plan de estudios (M5).
+
+           El SUBTÍTULO bajo el claim es obligatorio y no se elimina: es donde
+           entra la keyword principal —«carrera de Arquitectura»— en las primeras
+           100 palabras, y donde arranca la respuesta a la objeción de
+           empleabilidad que sostiene toda la página. El claim «Planea. Innova.
+           Construye.» viene del folleto de la Facultad de Arquitectura.
+
+           El breadcrumb NO enlaza el área: la página del área de Comunicación,
+           Arquitectura y Diseño todavía no existe en el repositorio y un enlace
+           roto es peor que ninguno. En cuanto exista, se enlaza. -->
+      <section class="lic-hero lic-hero--titulo-largo section-pad" id="inicio">
+        <div class="container lic-hero-inner">
+          <div class="lic-hero-copy">
+            <nav class="lic-breadcrumb" aria-label="Ruta de navegación">
+              <ol>
+                <li><a href="Inicio.html">Inicio</a></li>
+                <li><a href="oferta-academica.html">Oferta Académica</a></li>
+                <li>Comunicación, Arquitectura y Diseño</li>
+                <li aria-current="page">Arquitectura</li>
+              </ol>
+            </nav>
+
+            <p class="tagline reveal" data-reveal><span></span>Comunicación, Arquitectura y Diseño</p>
+            <h1 class="reveal" data-reveal><span class="lic-hero-pre">Licenciatura en</span> Arquitectura</h1>
+            <p class="lic-hero-claim reveal" data-reveal>Planea. Innova. Construye.</p>
+
+            <ul class="lic-chips reveal" data-reveal>
+              <li class="lic-chip">10 semestres</li>
+              <li class="lic-chip">Modalidad presencial</li>
+              <li class="lic-chip">Norte - Sur</li>
+            </ul>
+
+          </div>
+
+          <div class="lic-hero-media reveal" data-reveal>
+            <!-- [PENDIENTE] ID del video institucional de Arquitectura y
+                 fotografía real del taller de proyectos / FabLab.
+
+                 Va sin `data-yt-id` y sin el botón de play a propósito: script.js
+                 solo engancha los elementos que tienen el atributo, y con un id
+                 vacío el clic abriría un embed roto de YouTube. Cuando llegue el
+                 ID hay que devolver las dos cosas:
+                   <div class="video-card" data-yt-id="XXXXXXXXXXX">
+                   <button class="video-play-btn" type="button"
+                     aria-label="Reproducir video de la Licenciatura en Arquitectura">…</button>
+
+                 [PENDIENTE] Foto real del taller de proyectos o del FabLab en uso. -->
+            <div class="video-card">
+              <img
+                src="assets/evento.jpg"
+                alt="Estudiante de Arquitectura de la Universidad Anáhuac México trabajando en una maqueta en el taller de proyectos."
+                width="1920"
+                height="1440"
+                fetchpriority="high"
+              />
+            </div>
+            <div class="button-row">
+              <a class="btn btn-dark" href="#solicita">Solicitar información</a>
+              <a class="btn btn-light" href="#plan-estudios">Explorar licenciatura</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 2. ¿Es para ti? · [AIDA: Interés] =====
+           La intro abre con «La carrera de Arquitectura», variante gramatical de
+           la keyword principal. La keyword literal —«arquitectura carrera»— NO se
+           usa en ningún encabezado: es un orden de palabras de buscador, no una
+           frase en español. No forzar la sintaxis. -->
+      <section class="lic-afinidad section-pad" id="afinidad">
+        <div class="container">
+          <div class="section-intro wide reveal" data-reveal>
+            <p class="tagline"><span></span>¿Es para ti?</p>
+            <h2>¿Te imaginas diseñando y construyendo los espacios donde vivirá la gente?</h2>
+            <p>La carrera de Arquitectura es para ti si te reconoces en lo siguiente.</p>
+          </div>
+
+          <ul class="afinidad-grid reveal" data-reveal>
+            <li class="afinidad-card">
+              <span class="afinidad-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2.5" y="6.5" width="13" height="11" rx="2" /><path d="M15.5 10.5l5-3v9l-5-3z" />
+                </svg>
+              </span>
+              <p>Tienes perfil físico-matemático y, a la vez, una mente creativa que no deja de imaginar cómo podrían ser los espacios.</p>
+            </li>
+            <li class="afinidad-card">
+              <span class="afinidad-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4.5" width="18" height="12" rx="2" /><path d="M8 20.5h8" /><path d="M12 16.5v4" /><path d="M7.5 12.5l2.5-3 2.5 2.5 4-4.5" />
+                </svg>
+              </span>
+              <p>Te atrae resolver problemas reales: cómo se vive, se habita y se construye un espacio, no solo cómo se ve.</p>
+            </li>
+            <li class="afinidad-card">
+              <span class="afinidad-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 10.5v3A1.5 1.5 0 0 0 5.5 15H7l6 4V5L7 9H5.5A1.5 1.5 0 0 0 4 10.5z" /><path d="M16.5 9a4 4 0 0 1 0 6" />
+                </svg>
+              </span>
+              <p>Te mueve la sustentabilidad y quieres diseñar un mejor hábitat para las personas y su entorno.</p>
+            </li>
+            <li class="afinidad-card">
+              <span class="afinidad-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 6.5C10.5 5.2 8.4 4.5 6 4.5H3.5v13H6c2.4 0 4.5.7 6 2" /><path d="M12 6.5c1.5-1.3 3.6-2 6-2h2.5v13H18c-2.4 0-4.5.7-6 2" /><path d="M12 6.5v15" />
+                </svg>
+              </span>
+              <p>Quieres dominar herramientas de vanguardia —modelado digital, corte láser, impresión 3D— para llevar tus ideas de la maqueta a la obra.</p>
+            </li>
+          </ul>
+
+          <div class="afinidad-enfoque reveal" data-reveal>
+            <p>En la Anáhuac te formas como arquitecto donde <strong>ciencia, arte y práctica se unen</strong>: proyectas, construyes y piensas de forma crítica a lo largo de toda la carrera, con un taller de proyectos que funciona como una oficina profesional desde el primer semestre.</p>
+            <div class="afinidad-tags">
+              <div class="afinidad-tag-group">
+                <span class="afinidad-tag-label">Proyectas</span>
+                <ul>
+                  <li class="lic-chip">Diseño arquitectónico</li>
+                  <li class="lic-chip">Urbanismo</li>
+                  <li class="lic-chip">Modelado digital</li>
+                  <li class="lic-chip">Fabricación digital</li>
+                </ul>
+              </div>
+              <div class="afinidad-tag-group">
+                <span class="afinidad-tag-label">Construyes</span>
+                <ul>
+                  <li class="lic-chip">Estructuras</li>
+                  <li class="lic-chip">Edificación</li>
+                  <li class="lic-chip">Instalaciones</li>
+                  <li class="lic-chip">Sustentabilidad</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 3. ¿Por qué estudiar Arquitectura en la Anáhuac? · [AIDA: Interés] =====
+           Exactamente 6 tarjetas. ⚠️ SIN tarjeta de acreditaciones (instrucción de
+           la clienta para toda el área). Aquí NO se lista el inventario de
+           instalaciones —va en M7— ni los convenios —van en M9—. El FabLab es la
+           primera tarjeta: la enuncia y enlaza (su desarrollo va en M6 y M7).
+           Layout: carrusel sticky a la izquierda + las seis razones como tarjetas. -->
+      <section class="arq-porque2 section-pad" id="por-que">
+        <div class="container">
+          <div class="section-intro wide reveal" data-reveal>
+            <p class="tagline"><span></span>¿Por qué la Anáhuac?</p>
+            <h2>¿Por qué estudiar Arquitectura en la Anáhuac?</h2>
+            <p>No solo aprendes teoría: proyectas, construyes y experimentas con tecnología de fabricación digital desde tus primeros semestres, con un modelo centrado en la persona.</p>
+          </div>
+
+          <div class="arq-porque2-layout">
+            <div class="arq-porque2-media reveal" data-reveal>
+              <div class="campus-slider" data-campus-slider>
+                <div class="campus-slider-viewport">
+                  <ul class="campus-slides">
+                    <li><img src="assets/evento.jpg" alt="Estudiantes de Arquitectura operando una máquina de corte láser en el FabLab, Universidad Anáhuac México" loading="lazy" /></li>
+                    <li><img src="assets/evento.jpg" alt="Taller de proyectos de la Facultad de Arquitectura, Universidad Anáhuac México" loading="lazy" /></li>
+                    <li><img src="assets/evento.jpg" alt="Estudiantes de Arquitectura trabajando en maquetas, Universidad Anáhuac México" loading="lazy" /></li>
+                    <li><img src="assets/evento.jpg" alt="Impresión 3D en el FabLab de la Facultad de Arquitectura, Universidad Anáhuac México" loading="lazy" /></li>
+                    <li><img src="assets/evento.jpg" alt="Estudiantes de Arquitectura revisando un plano en el taller de proyectos, Universidad Anáhuac México" loading="lazy" /></li>
+                  </ul>
+                </div>
+                <button class="campus-slider-arrow campus-slider-prev" type="button" aria-label="Imagen anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6" /></svg></button>
+                <button class="campus-slider-arrow campus-slider-next" type="button" aria-label="Imagen siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg></button>
+                <div class="campus-slider-dots" aria-label="Instalaciones de la Facultad"></div>
+              </div>
+              <a class="porque-link arq-porque2-link" href="#instalaciones">Ver instalaciones <span aria-hidden="true">›</span></a>
+            </div>
+            <div class="arq-porque2-cards">
+              <article class="porque-card reveal" data-reveal>
+                <span class="porque-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2.5" y="6.5" width="13" height="11" rx="2" /><path d="M15.5 10.5l5-3v9l-5-3z" />
+                  </svg>
+                </span>
+                <h3>FabLab: fabricación digital de vanguardia</h3>
+                <p>Usa la última generación de tecnología en fabricación digital —corte láser, impresión 3D y realidad aumentada— para llevar tus proyectos de la idea a la maqueta y a la obra con mayor precisión.</p>
+                <a class="porque-link" href="#instalaciones">Conoce el FabLab <span aria-hidden="true">›</span></a>
+              </article>
+
+              <article class="porque-card reveal" data-reveal>
+                <span class="porque-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 20.5V4.5" /><path d="M4 17l4.5-4 3.5 3 4-5 4 4.5" /><path d="M4 20.5h16.5" />
+                  </svg>
+                </span>
+                <h3>Taller de proyectos desde el día uno</h3>
+                <p>El eje de tu carrera es el Taller de Proyectos: un esquema de taller continuo que te entrena, desde el primer semestre, como si ya trabajaras en un despacho de arquitectura.</p>
+              </article>
+
+              <article class="porque-card reveal" data-reveal>
+                <span class="porque-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="2.2" /><path d="M8.6 8.6a4.8 4.8 0 0 0 0 6.8M15.4 15.4a4.8 4.8 0 0 0 0-6.8" /><path d="M6.2 6.2a8.2 8.2 0 0 0 0 11.6M17.8 17.8a8.2 8.2 0 0 0 0-11.6" />
+                  </svg>
+                </span>
+                <h3>Formación integral: arte, ciencia y técnica</h3>
+                <p>Desarrollas por igual tus competencias artísticas y técnicas, con bases sólidas para responder a los desafíos de habitabilidad y urbanismo de una sociedad globalizada.</p>
+              </article>
+
+              <article class="porque-card reveal" data-reveal>
+                <span class="porque-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="7" cy="7.5" r="2.6" /><circle cx="17" cy="7.5" r="2.6" /><circle cx="12" cy="16" r="2.6" /><path d="M9.3 8.8l1.6 4.9M14.7 8.8l-1.6 4.9M9.6 7.5h4.8" />
+                  </svg>
+                </span>
+                <h3>Vinculación con el gremio y egresados</h3>
+                <p>Te formas en contacto con despachos, arquitectos en activo y una comunidad de egresados: presentas tus proyectos finales ante sinodales externos y participas en cátedras dentro de despachos reconocidos.</p>
+                <a class="porque-link" href="#colaboradores">Conoce con quién te vinculas <span aria-hidden="true">›</span></a>
+              </article>
+
+              <article class="porque-card reveal" data-reveal>
+                <span class="porque-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="9" r="6" /><path d="M8.5 13.7L7 21l5-2.8L17 21l-1.5-7.3" />
+                  </svg>
+                </span>
+                <h3>Visión global e internacional</h3>
+                <p>Enriquece tu formación con intercambios, viajes académicos, concursos internacionales y la posibilidad de doble titulación en Europa, respaldada por más de 250 convenios con universidades de todo el mundo.</p>
+              </article>
+
+              <article class="porque-card reveal" data-reveal>
+                <span class="porque-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9.5 3.5v5.2L5.2 17a1.6 1.6 0 0 0 1.4 2.4h10.8a1.6 1.6 0 0 0 1.4-2.4l-4.3-8.3V3.5" /><path d="M8.5 3.5h7" /><path d="M7.8 14.5h8.4" />
+                  </svg>
+                </span>
+                <h3>Diseño con compromiso sustentable</h3>
+                <p>Proyectas pensando en la eficiencia, la tecnología y el impacto ambiental: la sustentabilidad del espacio habitable atraviesa todo tu plan de estudios.</p>
+              </article>
+            </div>
+          </div>
+          <div class="porque-plan reveal" data-reveal>
+            <div class="porque-plan-copy">
+              <p class="porque-plan-text"><strong class="porque-plan-lead">Prepárate para ser el arquitecto que quieres ser</strong> y la persona que quieres llegar a ser. Nuestro Modelo Anáhuac integra tu carrera en tres bloques —Profesional, Anáhuac e Interdisciplinario— para que curses materias de otras licenciaturas y sumes un <span class="plan-minors-gloss-term">Minor</span> a tu formación en Arquitectura.<!-- [VERIFICAR: número exacto de Minors disponibles para Arquitectura en 2026.] --></p>
+            </div>
+            <a class="btn btn-purple porque-plan-cta" href="#plan-estudios">Descubre la formación de un arquitecto Anáhuac</a>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ===== 4. Perfil de egreso · [AIDA: Interés] =====
+           Dos datos duros, como el molde: aquí la duración no tiene matiz que
+           explicar (8 semestres limpios, sin servicio social aparte). La línea de
+           apoyo bajo los números sí va: es el desglose de créditos por bloque del
+           Modelo 2025, que es el que enlaza el RVOE.
+           [PLACEHOLDER] fotografía real de una isla de postproducción. -->
+      <section class="lic-plan section-pad" id="perfil-egreso">
+        <div class="container">
+          <div class="plan-top">
+            <div class="plan-top-copy">
+              <div class="section-intro wide reveal" data-reveal>
+                <p class="tagline"><span></span>Perfil de egreso</p>
+                <h2>¿Con qué perfil egresas de la Licenciatura en Arquitectura?</h2>
+              </div>
+
+              <article class="plan-card plan-perfil reveal" data-reveal>
+                <h3>Perfil de egreso</h3>
+                <ul class="plan-perfil-list">
+                  <li>Emprendes proyectos arquitectónicos con las cualidades necesarias para responder a los desafíos de habitabilidad y urbanismo de una sociedad globalizada.</li>
+                  <li>Integras el dominio de las técnicas y las habilidades de vanguardia propias de la arquitectura.</li>
+                  <li>Comunicas de manera gráfica y verbal tus proyectos, con un liderazgo comprometido con la innovación, la sustentabilidad y una profunda vocación de servicio.</li>
+                </ul>
+              </article>
+
+              <article class="plan-card plan-aeo arq-aeo reveal" data-reveal>
+                <h3>¿Cuánto dura la carrera de Arquitectura?</h3>
+                <div class="plan-aeo-datos">
+                  <p class="plan-aeo-dato">
+                    <strong>10</strong>
+                    <span>Semestres (5 años)</span>
+                  </p>
+                  <p class="plan-aeo-dato">
+                    <strong>439.5</strong>
+                    <span>Créditos totales</span>
+                  </p>
+                </div>
+              </article>
+            </div>
+
+            <div class="plan-top-media reveal" data-reveal>
+              <!-- [PENDIENTE] Foto real: estudiante de Arquitectura presentando una maqueta de un proyecto urbano. -->
+              <img
+                src="assets/evento.jpg"
+                alt="Estudiante de Arquitectura de la Anáhuac presentando una maqueta de un proyecto urbano."
+                width="1000"
+                height="1333"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 5. Plan de estudios · [AIDA: Interés] =====
+           ⚠️ Las pestañas son 10 y van POR SEMESTRE (carrera de 5 años). El eje
+           vertebrador es el Taller de Proyectos (Proyectos I–X): la materia con
+           más créditos. Fuente: «Plan de referencia» del folleto (Modelo 2025).
+           No reordenar materias. Con 10 tabs, revisa el scroll horizontal de la
+           barra en tablet; en móvil se usa el <select>.
+
+           Decisión de la clienta (aplicada a todas las carreras): los créditos por
+           materia NO se muestran; solo los totales por bloque viven en M4
+           (343.5 / 54 / 42). Viñeta por bloque: turquesa = Profesional (default) ·
+           plan-sem-item--anahuac = Anáhuac · plan-sem-item--inter = Interdisciplinario.
+
+           El RVOE va aquí como enlace discreto, nunca como chip del hero, y
+           enlazará el plan 2025. -->
+      <section class="lic-plan-est section-pad" id="plan-estudios">
+        <div class="container">
+          <div class="section-intro wide reveal" data-reveal>
+            <p class="tagline"><span></span>Plan de estudios</p>
+            <h2>¿Cuál es el plan de estudios de la Licenciatura en Arquitectura?</h2>
+          </div>
+
+          <div class="plan-tabs reveal" data-reveal>
+            <label class="sr-only" for="plan-sem-select">Selecciona un semestre del plan</label>
+            <select class="plan-tabs-select js-select" id="plan-sem-select" aria-label="Selecciona un semestre del plan">
+                <option value="tab-sem1">Semestre 1</option>
+                <option value="tab-sem2">Semestre 2</option>
+                <option value="tab-sem3">Semestre 3</option>
+                <option value="tab-sem4">Semestre 4</option>
+                <option value="tab-sem5">Semestre 5</option>
+                <option value="tab-sem6">Semestre 6</option>
+                <option value="tab-sem7">Semestre 7</option>
+                <option value="tab-sem8">Semestre 8</option>
+                <option value="tab-sem9">Semestre 9</option>
+                <option value="tab-sem10">Semestre 10</option>
+            </select>
+            <div class="plan-tabs-nav" role="tablist" aria-label="Asignaturas por semestre">
+                <button class="plan-tab is-active" type="button" role="tab" id="tab-sem1" aria-controls="panel-sem1" aria-selected="true">Semestre<span class="plan-tab-num">1</span></button>
+                <button class="plan-tab" type="button" role="tab" id="tab-sem2" aria-controls="panel-sem2" aria-selected="false" tabindex="-1">Semestre<span class="plan-tab-num">2</span></button>
+                <button class="plan-tab" type="button" role="tab" id="tab-sem3" aria-controls="panel-sem3" aria-selected="false" tabindex="-1">Semestre<span class="plan-tab-num">3</span></button>
+                <button class="plan-tab" type="button" role="tab" id="tab-sem4" aria-controls="panel-sem4" aria-selected="false" tabindex="-1">Semestre<span class="plan-tab-num">4</span></button>
+                <button class="plan-tab" type="button" role="tab" id="tab-sem5" aria-controls="panel-sem5" aria-selected="false" tabindex="-1">Semestre<span class="plan-tab-num">5</span></button>
+                <button class="plan-tab" type="button" role="tab" id="tab-sem6" aria-controls="panel-sem6" aria-selected="false" tabindex="-1">Semestre<span class="plan-tab-num">6</span></button>
+                <button class="plan-tab" type="button" role="tab" id="tab-sem7" aria-controls="panel-sem7" aria-selected="false" tabindex="-1">Semestre<span class="plan-tab-num">7</span></button>
+                <button class="plan-tab" type="button" role="tab" id="tab-sem8" aria-controls="panel-sem8" aria-selected="false" tabindex="-1">Semestre<span class="plan-tab-num">8</span></button>
+                <button class="plan-tab" type="button" role="tab" id="tab-sem9" aria-controls="panel-sem9" aria-selected="false" tabindex="-1">Semestre<span class="plan-tab-num">9</span></button>
+                <button class="plan-tab" type="button" role="tab" id="tab-sem10" aria-controls="panel-sem10" aria-selected="false" tabindex="-1">Semestre<span class="plan-tab-num">10</span></button>
+            </div>
+
+              <div class="plan-tab-panel is-active" role="tabpanel" id="panel-sem1" aria-labelledby="tab-sem1" tabindex="0">
+                <ul class="plan-sem-list">
+                  <li>Proyectos I: Fundamentos de diseño y composición</li>
+                  <li>Taller de modelos básicos</li>
+                  <li>Croquis básico</li>
+                  <li>Dibujo técnico básico</li>
+                  <li>Geometría</li>
+                  <li>Arquitectura de la antigüedad a la Edad Media</li>
+                  <li class="plan-sem-item--anahuac">Ser universitario</li>
+                </ul>
+              </div>
+
+              <div class="plan-tab-panel" role="tabpanel" id="panel-sem2" aria-labelledby="tab-sem2" tabindex="0" hidden>
+                <ul class="plan-sem-list">
+                  <li>Proyectos II: Espacio arquitectónico y contexto</li>
+                  <li>Dibujo técnico asistido por computadora</li>
+                  <li>Croquis avanzado</li>
+                  <li>Análisis de programas y conceptos arquitectónicos</li>
+                  <li>Estática para arquitectura</li>
+                  <li>Arquitectura del Renacimiento al Siglo XIX</li>
+                  <li class="plan-sem-item--anahuac">Antropología fundamental</li>
+                  <li class="plan-sem-item--inter">Taller o actividad electiva</li>
+                </ul>
+              </div>
+
+              <div class="plan-tab-panel" role="tabpanel" id="panel-sem3" aria-labelledby="tab-sem3" tabindex="0" hidden>
+                <ul class="plan-sem-list">
+                  <li>Proyectos III: Forma y programa arquitectónico</li>
+                  <li>Arquitectura de interiores</li>
+                  <li>Introducción al urbanismo</li>
+                  <li>Resistencia de materiales</li>
+                  <li>Modelado digital básico</li>
+                  <li>Arquitectura prehispánica y colonial</li>
+                  <li>Instalaciones básicas</li>
+                  <li class="plan-sem-item--anahuac">Ética</li>
+                  <li class="plan-sem-item--anahuac">Liderazgo y Desarrollo Personal</li>
+                </ul>
+              </div>
+
+              <div class="plan-tab-panel" role="tabpanel" id="panel-sem4" aria-labelledby="tab-sem4" tabindex="0" hidden>
+                <ul class="plan-sem-list">
+                  <li>Proyectos IV: Espacio arquitectónico y urbano</li>
+                  <li>Modelado digital avanzado</li>
+                  <li>Edificación básica</li>
+                  <li>Taller de representación gráfica</li>
+                  <li>Taller de modelos avanzados</li>
+                  <li>Estructuras de mampostería</li>
+                  <li>Sociología urbana</li>
+                  <li class="plan-sem-item--anahuac">Humanismo clásico y contemporáneo</li>
+                  <li class="plan-sem-item--inter">Habilidades para el emprendimiento</li>
+                </ul>
+              </div>
+
+              <div class="plan-tab-panel" role="tabpanel" id="panel-sem5" aria-labelledby="tab-sem5" tabindex="0" hidden>
+                <ul class="plan-sem-list">
+                  <li>Proyectos V: Expresión arquitectónica</li>
+                  <li>Sustentabilidad y medio ambiente</li>
+                  <li>Edificación media</li>
+                  <li>Estructuras de concreto reforzado</li>
+                  <li>Arquitectura moderna</li>
+                  <li>Teoría y crítica de la arquitectura</li>
+                  <li class="plan-sem-item--anahuac">Persona y trascendencia</li>
+                  <li class="plan-sem-item--inter">Emprendimiento e innovación</li>
+                </ul>
+              </div>
+
+              <div class="plan-tab-panel" role="tabpanel" id="panel-sem6" aria-labelledby="tab-sem6" tabindex="0" hidden>
+                <ul class="plan-sem-list">
+                  <li>Proyectos VI: Reciclaje arquitectónico</li>
+                  <li>Tratamiento, recolección de agua y energías alternativas</li>
+                  <li>Edificación avanzada</li>
+                  <li>Arquitectura contemporánea</li>
+                  <li>Estructuras de acero para arquitectos</li>
+                  <li>Regional (Arquitectura de paisaje)</li>
+                  <li class="plan-sem-item--anahuac">Liderazgo y equipos de alto desempeño</li>
+                  <li class="plan-sem-item--inter">Taller o actividad electiva</li>
+                </ul>
+              </div>
+
+              <div class="plan-tab-panel" role="tabpanel" id="panel-sem7" aria-labelledby="tab-sem7" tabindex="0" hidden>
+                <ul class="plan-sem-list">
+                  <li>Proyectos VII: Diseño urbano</li>
+                  <li>Electiva profesional (Minor)</li>
+                  <li>Edificación sustentable</li>
+                  <li>Instalaciones especiales</li>
+                  <li>Administración del despacho profesional</li>
+                  <li>Ciclo de vida y permacultura</li>
+                  <li>Formación universitaria A</li>
+                  <li class="plan-sem-item--inter">Asignatura Electiva interdisciplinaria</li>
+                  <li class="plan-sem-item--inter">Taller o actividad electiva</li>
+                </ul>
+              </div>
+
+              <div class="plan-tab-panel" role="tabpanel" id="panel-sem8" aria-labelledby="tab-sem8" tabindex="0" hidden>
+                <ul class="plan-sem-list">
+                  <li>Proyectos VIII: Documentación Ejecutiva</li>
+                  <li>Electiva profesional (Minor)</li>
+                  <li>Coordinación de proyectos y obras</li>
+                  <li>Promoción inmobiliaria</li>
+                  <li>Formación universitaria B</li>
+                  <li class="plan-sem-item--inter">Asignatura Electiva interdisciplinaria</li>
+                </ul>
+              </div>
+
+              <div class="plan-tab-panel" role="tabpanel" id="panel-sem9" aria-labelledby="tab-sem9" tabindex="0" hidden>
+                <ul class="plan-sem-list">
+                  <li>Proyectos IX: Proyecto profesional básico</li>
+                  <li>Electiva profesional (Minor)</li>
+                  <li>Técnicas de diseño digital básico</li>
+                  <li>Administración de obras</li>
+                  <li class="plan-sem-item--anahuac">Asignatura Electiva Anáhuac</li>
+                  <li class="plan-sem-item--inter">Asignatura Electiva interdisciplinaria</li>
+                </ul>
+              </div>
+
+              <div class="plan-tab-panel" role="tabpanel" id="panel-sem10" aria-labelledby="tab-sem10" tabindex="0" hidden>
+                <ul class="plan-sem-list">
+                  <li>Proyectos X: Proyecto profesional avanzado</li>
+                  <li>Electiva profesional (Minor)</li>
+                  <li>Técnicas de diseño digital avanzado</li>
+                  <li class="plan-sem-item--inter">Responsabilidad social y sustentabilidad</li>
+                </ul>
+              </div>
+          </div>
+
+          <div class="plan-bloques reveal" data-reveal>
+            <article class="plan-bloque plan-bloque--prof">
+              <h3>Bloque Profesional</h3>
+              <p>El corazón de tu carrera. Aquí desarrollas las competencias de la profesión —proyecto, edificación, estructuras, instalaciones, urbanismo y gestión de obra— y eliges tus <a class="plan-minors-link" href="https://www.youtube.com/watch?v=IgwjRh2o2x8" target="_blank" rel="noopener" data-yt-modal="IgwjRh2o2x8">Minors</a> —<span class="plan-minors-gloss">diplomas profesionales universitarios</span>— que amplían tu perfil.</p>
+            </article>
+            <article class="plan-bloque plan-bloque--anahuac">
+              <h3>Bloque Anáhuac</h3>
+              <p>El sello que nos distingue. Un espacio de autoconocimiento, ética y sentido de vida que te forma como persona íntegra y como líder de acción positiva, consciente de su vocación y de su impacto en los demás.</p>
+            </article>
+            <article class="plan-bloque plan-bloque--inter">
+              <h3>Bloque Interdisciplinario</h3>
+              <p>Sales de tu carrera para entender el mundo real. Cursas asignaturas de otras disciplinas y conectas saberes que hoy el entorno profesional exige integrados, ampliando tu visión más allá de tu área de estudio.</p>
+            </article>
+          </div>
+
+          <div class="plan-cta reveal" data-reveal>
+            <a class="btn btn-orange" href="#solicita">Descargar plan de estudios</a>
+            <a class="btn btn-light" href="#solicita">Descargar folleto</a>
+          </div>
+
+          <p class="plan-rvoe reveal" data-reveal>
+            <!-- [PENDIENTE/VERIFICAR: liga oficial del RVOE / plan 2025 vigente para Arquitectura.] -->
+            <a class="plan-rvoe-link" href="#" target="_blank" rel="noopener">
+              RVOE SEP · D.O.F. 26/11/1982
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M14 3h7v7" />
+                <path d="M21 3l-9 9" />
+                <path d="M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5" />
+              </svg>
+              <span class="sr-only">(abre el documento oficial del RVOE)</span>
+            </a>
+          </p>
+        </div>
+
+        <!-- Modal de video (Minors): se abre desde el enlace "Minors" del Bloque Profesional -->
+        <div class="plan-video-modal" id="minors-modal" hidden>
+          <div class="plan-video-backdrop" data-close></div>
+          <div class="plan-video-dialog" role="dialog" aria-modal="true" aria-label="Video sobre los Minors de la Anáhuac">
+            <button class="plan-video-close" type="button" data-close aria-label="Cerrar video">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <path d="M6 6l12 12M18 6L6 18" />
+              </svg>
+            </button>
+            <div class="plan-video-frame" data-yt-target></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 6. Campo laboral · [AIDA: Deseo] =====
+           ⚠️ Este módulo responde la objeción de empleabilidad. En positivo: la
+           amplitud del campo laboral es el argumento.
+
+           El FabLab aparece aquí en su segundo nivel de profundidad: M3 lo enuncia
+           y enlaza, esta banda lo desarrolla y carga los dos CTAs duros, y M7
+           inventaría las instalaciones. No unifiques ni elimines ninguno.
+
+           [PENDIENTE] Las seis fotos de preview son placeholders; sustituir por
+           seis escenas profesionales reales por ámbito. -->
+      <section class="lic-campo section-pad" id="campo-laboral">
+        <div class="container">
+          <div class="section-intro wide reveal" data-reveal>
+            <p class="tagline"><span></span>Campo laboral</p>
+            <h2>¿Dónde puedes ejercer como arquitecto?</h2>
+            <p>Como egresado de Arquitectura de la Anáhuac das soluciones a los grandes retos del espacio habitable: diseñas y ejecutas proyectos, coordinas obras y desarrollas espacios inmobiliarios, tanto en despachos y constructoras como en el sector público, la academia y la investigación.</p>
+          </div>
+
+          <div class="campo-layout">
+            <div class="campo-list reveal" data-reveal role="group" aria-label="Ámbitos laborales de la Arquitectura">
+              <button type="button" class="campo-tile is-active" aria-pressed="true" data-img="assets/evento.jpg" data-alt="Egresado de Arquitectura de la Anáhuac desarrollando un proyecto en un despacho de arquitectura">
+                <span class="campo-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 20.5V5.5a1 1 0 0 1 1-1h8l6 6v10z" /><path d="M13 4.5V10h6" /><path d="M7.5 14h8M7.5 17h5" />
+                  </svg>
+                </span>
+                <span class="campo-tile-body">
+                  <span class="campo-tile-title">Diseño y proyecto arquitectónico</span>
+                  <span class="campo-tile-desc">Proyectista en despachos de arquitectura; desarrollo de proyectos ejecutivos para obras públicas, privadas, residenciales y civiles.</span>
+                </span>
+                <span class="campo-tile-chevron" aria-hidden="true"></span>
+              </button>
+
+              <button type="button" class="campo-tile" aria-pressed="false" data-img="assets/evento.jpg" data-alt="Egresado de Arquitectura de la Anáhuac coordinando una obra en construcción">
+                <span class="campo-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="4.5" width="18" height="15" rx="2" /><path d="M3 8.5h18M3 15.5h18" /><path d="M7.5 4.5v4M7.5 15.5v4M16.5 4.5v4M16.5 15.5v4" />
+                  </svg>
+                </span>
+                <span class="campo-tile-body">
+                  <span class="campo-tile-title">Construcción y obra</span>
+                  <span class="campo-tile-desc">Constructor y coordinador de obra; servicios, sistemas de instalaciones y equipos para la correcta ejecución de las edificaciones.</span>
+                </span>
+                <span class="campo-tile-chevron" aria-hidden="true"></span>
+              </button>
+
+              <button type="button" class="campo-tile" aria-pressed="false" data-img="assets/evento.jpg" data-alt="Egresado de Arquitectura de la Anáhuac en el desarrollo de un proyecto inmobiliario">
+                <span class="campo-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3.5 5.5h13a1 1 0 0 1 1 1v12H4.5a1 1 0 0 1-1-1z" /><path d="M17.5 9.5h2a1 1 0 0 1 1 1v6.5a1.5 1.5 0 0 1-3 0z" /><path d="M6.5 9h7M6.5 12h7M6.5 15h4" />
+                  </svg>
+                </span>
+                <span class="campo-tile-body">
+                  <span class="campo-tile-title">Desarrollo inmobiliario</span>
+                  <span class="campo-tile-desc">Empresas y corporativos para el desarrollo de espacios inmobiliarios y promoción de proyectos.</span>
+                </span>
+                <span class="campo-tile-chevron" aria-hidden="true"></span>
+              </button>
+
+              <button type="button" class="campo-tile" aria-pressed="false" data-img="assets/evento.jpg" data-alt="Egresado de Arquitectura de la Anáhuac trabajando en un proyecto de urbanismo y paisaje">
+                <span class="campo-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 10.5v3A1.5 1.5 0 0 0 5.5 15H7l6 4V5L7 9H5.5A1.5 1.5 0 0 0 4 10.5z" /><path d="M16.5 9a4 4 0 0 1 0 6" />
+                  </svg>
+                </span>
+                <span class="campo-tile-body">
+                  <span class="campo-tile-title">Urbanismo y paisaje</span>
+                  <span class="campo-tile-desc">Diseño urbano, arquitectura del paisaje e interpretación del comportamiento de la sociedad en medios urbanos, suburbanos y rurales.</span>
+                </span>
+                <span class="campo-tile-chevron" aria-hidden="true"></span>
+              </button>
+
+              <button type="button" class="campo-tile" aria-pressed="false" data-img="assets/evento.jpg" data-alt="Egresado de Arquitectura de la Anáhuac diseñando un espacio interior">
+                <span class="campo-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 20.5V6a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v14.5" /><path d="M3 20.5h18" /><path d="M8.5 9h2M13.5 9h2M8.5 13h2M13.5 13h2" /><path d="M10 20.5v-3.5h4v3.5" />
+                  </svg>
+                </span>
+                <span class="campo-tile-body">
+                  <span class="campo-tile-title">Interiorismo y espacio habitable</span>
+                  <span class="campo-tile-desc">Diseño y arquitectura de interiores y espacios habitables en todas sus escalas.</span>
+                </span>
+                <span class="campo-tile-chevron" aria-hidden="true"></span>
+              </button>
+
+              <button type="button" class="campo-tile" aria-pressed="false" data-img="assets/evento.jpg" data-alt="Egresado de Arquitectura de la Anáhuac en docencia e investigación">
+                <span class="campo-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="8.5" /><path d="M3.5 12h17" /><path d="M12 3.5c2.4 2.6 3.6 5.4 3.6 8.5S14.4 18.4 12 20.5c-2.4-2.1-3.6-5.4-3.6-8.5S9.6 6.1 12 3.5z" />
+                  </svg>
+                </span>
+                <span class="campo-tile-body">
+                  <span class="campo-tile-title">Academia, teoría e investigación · Sector público</span>
+                  <span class="campo-tile-desc">Docencia, investigación y teoría de la arquitectura, y práctica profesional dentro del sector público.</span>
+                </span>
+                <span class="campo-tile-chevron" aria-hidden="true"></span>
+              </button>
+            </div>
+
+            <div class="campo-preview reveal" data-reveal>
+              <!-- 1:1 y no 4:5. El handoff pide 4:5, pero esa proporción está
+                   calibrada para los SIETE ámbitos de Psicología; con seis, la
+                   columna de tiles termina 175px antes que la imagen. Mismo ajuste
+                   que Nutrición, que también tiene seis. -->
+              <img class="campo-media" src="assets/evento.jpg" alt="Egresado de Arquitectura de la Anáhuac en un entorno profesional" width="1000" height="750" />
+            </div>
+          </div>
+
+          <!-- BANDA DESTACADA — DOBLE TITULACIÓN INTERNACIONAL. Se reutiliza el
+               componente .campo-band--doble del molde; el slot de la izquierda lleva
+               una foto (320px vía arq-doble-logo), no un logo.
+               [PENDIENTE: fotografía representativa (campus europeo / estudiantes en
+               movilidad). Por ahora se usa el placeholder neutro de campus.] -->
+          <div class="campo-band campo-band--doble reveal" data-reveal>
+            <img
+              class="campo-doble-logo arq-doble-logo"
+              src="assets/evento.jpg"
+              alt="Estudiantes de Arquitectura de la Universidad Anáhuac México en una experiencia internacional"
+              width="600"
+              height="600"
+              loading="lazy"
+            />
+            <div class="campo-doble-copy">
+              <h3 class="campo-doble-title">Doble titulación internacional · Ejerce la Arquitectura en Europa</h3>
+              <p class="campo-doble-text">
+                Obtén un título oficial por parte de la Universidad Anáhuac México y, además, un segundo grado en Arquitectura por la Universidad Francisco de Vitoria (Madrid, España), que te habilita para ejercer en Europa.
+              </p>
+              <div class="campo-cta">
+                <a class="btn btn-orange" href="/admision-general">Iniciar proceso de admisión</a>
+                <a class="btn btn-light" href="#solicita">Solicitar más información</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 7. Instalaciones y campus · [AIDA: Deseo] =====
+           ⚠️ Este es el único módulo con el detalle de instalaciones y es el
+           activo más fuerte de la carrera: va ANTES de las tarjetas de campus y
+           con peso visual propio, no escondido debajo.
+
+           La lista es texto navegable, no una imagen (requisito de accesibilidad
+           del handoff). No estrena componente: es la misma pareja icono + texto
+           de `campus-note`, en una retícula propia de esta página.
+
+           Tercer y último nivel de profundidad del foro: M3 lo enuncia, la banda
+           de M6 lo desarrolla y aquí se inventaría. -->
+      <section class="lic-campus lic-campus--inst section-pad" id="instalaciones">
+        <div class="container">
+          <div class="section-intro wide reveal" data-reveal>
+            <p class="tagline"><span></span>Instalaciones</p>
+            <h2>Instalaciones dónde estudiarás tu licenciatura.</h2>
+            <p>Proyecta, fabrica y experimenta en instalaciones de nivel profesional. El FabLab —nuestro laboratorio de fabricación digital— está presente en <strong>los dos campus</strong>, Norte y Sur, para que lleves tus ideas de la maqueta a la obra.</p>
+          </div>
+
+          <!-- Instalaciones en deslizador (mismo componente `data-campus-slider`,
+               JS en script.js). El FabLab va primero: es el activo más fuerte de
+               la carrera (tercer y último nivel de profundidad: M3 enuncia, banda
+               de M6 desarrolla, aquí se inventaría).
+               [PENDIENTE: fotos reales del FabLab (en ambos campus), Material
+               ConneXion y los talleres de maquetas — son el argumento visual.]
+               [VERIFICAR: Material ConneXion y la biblioteca especializada, ¿en
+               ambos campus o solo en uno? El FabLab ya está confirmado en los dos.] -->
+          <div class="campus-slider lic-inst-slider reveal" data-campus-slider data-reveal>
+            <div class="campus-slider-viewport">
+              <ul class="campus-slides">
+                <li>
+                  <article class="porque-card lic-inst-card">
+                    <img class="lic-inst-foto" src="assets/evento.jpg" alt="FabLab — laboratorio de fabricación digital, Facultad de Arquitectura, Universidad Anáhuac México" loading="lazy" />
+                    <h3>FabLab</h3>
+                  </article>
+                </li>
+                <li>
+                  <article class="porque-card lic-inst-card">
+                    <img class="lic-inst-foto" src="assets/evento.jpg" alt="Biblioteca de Materiales «Material ConneXion», Facultad de Arquitectura, Universidad Anáhuac México" loading="lazy" />
+                    <h3>Biblioteca de Materiales «Material ConneXion»</h3>
+                  </article>
+                </li>
+                <li>
+                  <article class="porque-card lic-inst-card">
+                    <img class="lic-inst-foto" src="assets/evento.jpg" alt="Biblioteca especializada de Diseño y Arquitectura, Universidad Anáhuac México" loading="lazy" />
+                    <h3>Biblioteca especializada de Diseño y Arquitectura</h3>
+                  </article>
+                </li>
+                <li>
+                  <article class="porque-card lic-inst-card">
+                    <img class="lic-inst-foto" src="assets/evento.jpg" alt="Talleres prácticos de modelos y maquetería, Facultad de Arquitectura, Universidad Anáhuac México" loading="lazy" />
+                    <h3>Talleres prácticos</h3>
+                  </article>
+                </li>
+              </ul>
+            </div>
+            <button class="campus-slider-arrow campus-slider-prev" type="button" aria-label="Instalación anterior">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6" /></svg>
+            </button>
+            <button class="campus-slider-arrow campus-slider-next" type="button" aria-label="Instalación siguiente">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg>
+            </button>
+            <div class="campus-slider-dots" aria-label="Instalaciones de la Facultad"></div>
+          </div>
+          <p class="lic-inst-cta reveal" data-reveal>Agenda un tour presencial o una cita virtual <a href="#">aquí</a>.</p>
+        </div>
+      </section>
+
+      <!-- ===== 8. Historias Anáhuac (módulo compartido) · [AIDA: Deseo] =====
+           Componente .stories de Inicio, tal cual (CSS en styles.css, JS en script.js).
+
+           [PENDIENTE] testimonios reales de la Facultad de Arquitectura, con
+           nombre y consentimiento. Las citas van con la plantilla literal a la
+           vista y no con texto de relleno que parezca real.
+
+           ⚠️ No inventes personas, citas ni logros.
+
+           [PLACEHOLDER] Fotografías provisionales (placeholder neutro) hasta tener banco de imágenes de Arquitectura. -->
+      <section class="stories section-pad">
+        <div class="container">
+          <div class="stories-head">
+            <div class="section-intro wide reveal" data-reveal>
+              <h2>Historias Anáhuac</h2>
+              <p>Leones Anáhuac que han transformado sus vidas con nosotros</p>
+            </div>
+            <div class="story-arrows reveal" data-reveal><button type="button">↑</button><button type="button">↓</button></div>
+          </div>
+          <div class="stories-viewport">
+            <div class="stories-track">
+              <!-- Fila 1 — [PENDIENTE] testimonio real de la Facultad de Arquitectura -->
+              <div class="stories-row">
+                <img src="assets/evento.jpg" alt="" width="1000" height="1333" loading="lazy" />
+                <img src="assets/evento.jpg" alt="" width="1000" height="750" loading="lazy" />
+                <blockquote class="quote orange">
+                  <p>"[cita en primera persona]"</p>
+                  <cite>[Nombre] <span>Egresado(a) de Arquitectura, generación [año], Campus [Norte/Sur]</span></cite>
+                </blockquote>
+              </div>
+              <!-- Fila 2 — [PENDIENTE] testimonio real de la Facultad de Arquitectura -->
+              <div class="stories-row">
+                <blockquote class="quote purple">
+                  <p>"[cita en primera persona]"</p>
+                  <cite>[Nombre] <span>Egresado(a) de Arquitectura, generación [año], Campus [Norte/Sur]</span></cite>
+                </blockquote>
+                <img src="assets/evento.jpg" alt="" width="1000" height="750" loading="lazy" />
+                <img src="assets/evento.jpg" alt="" width="1000" height="750" loading="lazy" />
+              </div>
+              <!-- Fila 3 — [PENDIENTE] testimonio real de la Facultad de Arquitectura -->
+              <div class="stories-row">
+                <img src="assets/evento.jpg" alt="" width="1000" height="750" loading="lazy" />
+                <img src="assets/evento.jpg" alt="" width="1000" height="750" loading="lazy" />
+                <blockquote class="quote orange">
+                  <p>"[cita en primera persona]"</p>
+                  <cite>[Nombre] <span>Egresado(a) de Arquitectura, generación [año], Campus [Norte/Sur]</span></cite>
+                </blockquote>
+              </div>
+              <!-- Fila 4 — [PENDIENTE] testimonio real de la Facultad de Arquitectura -->
+              <div class="stories-row">
+                <blockquote class="quote purple">
+                  <p>"[cita en primera persona]"</p>
+                  <cite>[Nombre] <span>Egresado(a) de Arquitectura, generación [año], Campus [Norte/Sur]</span></cite>
+                </blockquote>
+                <img src="assets/evento.jpg" alt="" width="1000" height="750" loading="lazy" />
+                <img src="assets/evento.jpg" alt="" width="1000" height="750" loading="lazy" />
+              </div>
+              <!-- Fila 5 — [PENDIENTE] testimonio real de la Facultad de Arquitectura -->
+              <div class="stories-row">
+                <img src="assets/evento.jpg" alt="" width="1000" height="750" loading="lazy" />
+                <img src="assets/evento.jpg" alt="" width="1000" height="750" loading="lazy" />
+                <blockquote class="quote orange">
+                  <p>"[cita en primera persona]"</p>
+                  <cite>[Nombre] <span>Egresado(a) de Arquitectura, generación [año], Campus [Norte/Sur]</span></cite>
+                </blockquote>
+              </div>
+              <!-- Fila 6 — [PENDIENTE] testimonio real de la Facultad de Arquitectura -->
+              <div class="stories-row">
+                <blockquote class="quote purple">
+                  <p>"[cita en primera persona]"</p>
+                  <cite>[Nombre] <span>Egresado(a) de Arquitectura, generación [año], Campus [Norte/Sur]</span></cite>
+                </blockquote>
+                <img src="assets/evento.jpg" alt="" width="1000" height="750" loading="lazy" />
+                <img src="assets/evento.jpg" alt="" width="1000" height="750" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 9. ¿Con quién te formas? · [AIDA: Deseo] =====
+           Tres grupos: claustro docente (carrusel), Convenios (texto + logos
+           ASINEA/ACSA pendientes) e Internacionalización (texto + tarjetas de
+           universidades por confirmar). La doble titulación se destaca en M6
+           (banda morada), no aquí.
+
+           ⚠️ SIN acreditaciones (instrucción de la clienta para toda el área).
+           ASINEA y ACSA se muestran como vinculación/membresía, no como
+           acreditación.
+
+           [PENDIENTE] nombres, fotos y cargos reales del claustro. Van como
+           «Profesor/a por confirmar» con avatar de iniciales: no se inventan
+           personas ni se usan retratos de otra facultad. -->
+      <section class="lic-colab section-pad" id="colaboradores">
+        <div class="container">
+          <div class="section-intro wide reveal" data-reveal>
+            <p class="tagline"><span></span>Docencia y colaboradores</p>
+            <h2>¿Con quién te formas?</h2>
+            <p>Aprendes de arquitectos en activo —muchos con despachos propios y proyectos reconocidos— y te formas en contacto con el gremio, los egresados y una amplia red internacional.</p>
+          </div>
+
+          <div class="colab-docentes reveal" data-reveal>
+            <div class="colab-docentes-head">
+              <h3 class="colab-docentes-title">Claustro docente</h3>
+              <div class="colab-arrows" role="group" aria-label="Navegación de profesores">
+                <button type="button" class="colab-arrow colab-prev" aria-label="Ver profesores anteriores">‹</button>
+                <button type="button" class="colab-arrow colab-next" aria-label="Ver más profesores">›</button>
+              </div>
+            </div>
+            <div class="colab-docentes-carousel">
+              <div class="colab-docentes-track">
+                <!-- [PENDIENTE: nombres, fotos y cargos reales del claustro de Arquitectura. No usar la coordinación administrativa como claustro ni inventar nombres.] -->
+                <article class="docente-card"><span class="docente-avatar" aria-hidden="true">AR</span><h4 class="docente-name">Profesor/a por confirmar</h4></article>
+                <article class="docente-card"><span class="docente-avatar" aria-hidden="true">AR</span><h4 class="docente-name">Profesor/a por confirmar</h4></article>
+                <article class="docente-card"><span class="docente-avatar" aria-hidden="true">AR</span><h4 class="docente-name">Profesor/a por confirmar</h4></article>
+                <article class="docente-card"><span class="docente-avatar" aria-hidden="true">AR</span><h4 class="docente-name">Profesor/a por confirmar</h4></article>
+                <article class="docente-card"><span class="docente-avatar" aria-hidden="true">AR</span><h4 class="docente-name">Profesor/a por confirmar</h4></article>
+                <article class="docente-card"><span class="docente-avatar" aria-hidden="true">AR</span><h4 class="docente-name">Profesor/a por confirmar</h4></article>
+              </div>
+            </div>
+            <p class="arq-colab-nota">
+              Profesionales expertos y líderes del sector, varios con despachos grandes, además de docentes y conferencistas internacionales.
+            </p>
+          </div>
+
+          <!-- ⚠️ Sin acreditaciones (instrucción de la clienta para el área). Dos
+               grupos con tarjetas de logo: Convenios (ASINEA, ACSA) e
+               Internacionalización (universidades por confirmar). -->
+          <div class="colab-aliados reveal" data-reveal>
+            <div class="colab-group">
+              <h3 class="colab-group-title">Convenios</h3>
+              <p class="arq-colab-grupo-texto">
+                Somos miembros activos de las siguientes asociaciones:
+              </p>
+              <!-- [PENDIENTE: logos oficiales de ASINEA y ACSA.] -->
+              <div class="colab-logos-viewport">
+                <ul class="colab-logos">
+                  <li class="colab-logo colab-logo-pendiente">
+                    <span class="colab-logo-nombre">ASINEA</span>
+                    <span class="colab-logo-falta">Logotipo pendiente</span>
+                  </li>
+                  <li class="colab-logo colab-logo-pendiente">
+                    <span class="colab-logo-nombre">ACSA</span>
+                    <span class="colab-logo-falta">Logotipo pendiente</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="colab-group">
+              <h3 class="colab-group-title">Internacionalización</h3>
+              <p class="arq-colab-grupo-texto">
+                Tu formación incluye intercambios académicos, viajes culturales, cursos de verano en el extranjero, concursos internacionales y estancias de investigación, con <strong>más de 250 convenios</strong> con universidades de todo el mundo.
+              </p>
+              <!-- [PENDIENTE/VERIFICAR: universidades socias de intercambio y doble titulación (p. ej. Francisco de Vitoria, EA University). La clienta/Facultad confirmará cuáles se publican; por ahora van como tarjetas con logotipo pendiente. -->
+              <div class="colab-logos-viewport">
+                <ul class="colab-logos">
+                  <li class="colab-logo colab-logo-pendiente">
+                    <span class="colab-logo-nombre">Universidad por confirmar</span>
+                    <span class="colab-logo-falta">Logotipo pendiente</span>
+                  </li>
+                  <li class="colab-logo colab-logo-pendiente">
+                    <span class="colab-logo-nombre">Universidad por confirmar</span>
+                    <span class="colab-logo-falta">Logotipo pendiente</span>
+                  </li>
+                  <li class="colab-logo colab-logo-pendiente">
+                    <span class="colab-logo-nombre">Universidad por confirmar</span>
+                    <span class="colab-logo-falta">Logotipo pendiente</span>
+                  </li>
+                  <li class="colab-logo colab-logo-pendiente">
+                    <span class="colab-logo-nombre">Universidad por confirmar</span>
+                    <span class="colab-logo-falta">Logotipo pendiente</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 10. Elige el siguiente paso (módulo de decisiones) · [AIDA: Acción] =====
+           Clúster de 5 rutas de autoservicio. Estructura tomada del módulo
+           "Elige el siguiente paso" de Proceso de admisión, pero con fondo --white.
+
+           ⚠️ La tarjeta de asesor NO muestra datos de asesor: es solo un CTA que
+           lleva al bloque de asesoría de Proceso de Admisión. Aquí no va nombre,
+           foto, WhatsApp ni correo de nadie. -->
+      <section class="lic-pasos section-pad" id="siguiente-paso">
+        <div class="container">
+          <div class="pasos-grid">
+            <div class="pasos-lead reveal" data-reveal>
+              <p class="tagline"><span></span>Siguiente paso</p>
+              <h2>Elige el siguiente paso para tu futuro</h2>
+              <p>Avanza a tu ritmo: explora costos y apoyos, revisa fechas, inicia tu admisión o habla con un asesor.</p>
+            </div>
+
+            <a class="paso-card reveal" data-reveal href="https://mexico.anahuac.mx/licenciaturas/cotizador">
+              <span class="paso-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="5" y="3" width="14" height="18" rx="2" />
+                  <path d="M8 7h8" />
+                  <path d="M8.5 11h0M12 11h0M15.5 11h0M8.5 14.5h0M12 14.5h0" />
+                  <path d="M15.5 14.5v3" />
+                </svg>
+              </span>
+              <h3>Cotiza tu carrera</h3>
+              <p>Calcula la inversión de tu licenciatura y conoce las opciones de pago.</p>
+              <span class="paso-cta">Cotizar <span aria-hidden="true">›</span></span>
+            </a>
+
+            <a class="paso-card reveal" data-reveal href="proceso-de-admision.html#pasos">
+              <span class="paso-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="6" y="4" width="12" height="17" rx="2" />
+                  <path d="M9 4.5h6a1 1 0 0 1 1 1V6H8v-.5a1 1 0 0 1 1-1z" />
+                  <path d="M9 12.5l2 2 4-4" />
+                </svg>
+              </span>
+              <h3>Inicia tu admisión</h3>
+              <p>Comienza tu proceso 100% en línea en solo 6 pasos.</p>
+              <span class="paso-cta">Empezar <span aria-hidden="true">›</span></span>
+            </a>
+
+            <a class="paso-card reveal" data-reveal href="https://mexico.anahuac.mx/sesiones-informativas-arq.-y-arq.-de-interiores" target="_blank" rel="noopener">
+              <span class="paso-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="5" width="16" height="16" rx="2" />
+                  <path d="M4 9.5h16" />
+                  <path d="M8 3v4M16 3v4" />
+                  <path d="M8 13h2M13.5 13h2.5M8 16.5h2M13.5 16.5h2.5" />
+                </svg>
+              </span>
+              <h3>Sesión informativa</h3>
+              <p>Regístrate para las sesiones informativas de la licenciatura.</p>
+              <span class="paso-cta">Registrarme <span aria-hidden="true">›</span></span>
+            </a>
+
+            <a class="paso-card reveal" data-reveal href="apoyos-economicos.html#panorama">
+              <span class="paso-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="9" r="5.5" />
+                  <path d="M8.5 13.7L7 21l5-2.6 5 2.6-1.5-7.3" />
+                  <path d="M12 6l1 2 2.2.3-1.6 1.5.4 2.2-2-1.1-2 1.1.4-2.2-1.6-1.5 2.2-.3z" />
+                </svg>
+              </span>
+              <h3>Apoyos socioeconómicos</h3>
+              <p>Descubre las becas y apoyos económicos disponibles para estudiar aquí.</p>
+              <span class="paso-cta">Ver apoyos <span aria-hidden="true">›</span></span>
+            </a>
+
+            <a class="paso-card reveal" data-reveal href="proceso-de-admision.html#asesoria">
+              <span class="paso-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 13v-1a8 8 0 0 1 16 0v1" />
+                  <rect x="3" y="13" width="4" height="6" rx="1.5" />
+                  <rect x="17" y="13" width="4" height="6" rx="1.5" />
+                  <path d="M20 19a4 4 0 0 1-4 3h-2.5" />
+                </svg>
+              </span>
+              <h3>Habla con un asesor</h3>
+              <p>Resuelve tus dudas con un asesor preuniversitario, por campus.</p>
+              <span class="paso-cta">Contactar <span aria-hidden="true">›</span></span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 11. Preguntas frecuentes · [AIDA: Acción] =====
+           ⚠️ Las preguntas 4 y 5 responden objeciones reales documentadas por la
+           Facultad —«¿es una carrera fácil?» y «¿el campo laboral se limita a los
+           medios o a ser influencer?»—: no se quitan ni se suavizan. Son de las
+           razones por las que un padre abandona la página.
+
+           Junto con M1, M3 y M6 forman los cuatro registros en que la página
+           desmonta esa objeción. No recortar ninguno por concisión.
+
+           El texto del FAQPage es idéntico al del acordeón y sin markup dentro:
+           los dos enlaces del acordeón (pregunta 6 y 8) no viajan al schema. -->
+      <section class="lic-faq section-pad" id="faq">
+        <div class="container">
+          <div class="section-intro wide reveal" data-reveal>
+            <p class="tagline"><span></span>Preguntas frecuentes</p>
+            <h2>Preguntas frecuentes sobre la Licenciatura en Arquitectura</h2>
+          </div>
+
+          <div class="faq-list reveal" data-reveal>
+            <details class="faq-item" name="faq-arquitectura" open>
+              <summary>¿Cuántos años dura la carrera de Arquitectura?</summary>
+              <p>La Licenciatura en Arquitectura dura 10 semestres, es decir, 5 años, en modalidad presencial.</p>
+            </details>
+            <details class="faq-item" name="faq-arquitectura">
+              <summary>¿Qué materias se ven en la carrera de Arquitectura?</summary>
+              <p>Cursarás el Taller de Proyectos (Proyectos I a X) como eje de la carrera, además de materias de diseño, dibujo y modelado digital, estructuras y edificación, instalaciones, urbanismo, historia y teoría de la arquitectura, y sustentabilidad, entre otras.</p>
+            </details>
+            <details class="faq-item" name="faq-arquitectura">
+              <summary>¿La Licenciatura en Arquitectura tiene prácticas y contacto profesional?</summary>
+              <p>Sí. Trabajas por proyectos desde el primer semestre en un esquema de taller continuo, presentas tus proyectos finales ante sinodales externos y participas en cátedras dentro de despachos de arquitectos reconocidos.</p>
+            </details>
+            <details class="faq-item" name="faq-arquitectura">
+              <summary>¿Qué puedo hacer al terminar la carrera de Arquitectura?</summary>
+              <p>Puedes diseñar y ejecutar proyectos en despachos y constructoras, coordinar obra, desarrollar proyectos inmobiliarios, trabajar en urbanismo y paisaje, o dedicarte a la academia, la investigación y el sector público. El campo es amplio y abarca obras públicas, privadas, residenciales y civiles.</p>
+            </details>
+            <details class="faq-item" name="faq-arquitectura">
+              <summary>¿Es una carrera muy exigente?</summary>
+              <p>Es una carrera demandante y apasionante: el Taller de Proyectos exige dedicación, trabajo continuo y profundidad en cada propuesta, y a cambio sales con un portafolio real y experiencia de despacho desde el primer día.</p>
+            </details>
+            <details class="faq-item" name="faq-arquitectura">
+              <summary>¿Qué tecnología voy a usar para mis proyectos?</summary>
+              <p>Trabajarás con modelado digital y con el FabLab, nuestro laboratorio de fabricación digital, donde usas corte láser, impresión 3D y tecnología de vanguardia para llevar tus ideas de la maqueta a la obra.</p>
+            </details>
+            <details class="faq-item" name="faq-arquitectura">
+              <!-- [PENDIENTE] enlace a la página de Arquitectura de Interiores. -->
+              <summary>¿Qué diferencia hay entre Arquitectura y Arquitectura de Interiores?</summary>
+              <p>Arquitectura se enfoca en imaginar, proyectar y construir edificios y espacios en todas sus dimensiones, con una fuerte carga técnica y estructural. <a href="#">Arquitectura de Interiores</a> se enfoca en concebir y planear el espacio habitable desde la experiencia del usuario —luz, color, textura, mobiliario y confort. Son dos licenciaturas distintas; cada una tiene su propio plan de estudios.</p>
+            </details>
+            <details class="faq-item" name="faq-arquitectura">
+              <summary>¿Cuánto cuesta estudiar Arquitectura en la Anáhuac?</summary>
+              <p>Puedes calcular tu colegiatura y conocer opciones de beca en <a href="#">nuestro cotizador</a>.</p>
+            </details>
+          </div>
+        </div>
+
+        <script type="application/ld+json">
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Cuántos años dura la carrera de Arquitectura?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "La Licenciatura en Arquitectura dura 10 semestres, es decir, 5 años, en modalidad presencial."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué materias se ven en la carrera de Arquitectura?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Cursarás el Taller de Proyectos (Proyectos I a X) como eje de la carrera, además de materias de diseño, dibujo y modelado digital, estructuras y edificación, instalaciones, urbanismo, historia y teoría de la arquitectura, y sustentabilidad, entre otras."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿La Licenciatura en Arquitectura tiene prácticas y contacto profesional?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sí. Trabajas por proyectos desde el primer semestre en un esquema de taller continuo, presentas tus proyectos finales ante sinodales externos y participas en cátedras dentro de despachos de arquitectos reconocidos."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué puedo hacer al terminar la carrera de Arquitectura?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Puedes diseñar y ejecutar proyectos en despachos y constructoras, coordinar obra, desarrollar proyectos inmobiliarios, trabajar en urbanismo y paisaje, o dedicarte a la academia, la investigación y el sector público. El campo es amplio y abarca obras públicas, privadas, residenciales y civiles."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Es una carrera muy exigente?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Es una carrera demandante y apasionante: el Taller de Proyectos exige dedicación, trabajo continuo y profundidad en cada propuesta, y a cambio sales con un portafolio real y experiencia de despacho desde el primer día."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué tecnología voy a usar para mis proyectos?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Trabajarás con modelado digital y con el FabLab, nuestro laboratorio de fabricación digital, donde usas corte láser, impresión 3D y tecnología de vanguardia para llevar tus ideas de la maqueta a la obra."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Qué diferencia hay entre Arquitectura y Arquitectura de Interiores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Arquitectura se enfoca en imaginar, proyectar y construir edificios y espacios en todas sus dimensiones, con una fuerte carga técnica y estructural. Arquitectura de Interiores se enfoca en concebir y planear el espacio habitable desde la experiencia del usuario —luz, color, textura, mobiliario y confort. Son dos licenciaturas distintas; cada una tiene su propio plan de estudios."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Cuánto cuesta estudiar Arquitectura en la Anáhuac?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Puedes calcular tu colegiatura y conocer opciones de beca en nuestro cotizador."
+                }
+              }
+            ]
+          }
+        </script>
+      </section>
+
+      <!-- ===== 12. Descubre por qué ser un León Anáhuac (módulo compartido) · [AIDA: Deseo] =====
+           Copia tal cual de la sección "experiencia" de Inicio (CSS en styles.css).
+
+           Las fotos y videos de este módulo son institucionales, no de carrera:
+           se conservan tal cual.
+
+           [PENDIENTE DE DECISIÓN] El handoff admite una única adaptación:
+           mencionar CREA, el programa de liderazgo del área de Comunicación,
+           Arquitectura y Diseño, «dentro de los 9 Programas de Liderazgo». Ese
+           bloque de copy no existe en el molde —las 4 tarjetas compartidas no
+           enumeran los programas—, así que no hay dónde insertarlo sin rediseñar
+           un módulo marcado «no rediseñar». Se deja el copy compartido intacto y
+           se consulta con la clienta. Es exactamente el mismo pendiente que ALPHA
+           en Nutrición y Medicina: conviene resolverlo una sola vez, para las
+           tres. -->
+      <section class="experience" id="experiencia">
+        <div class="container experience-layout">
+          <div class="experience-sticky">
+            <div class="section-intro reveal" data-reveal>
+              <p class="tagline"><span></span>Mucho más que solo una Universidad.</p>
+              <h2>Descubre por qué ser un León Anáhuac</h2>
+              <p>Conoce por qué vivirás una experiencia universitaria única con nosotros.</p>
+              <a class="btn btn-purple" href="#">Conoce la experiencia Anáhuac</a>
+            </div>
+          </div>
+          <div class="experience-slides">
+            <article class="experience-card reveal" data-reveal>
+              <div>
+                <h3>Un futuro con más posibilidades</h3>
+                <p>
+                  Desarrolla las habilidades, conocimientos y experiencia que necesitas para construir un
+                  perfil integral. Nuestro modelo educativo integra formación profesional, intelectual,
+                  humana, social y espiritual.
+                </p>
+              </div>
+              <video autoplay muted loop playsinline>
+                <source src="assets/estudiantes-humo.mp4" type="video/mp4" />
+              </video>
+            </article>
+            <article class="experience-card reveal" data-reveal>
+              <div>
+                <h3>Oportunidades internacionales</h3>
+                <p>
+                  Amplía tu experiencia con intercambios, convenios y opciones académicas que amplían tu
+                  perspectiva y enriquecen tu formación dentro y fuera del aula.
+                </p>
+              </div>
+              <img src="assets/exp-internacional.png" alt="Estudiantes en programa de intercambio internacional" />
+            </article>
+            <article class="experience-card reveal" data-reveal>
+              <div>
+                <h3>Una vida universitaria que te haga crecer</h3>
+                <p>
+                  Haz deporte, participa en actividades culturales, involúcrate en proyectos sociales y
+                  forma parte de una comunidad activa.
+                </p>
+              </div>
+              <video autoplay muted loop playsinline>
+                <source src="assets/jugadores-corriendo.mp4" type="video/mp4" />
+              </video>
+            </article>
+            <article class="experience-card reveal" data-reveal>
+              <div>
+                <h3>Espacios que impulsan tu experiencia</h3>
+                <p>
+                  Disfruta de espacios creados para tu desarrollo integral: deportes, salud, innovación
+                  y recursos únicos que encontrarás en la Universidad Anáhuac.
+                </p>
+              </div>
+              <img src="assets/exp-espacios.png" alt="Campus y espacios de la Universidad Anáhuac" />
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 13. Solicita información (formulario dedicado — envío de material) · [AIDA: Acción] =====
+           Referencia de estructura: sección "actua" (.apo-form) de Apoyos económicos.
+           ⚠️ Es un formulario de ENVÍO DE MATERIAL, no de contacto con asesor: la
+           bajada que lo declara es obligatoria y visible.
+           [PENDIENTE] conexión a HubSpot. [PLACEHOLDER] fotografía real. -->
+      <section class="lic-form section-pad" id="solicita">
+        <div class="container">
+          <div class="lic-form-layout">
+            <div class="lic-form-media">
+              <!-- [PENDIENTE] Foto real: estudiante de Arquitectura consultando información de la licenciatura. -->
+              <img
+                class="arq-form-foto"
+                src="assets/evento.jpg"
+                alt="Estudiante de Arquitectura de la Anáhuac consultando información de la licenciatura."
+                width="1000"
+                height="750"
+                loading="lazy"
+              />
+            </div>
+            <div class="lic-form-content">
+              <div class="section-intro reveal" data-reveal>
+                <p class="tagline"><span></span>Solicita información</p>
+                <h2>Solicita información sobre la Licenciatura en Arquitectura</h2>
+                <p>Cuéntanos qué te interesa y te enviaremos el material directamente a tu correo o WhatsApp. No recibirás la llamada de un asesor; si prefieres hablar con alguien, escríbenos desde «Elige el siguiente paso».</p>
+              </div>
+
+              <form class="lic-form-card reveal" data-reveal>
+                <input type="text" placeholder="Nombre completo" aria-label="Nombre completo" autocomplete="name" />
+                <input type="email" placeholder="Correo electrónico" aria-label="Correo electrónico" autocomplete="email" />
+                <input type="tel" placeholder="WhatsApp / teléfono" aria-label="WhatsApp o teléfono" autocomplete="tel" inputmode="numeric" pattern="[0-9]*" maxlength="15" />
+                <input type="text" placeholder="Preparatoria de origen" aria-label="Preparatoria de origen" />
+                <input type="text" value="Arquitectura" aria-label="Licenciatura de interés" readonly />
+                <select class="js-select" aria-label="Periodo de ingreso de interés" required>
+                  <option value="" disabled selected>Periodo de ingreso de interés</option>
+                  <option value="ago-2026">Agosto 2026</option>
+                  <option value="ene-2027">Enero 2027</option>
+                  <option value="sin-definir">Aún no lo decido</option>
+                </select>
+                <select class="js-select" aria-label="Campus de preferencia" required>
+                  <option value="" disabled selected>Campus de preferencia</option>
+                  <option value="norte">Campus Norte</option>
+                  <option value="sur">Campus Sur</option>
+                  <option value="sin-preferencia">Sin preferencia</option>
+                </select>
+
+                <fieldset class="lic-form-checks">
+                  <legend>¿Qué te gustaría recibir?</legend>
+                  <!-- «Plan de estudios» es el único material confirmado. Si no hay
+                       folleto, el flujo de HubSpot no debe prometer los otros dos. -->
+                  <label class="lic-form-chip"><input type="checkbox" name="material" value="plan-de-estudios" /><span>Plan de estudios</span></label>
+                  <label class="lic-form-chip"><input type="checkbox" name="material" value="costos-y-becas" /><span>Costos y becas</span></label>
+                  <label class="lic-form-chip"><input type="checkbox" name="material" value="proceso-de-admision" /><span>Proceso de admisión</span></label>
+                </fieldset>
+
+                <label class="lic-form-privacy">
+                  <input type="checkbox" required />
+                  <span>He leído y acepto el <a href="#" target="_blank" rel="noopener">Aviso de Privacidad</a>.</span>
+                </label>
+
+                <button type="submit" class="btn btn-orange">Solicitar información</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <svg class="social-sprite" aria-hidden="true" focusable="false">
+        <symbol id="icon-facebook" viewBox="0 0 24 24"><path d="M15.1 8.3h3V4h-3.7c-4 0-6 2.4-6 6v2.4H5v4.4h3.4V24h4.7v-7.2h3.8l.7-4.4h-4.5v-2c0-1.3.5-2.1 2-2.1Z"/></symbol>
+        <symbol id="icon-x" viewBox="0 0 24 24"><path d="M18.9 2h3.3l-7.3 8.3L23.5 22h-6.7l-5.2-6.9L5.6 22H2.3l7.8-8.9L1.8 2h6.9l4.7 6.3L18.9 2Zm-1.2 18h1.8L7.7 3.9h-2L17.7 20Z"/></symbol>
+        <symbol id="icon-instagram" viewBox="0 0 24 24"><path d="M7.3 2h9.4A5.3 5.3 0 0 1 22 7.3v9.4a5.3 5.3 0 0 1-5.3 5.3H7.3A5.3 5.3 0 0 1 2 16.7V7.3A5.3 5.3 0 0 1 7.3 2Zm0 2.2a3.1 3.1 0 0 0-3.1 3.1v9.4a3.1 3.1 0 0 0 3.1 3.1h9.4a3.1 3.1 0 0 0 3.1-3.1V7.3a3.1 3.1 0 0 0-3.1-3.1H7.3ZM12 7.1A4.9 4.9 0 1 1 12 17a4.9 4.9 0 0 1 0-9.9Zm0 2.2a2.7 2.7 0 1 0 0 5.4 2.7 2.7 0 0 0 0-5.4Zm5.2-2.8a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Z"/></symbol>
+        <symbol id="icon-youtube" viewBox="0 0 24 24"><path d="M21.7 7.1a3 3 0 0 0-2.1-2.1C17.7 4.5 12 4.5 12 4.5s-5.7 0-7.6.5a3 3 0 0 0-2.1 2.1C1.8 9 1.8 12 1.8 12s0 3 .5 4.9A3 3 0 0 0 4.4 19c1.9.5 7.6.5 7.6.5s5.7 0 7.6-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-4.9.5-4.9s0-3-.5-4.9ZM10 15.2V8.8l5.6 3.2-5.6 3.2Z"/></symbol>
+      </svg>
+      <div class="container footer-inner">
+        <div class="footer-top">
+          <img src="assets/logo-anahuac.svg" alt="Anáhuac México" />
+          <form class="newsletter">
+            <h2>Mantente informado sobre las novedades del mes de nuestra Universidad</h2>
+            <p>Recibe noticias sobre admisiones, eventos preuniversitarios y vida universitaria en tu correo.</p>
+            <div><input type="email" placeholder="Email" aria-label="Email" /><button class="btn btn-dark" type="submit">Enviar</button></div>
+            <small>Al suscribirte aceptas nuestra política de privacidad</small>
+          </form>
+        </div>
+        <div class="footer-links">
+          <div><h3>Descubre</h3><a href="#">Por qué Anáhuac</a><a href="estudia-con-nosotros.html">Vida universitaria</a><a href="#">Estudiantes foráneos</a><a href="#">Competencias académicas</a><a href="#">Ubicaciones</a></div>
+          <div><h3>Programas</h3><a href="#">Oferta académica</a><a href="#">Todas las licenciaturas</a><a href="#">Áreas académicas</a><a href="#">Solicita información</a><a href="#">Visita el campus</a></div>
+          <div><h3>Admisiones</h3><a href="#">Admisión general</a><a href="#">Admisión medicina</a><a href="#">Admisión internacional</a><a href="#">Fechas de examen</a><a href="#">Inicia tu proceso</a></div>
+          <div>
+            <h3>Campus Norte</h3>
+            <p>Av. Universidad Anáhuac 46, Col. Lomas Anáhuac. Huixquilucan, Estado de México.</p>
+            <a href="#">+52 (55) 5627 0210</a>
+            <a href="campus-norte.html">Conoce Campus Norte</a>
+            <div class="social-links" aria-label="Redes sociales Campus Norte">
+              <a href="#" aria-label="Facebook Campus Norte"><svg><use href="#icon-facebook"></use></svg></a>
+              <a href="#" aria-label="X Campus Norte"><svg><use href="#icon-x"></use></svg></a>
+              <a href="#" aria-label="Instagram Campus Norte"><svg><use href="#icon-instagram"></use></svg></a>
+              <a href="#" aria-label="YouTube Campus Norte"><svg><use href="#icon-youtube"></use></svg></a>
+            </div>
+          </div>
+          <div>
+            <h3>Campus Sur</h3>
+            <p>Av. de los Tanques 865, Col. Torres de Potrero. Álvaro Obregón, CDMX.</p>
+            <a href="#">+52 (55) 5628 8800</a>
+            <a href="#">Misión y valores</a>
+            <a href="#">Acreditaciones</a>
+            <a href="#">Noticias</a>
+            <a href="campus-sur.html">Conoce Campus Sur</a>
+            <div class="social-links" aria-label="Redes sociales Campus Sur">
+              <a href="#" aria-label="Facebook Campus Sur"><svg><use href="#icon-facebook"></use></svg></a>
+              <a href="#" aria-label="X Campus Sur"><svg><use href="#icon-x"></use></svg></a>
+              <a href="#" aria-label="Instagram Campus Sur"><svg><use href="#icon-instagram"></use></svg></a>
+              <a href="#" aria-label="YouTube Campus Sur"><svg><use href="#icon-youtube"></use></svg></a>
+            </div>
+          </div>
+          <div>
+            <h3>Contacto</h3>
+            <a href="#">Teléfono principal</a>
+            <a href="#">Correo de admisiones</a>
+            <a href="#">Síguenos en línea</a>
+            <a href="#">Ubicación</a>
+            <div class="social-links" aria-label="Redes sociales Anáhuac México">
+              <a href="#" aria-label="Facebook Anáhuac México"><svg><use href="#icon-facebook"></use></svg></a>
+              <a href="#" aria-label="X Anáhuac México"><svg><use href="#icon-x"></use></svg></a>
+              <a href="#" aria-label="Instagram Anáhuac México"><svg><use href="#icon-instagram"></use></svg></a>
+              <a href="#" aria-label="YouTube Anáhuac México"><svg><use href="#icon-youtube"></use></svg></a>
+            </div>
+          </div>
+        </div>
+        <p class="copyright">© 2026 Universidad Anáhuac México. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="psicologia.js"></script>
+    <script type="module" src="assets/review/review.js"></script>
+  </body>
+</html>
