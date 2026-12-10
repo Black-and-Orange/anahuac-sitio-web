@@ -976,3 +976,7 @@ Carrusel limitado a: Quirófano; Laboratorio de fisiología; Proteómica y genó
 2026-12-10: revisión de usuaria: retirar tags45 materias/AACSB del hero, introducción breve de afinidad, restaurar bloques Profesional/Anáhuac/Interdisciplinario de leyenda del folleto sin créditos inconsistentes, marcar cinco materias Anáhuac por color de fuente y quitar grupo Acreditaciones del programa del módulo de colaboradores. No se asignan materias al bloque interdisciplinario sin desglose inequívoco. Mantener nombre y demás secciones. Solo local.
 
 2026-12-10: usuaria autoriza commit, merge y push de revisión de Business & Wealth Management con folleto:45 materias/9 cuatrimestres, nombre comercial intacto, bloques originales, introducción breve, retiro de tags materias/acreditación y grupo de acreditaciones en colaboradores; descarga del folleto y aclaraciones de fuentes documentadas.
+
+2026-12-10: usuaria solicita Business & Wealth Management POR ENVIAR en el índice. Etiqueta naranja existente is-dev; resumen actualizado a34 en revisión y1 por enviar, total60sin cambios. Solo local.
+
+2026-12-10: usuaria autoriza commit, merge y push del índice con Business & Wealth Management POR ENVIAR;34 en revisión,1 por enviar y60 páginas en total.
