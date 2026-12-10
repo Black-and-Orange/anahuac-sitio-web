@@ -56,3 +56,4 @@
 
 - «Lo que sabrás hacer» sale del perfil de egreso y pasa a una tarjeta de «¿Por qué estudiar…?», antes del Hackatón (mismo patrón que las fortalezas de Derecho).
 - Entrada de Instalaciones reescrita al estilo de Psicología, sin nombrar espacios que las fuentes no traen.
+- «Sectores con convenio de la Facultad» pasa a «Vinculaciones» con 8 tarjetas «Pendiente logo» (patrón de Artes Visuales e Historia); se reemplazan con los logos reales que mande la Facultad.
