@@ -57,3 +57,7 @@
 - «Lo que sabrás hacer» sale del perfil de egreso y pasa a una tarjeta de «¿Por qué estudiar…?», antes del Hackatón (mismo patrón que las fortalezas de Derecho).
 - Entrada de Instalaciones reescrita al estilo de Psicología, sin nombrar espacios que las fuentes no traen.
 - «Sectores con convenio de la Facultad» pasa a «Vinculaciones» con 8 tarjetas «Pendiente logo» (patrón de Artes Visuales e Historia); se reemplazan con los logos reales que mande la Facultad.
+
+## Cambios del 11-dic-2026 (clienta, MARA-307)
+
+- Instalaciones: título «Instalaciones de tu licenciatura.» y cuatro espacios: Salas para trabajar en equipo (folleto), Biblioteca de la Universidad (foto oficial de la página «Ubicación» del sitio de la Biblioteca Anáhuac), Áreas verdes comunes (folleto) y Cafetería y restaurantes ([PENDIENTE] foto real; recuadro «Foto pendiente»).
