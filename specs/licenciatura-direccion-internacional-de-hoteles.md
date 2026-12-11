@@ -106,8 +106,8 @@
   1. «Te apasionan la hospitalidad y el servicio, y disfrutas hacer que los demás se sientan bienvenidos.»
   2. «Te ves trabajando en hoteles, resorts o cruceros de distintos países.»
   3. «Te interesa una industria dinámica, creativa y en constante crecimiento.»
-  4. «Sueñas con emprender o dirigir tu propio proyecto hotelero.»
-- **Párrafo del bloque de enfoque:** «La hotelería es un negocio internacional: en esta licenciatura en hospitalidad te formas para **dirigir hoteles, resorts y desarrollos turísticos** con visión empresarial y liderazgo.»
+  4. «Sueñas con emprender o dirigir tu propio proyecto de alojamiento.»
+- **Párrafo del bloque de enfoque:** «La hotelería es un negocio global. En nuestra licenciatura en Dirección Internacional de Hoteles te formamos para **dirigir hoteles, resorts y desarrollos turísticos** con visión empresarial y liderazgo.»
 - **Chips — grupo «Operación»:** «Gerencia de cuartos» · «Alimentos y bebidas» · «Housekeeping» · «Eventos»
 - **Chips — grupo «Negocio»:** «Revenue management» · «Ventas y relaciones públicas» · «Finanzas» · «Desarrollo de propiedades»
 - **CTA:** ninguno.
@@ -123,7 +123,7 @@
 
 - **Eyebrow:** «¿Por qué la Anáhuac México?»
 - **H2:** «¿Por qué estudiar Dirección Internacional de Hoteles en la Anáhuac México?»
-- **Intro:** «No solo estudias hotelería: la practicas. Trabajas con el software que usa la industria, tomas decisiones en simuladores de negocios y vives un año de prácticas en hoteles de México y del mundo.»
+- **Intro:** «No solo estudias hotelería, la vives en la práctica. Gestionas decisiones a partir de herramientas tecnológicas empleadas en la industria, simulas negocios con diversos recursos, bajo un enfoque de responsabilidad y mejora continua.»
 - **Slider de medios (3 fotos, 1:1):** laboratorio de hospedaje · laboratorio de cómputo con software hotelero · práctica de servicio de alimentos y bebidas. Enlace inferior: «Ver instalaciones ›» → `#instalaciones`. **[PENDIENTE: fotos reales.]**
 - **Tarjetas (6):**
   1. **«Alianza estratégica con Le Cordon Bleu»** — «Te formas con el respaldo de la alianza de la Anáhuac México con Le Cordon Bleu, Francia, uno de los centros de enseñanza de artes culinarias y hospitalidad más reconocidos del mundo.»
