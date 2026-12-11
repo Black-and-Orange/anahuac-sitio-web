@@ -107,7 +107,7 @@
   2. «Te imaginas liderando equipos, abriendo restaurantes y creando conceptos nuevos.»
   3. «Quieres combinar la creatividad culinaria con las habilidades para dirigir una empresa.»
   4. «Sueñas con emprender tu propio restaurante o empresa banquetera.»
-- **Párrafo del bloque de enfoque:** «La administración de restaurantes se aprende en la cocina y en el negocio: en la Anáhuac México combinas **cocina, servicio, mixología y vinos** con **costos, mercadotecnia y gestión de talento**, para dirigir cualquier negocio de alimentos y bebidas.»
+- **Párrafo del bloque de enfoque:** «Con la dirección de restaurantes se aprende la forma de diseñar y gestionar el negocio: en la Anáhuac México combinas **cocina, servicio, mixología y vinos** con **costos, mercadotecnia y gestión de talento**, para liderar cualquier negocio de alimentos y bebidas.»
 - **Chips — grupo «Operación»:** «Cocina» · «Servicio» · «Mixología» · «Maridaje»
 - **Chips — grupo «Negocio»:** «Costos» · «Control presupuestal» · «Conceptos restauranteros» · «Emprendimiento»
 - **CTA:** ninguno.
@@ -123,7 +123,7 @@
 
 - **Eyebrow:** «¿Por qué la Anáhuac México?»
 - **H2:** «¿Por qué estudiar Dirección de Restaurantes en la Anáhuac México?»
-- **Intro:** «No solo aprendes a administrar: vives la operación. Cocinas, sirves y diriges en laboratorios reales, tomas decisiones en un simulador de negocios y practicas un año en la industria.»
+- **Intro:** «No solo aprendes a administrar: vives la operación. Cocinas, diseñas, planeas y diriges en laboratorios de vanguardia reales, tomas decisiones en un simulador de negocios bajo un enfoque de responsabilidad social, complementado con un año de prácticas en la industria de servicios de alimentación a nivel nacional e internacional.»
 - **Slider de medios (3 fotos, 1:1):** cocina · laboratorio de mixología · práctica de servicio en sala. Enlace inferior: «Ver instalaciones ›» → `#instalaciones`. **[PENDIENTE: fotos reales.]**
 - **Tarjetas (6):**
   1. **«Alianza estratégica con Le Cordon Bleu»** — «Te formas con el respaldo de la alianza de la Anáhuac México con Le Cordon Bleu, Francia, uno de los centros de enseñanza de artes culinarias y hospitalidad más reconocidos del mundo.»
