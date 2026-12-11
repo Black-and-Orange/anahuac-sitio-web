@@ -283,11 +283,11 @@
 }
 
 /* -----------------------------------------------------------------------------
-   10. LOGO «A» DE LA BANDA DE DOBLE TITULACIÓN
+   10. LOGO DE LA BANDA DE DOBLE TITULACIÓN
 
-   La banda lleva el monograma «A» de la Anáhuac (naranja sobre morado). Se
-   muestra más grande que un logotipo de partner (150px) para que funcione como
-   ancla visual; sin recorte, porque es un símbolo con transparencia. */
+   La banda lleva el logo de la Universidad Francisco de Vitoria en blanco y con
+   transparencia (sin su fondo azul), sobre el morado. Va más grande que un
+   logotipo de partner (150px) para que su nombre se lea; sin recorte. */
 .pagina-arquitectura .arq-doble-logo {
   width: 240px;
   height: auto;
