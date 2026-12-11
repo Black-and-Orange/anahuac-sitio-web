@@ -455,17 +455,42 @@
 .pagina-diseno-industrial .porque-plan--concurso .porque-plan-copy {
   max-width: 640px;
 }
-/* Arte del concurso en el espacio antes vacío, a la derecha de la banda. */
+/* Arte del concurso: lockup del sello + el título de la convocatoria, en el
+   espacio antes vacío a la derecha de la banda. */
 .pagina-diseno-industrial .concurso-arte {
   flex: 0 0 auto;
   margin: 0;
   align-self: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
 }
-.pagina-diseno-industrial .concurso-arte img {
+.pagina-diseno-industrial .concurso-sello {
   display: block;
-  width: 210px;
+  width: 190px;
   max-width: 100%;
   height: auto;
+}
+.pagina-diseno-industrial .concurso-lockup {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.12;
+}
+.pagina-diseno-industrial .concurso-lockup-pre {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--lilac-1);
+}
+.pagina-diseno-industrial .concurso-lockup-main {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--white);
 }
 .pagina-diseno-industrial .porque-plan-rotulo {
   display: flex;
@@ -494,11 +519,20 @@
   border-radius: 999px;
 }
 .pagina-diseno-industrial .porque-plan-title {
-  margin: 0 0 14px;
+  margin: 0 0 6px;
   font-family: var(--font-heading);
   font-size: 26px;
   line-height: 1.2;
   color: var(--white);
+}
+/* Edición del concurso como subtítulo, bajo el título. */
+.pagina-diseno-industrial .concurso-edicion {
+  margin: 0 0 16px;
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-size: 18px;
+  line-height: 1.3;
+  color: var(--lilac-1);
 }
 .pagina-diseno-industrial .porque-plan--concurso .porque-plan-text {
   color: var(--white);
@@ -526,39 +560,35 @@
     font-size: 22px;
   }
   .pagina-diseno-industrial .concurso-arte {
-    align-self: flex-start;
-    order: -1;
+    align-self: center;
   }
 }
 
-/* ----- M7: portafolio — galería de posters de la campaña ----- */
-/* Cada imagen es el poster completo de «Imagina / Diseña / Transforma», que ya
-   lleva integrados el título, la descripción y el autor del proyecto. Se muestra
-   el poster entero (sin recorte) y se oculta el pie de texto de la tarjeta para
-   no duplicarlo; el texto se conserva en el DOM para accesibilidad y SEO. */
+/* ----- M7: portafolio — foto del proyecto + ficha limpia ----- */
+/* Se muestra solo la foto del trabajo (sin el póster de campaña) y, debajo, una
+   ficha limpia con el nombre del proyecto, su descripción y el autor. La foto
+   usa el encuadre 3:2 del molde (object-fit: cover). */
 .pagina-diseno-industrial .di-proyecto-card {
-  padding-bottom: 0;
+  text-align: left;
 }
 .pagina-diseno-industrial .di-proyecto-card .lic-inst-foto {
-  aspect-ratio: 1080 / 1350;
-  object-fit: contain;
   background: var(--gray);
 }
-.pagina-diseno-industrial .di-proyecto-card h3,
+.pagina-diseno-industrial .di-proyecto-card h3 {
+  margin: 20px 0 0;
+  color: var(--purple-1);
+}
 .pagina-diseno-industrial .di-proyecto-desc {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
+  margin: 8px 0 0;
+  padding: 0 26px;
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--color-text);
 }
 .pagina-diseno-industrial .di-proyecto-autor {
   display: block;
-  margin-top: 4px;
+  margin-top: 10px;
   font-size: 13px;
   font-weight: 600;
   color: var(--purple-2);

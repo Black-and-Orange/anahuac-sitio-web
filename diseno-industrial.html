@@ -442,18 +442,23 @@
                   <span class="porque-plan-eyebrow">Concurso de Diseño</span>
                   <span class="concurso-estado">Convocatoria cerrada</span>
                 </p>
-                <h3 class="porque-plan-title">Gana hasta 90% de beca con el Concurso de Diseño</h3>
-                <p class="porque-plan-text">La Facultad de Diseño convoca <strong>cada año</strong> a su Concurso de Diseño —su edición más reciente fue «El diseño en mi vida a través de los objetos»—: plasmas en una pieza gráfica, de animación o en 3D tu visión del diseño en la vida cotidiana y compites por una beca —el <strong>primer lugar obtiene 90%</strong>, el segundo 60% y el tercero 30%—, válida para estudiar tu licenciatura en Campus Norte o Sur. <strong>En este momento la convocatoria está cerrada; mantente al tanto de la próxima edición.</strong></p>
+                <h3 class="porque-plan-title">¡Gana hasta 90% de beca con el Concurso de Diseño!</h3>
+                <p class="concurso-edicion">«El diseño en mi vida a través de los objetos»</p>
+                <p class="porque-plan-text">Plasma tu visión del diseño en la vida cotidiana en una pieza gráfica, de animación o 3D. <strong>Por ahora la convocatoria está cerrada; mantente al tanto de la próxima edición.</strong></p>
               </div>
               <div class="porque-plan-ctas">
                 <a class="btn btn-orange" href="https://mexico.anahuac.mx/licenciaturas/concursos" target="_blank" rel="noopener">Conoce el concurso</a>
                 <a class="btn btn-light" href="#plan-estudios">Descubre la formación de un diseñador industrial</a>
               </div>
             </div>
-            <!-- Arte oficial del concurso. Sello disponible: concurso-diseno-banner.webp
-                 (banner «Concursos Académicos Preuniversitarios» completo). -->
+            <!-- Arte del concurso: lockup del sello + el título de la convocatoria
+                 «Concursos Académicos Preuniversitarios». -->
             <figure class="concurso-arte">
-              <img src="assets/concurso-diseno-sello.webp" alt="Sello del Concurso de Diseño de la Facultad de Diseño, Universidad Anáhuac México" loading="lazy" />
+              <img class="concurso-sello" src="assets/concurso-diseno-sello.webp" alt="Sello del Concurso de Diseño de la Universidad Anáhuac México" loading="lazy" />
+              <figcaption class="concurso-lockup">
+                <span class="concurso-lockup-pre">Concursos Académicos</span>
+                <span class="concurso-lockup-main">Preuniversitarios</span>
+              </figcaption>
             </figure>
           </div>
 
@@ -861,13 +866,12 @@
            conservan como PIE de la galería (la línea de talleres), no como módulo
            aparte.
 
-           Cada slide es el poster oficial de la campaña «Imagina / Diseña /
-           Transforma» (formato 4:5, en assets/portafolio/), que ya trae integrados
-           el título, la descripción y el autor del proyecto. Por eso el pie de
-           texto de la tarjeta (H3 + descripción) se oculta por CSS —se conserva en
-           el DOM para accesibilidad y SEO— y la imagen se muestra completa, sin
-           recorte. Se reutiliza el deslizador `data-campus-slider` (JS en
-           script.js); fallback estático en grid.
+           Cada slide muestra SOLO la foto del trabajo (sin el póster de campaña ni
+           texto incrustado), en encuadre 3:2 del molde, y debajo una ficha limpia
+           con el nombre del proyecto (H3), su descripción y el autor. Imágenes en
+           assets/portafolio/ (stand-ins mientras llegan las originales en alta). Se
+           reutiliza el deslizador `data-campus-slider` (JS en script.js); fallback
+           estático en grid.
 
            [A medida que la Facultad apruebe más proyectos, rotar la galería y
            mantener el crédito al alumno (y al profesor, si aplica).] -->
@@ -886,7 +890,7 @@
                   <article class="porque-card lic-inst-card di-proyecto-card">
                     <img class="lic-inst-foto" src="assets/portafolio/cebra.jpg" alt="«Cebra», concept car biomimético inspirado en la cebra, proyecto de estudiante de Diseño Industrial, Universidad Anáhuac México" loading="lazy" />
                     <h3>«Cebra» — Concept car biomimético</h3>
-                    <p class="di-proyecto-desc">Vehículo futurista inspirado en la cebra. <span class="di-proyecto-autor">Helen Said · Dibujo de Producto II</span></p>
+                    <p class="di-proyecto-desc">Vehículo futurista inspirado en la cebra. <span class="di-proyecto-autor">Helen Said</span></p>
                   </article>
                 </li>
                 <li>
