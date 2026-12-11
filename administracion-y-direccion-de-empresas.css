@@ -142,53 +142,26 @@
 }
 
 /* -----------------------------------------------------------------------------
-   M9 · «Vinculaciones y Alianzas» (carrusel de logos)
-   Ajuste del 11-dic-2026 (MARA-377): antes era una rejilla «Acreditaciones y
-   miembros de». Ahora es un carrusel horizontal con el mismo molde que el del
-   claustro docente (`.colab-docentes-carousel`): 4 tarjetas visibles en
-   escritorio, 2 en tableta y 1 en móvil, flechas `.colab-arrow` en la cabecera.
-   Mientras no haya archivos de logo oficiales, cada tarjeta dice
-   «Pendiente logo». Sin JS, la fila se recorre con scroll horizontal.
+   M9 · «Acreditaciones y miembros de» (rejilla de logos)
+   Rejilla provisional: mientras no haya archivos de logo oficiales, cada ítem
+   muestra el acrónimo como marcador y el nombre completo debajo.
    -------------------------------------------------------------------------- */
-/* `.colab-aliados` es una rejilla: sin `min-width: 0` el grupo crece hasta el
-   ancho de la fila completa (14 tarjetas con los clones) y el carrusel se sale. */
-.pagina-administracion-empresas [data-ade-acred-carousel] {
-  min-width: 0;
-}
-
-.pagina-administracion-empresas [data-ade-acred-carousel] .colab-group-title {
-  margin: 0;
-}
-
-.pagina-administracion-empresas .ade-acred-carousel {
-  overflow-x: auto;
-}
-
-/* Con JS montado el desplazamiento lo hace el transform, no el scroll. */
-.pagina-administracion-empresas .ade-acred-carousel.is-montado {
-  overflow: hidden;
-}
-
-.pagina-administracion-empresas .ade-acred-track {
+.pagina-administracion-empresas .ade-acred-grid {
   margin: 0;
   padding: 0;
   list-style: none;
-  display: flex;
-  gap: 20px;
-  /* la transición la controla el JS */
-}
-
-.pagina-administracion-empresas .ade-acred-track > .ade-acred {
-  flex: 0 0 calc((100% - 60px) / 4);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
 }
 
 .pagina-administracion-empresas .ade-acred {
   display: flex;
+  flex-direction: column;
+  gap: 10px;
   align-items: center;
-  justify-content: center;
-  min-height: 120px;
-  padding: 20px 16px;
   text-align: center;
+  padding: 20px 16px;
   background: var(--surface, #fff);
   border: 1px solid rgba(0, 0, 0, 0.12);
   border-radius: var(--radius, 20px);
@@ -198,14 +171,22 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  min-width: 96px;
   padding: 10px 14px;
   border-radius: 10px;
   background: var(--gray, #f2f2f2);
   font-family: var(--font-heading);
-  font-size: 15px;
-  font-weight: 600;
+  font-size: 18px;
+  font-weight: 700;
   letter-spacing: 0.4px;
   color: var(--purple-1, #432f64);
+}
+
+.pagina-administracion-empresas .ade-acred-nombre {
+  font-family: var(--font-body);
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--color-text-secondary);
 }
 
 .pagina-administracion-empresas .ade-acred-nota {
@@ -218,14 +199,14 @@
 }
 
 @media (max-width: 900px) {
-  .pagina-administracion-empresas .ade-acred-track > .ade-acred {
-    flex: 0 0 calc((100% - 20px) / 2);
+  .pagina-administracion-empresas .ade-acred-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
-@media (max-width: 640px) {
-  .pagina-administracion-empresas .ade-acred-track > .ade-acred {
-    flex: 0 0 100%;
+@media (max-width: 480px) {
+  .pagina-administracion-empresas .ade-acred-grid {
+    grid-template-columns: 1fr;
   }
 }
 
