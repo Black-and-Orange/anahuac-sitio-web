@@ -453,7 +453,11 @@
   flex: 1 1 520px;
 }
 .pagina-diseno-industrial .porque-plan--concurso .porque-plan-copy {
-  max-width: 640px;
+  max-width: none;
+}
+/* Frase de convocatoria en su propia línea, bajo la descripción. */
+.pagina-diseno-industrial .porque-plan-cerrada {
+  margin-top: 10px;
 }
 /* Arte del concurso: lockup del sello + el título de la convocatoria, en el
    espacio antes vacío a la derecha de la banda. */
@@ -521,7 +525,7 @@
 .pagina-diseno-industrial .porque-plan-title {
   margin: 0 0 6px;
   font-family: var(--font-heading);
-  font-size: 26px;
+  font-size: 30px;
   line-height: 1.2;
   color: var(--white);
 }
@@ -557,7 +561,7 @@
     align-items: flex-start;
   }
   .pagina-diseno-industrial .porque-plan-title {
-    font-size: 22px;
+    font-size: 25px;
   }
   .pagina-diseno-industrial .concurso-arte {
     align-self: center;
