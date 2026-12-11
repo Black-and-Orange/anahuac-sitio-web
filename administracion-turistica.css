@@ -602,3 +602,18 @@
 .pagina-administracion-turistica .campo-doble-certs .lic-chip {
   border-color: transparent;
 }
+
+/* Lista de la tarjeta «Haz tu formación internacional…» (pedido del cliente,
+   2026-12-11): misma letra que el párrafo de la tarjeta (.porque-card p). */
+.pagina-administracion-turistica .porque-card-list {
+  margin: 0;
+  padding-left: var(--space-5);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.2px;
+  color: var(--color-text);
+}
+.pagina-administracion-turistica .porque-card-list li + li {
+  margin-top: var(--space-2);
+}
