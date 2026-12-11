@@ -1011,7 +1011,7 @@
              1. Claustro docente — carrusel de docentes. [PENDIENTE: profesores de
                 la licenciatura; no usar la coordinación administrativa como
                 claustro ni inventar nombres.]
-             2. «Vinculaciones y Alianzas» — carrusel de logos institucionales
+             2. «Vinculaciones y Alianzas» — carrusel de logos compartido ([data-colab-carousel])
                 del folleto de Economía y Negocios (AACSB, AMBA, CFA Institute,
                 FIMPES, ANUIES, PRME, EFMD, CLADEA). Hasta el 11-dic-2026 se
                 titulaba «Acreditaciones y miembros de» y era rejilla (MARA-378).
@@ -1064,29 +1064,46 @@
           </div>
 
           <div class="colab-aliados reveal" data-reveal>
-            <div class="colab-group" data-ade-acred-carousel>
-              <div class="colab-docentes-head">
+            <div class="colab-group" data-colab-carousel>
+              <div class="colab-group-head">
                 <h3 class="colab-group-title">Vinculaciones y Alianzas</h3>
                 <div class="colab-arrows" role="group" aria-label="Navegación de vinculaciones y alianzas">
-                  <button type="button" class="colab-arrow ade-acred-prev" aria-label="Ver anteriores">‹</button>
-                  <button type="button" class="colab-arrow ade-acred-next" aria-label="Ver más">›</button>
+                  <button type="button" class="colab-arrow colab-logos-prev" aria-label="Ver vinculaciones anteriores">↑</button>
+                  <button type="button" class="colab-arrow colab-logos-next" aria-label="Ver más vinculaciones">↓</button>
                 </div>
               </div>
-              <!-- [PENDIENTE: archivos de logo oficiales de cada vinculación o alianza.]
-                   Ajuste del 11-dic-2026 (MARA-378): las tarjetas solo dicen
-                   «Pendiente logo» hasta tener los archivos. Orden previsto:
-                   AACSB, AMBA, CFA Institute, FIMPES, ANUIES, PRME, EFMD, CLADEA.
+              <!-- [PLACEHOLDER] Logotipos pendientes (MARA-378, 11-dic-2026): mismo
+                   molde que «Aliados nacionales» de Terapia Física. Sin nombre de
+                   institución a pedido de quien pidió; si llegan nombres van en
+                   `span.colab-logo-nombre`, y al llegar el archivo se sustituye por su <img>.
+                   Orden previsto: AACSB, AMBA, CFA Institute, FIMPES, ANUIES, PRME, EFMD, CLADEA.
                    ⚠️ AACSB es de la Facultad de Economía y Negocios, no «de la carrera». -->
-              <div class="ade-acred-carousel">
-                <ul class="ade-acred-track">
-                  <li class="ade-acred"><span class="ade-acred-logo">Pendiente logo</span></li>
-                  <li class="ade-acred"><span class="ade-acred-logo">Pendiente logo</span></li>
-                  <li class="ade-acred"><span class="ade-acred-logo">Pendiente logo</span></li>
-                  <li class="ade-acred"><span class="ade-acred-logo">Pendiente logo</span></li>
-                  <li class="ade-acred"><span class="ade-acred-logo">Pendiente logo</span></li>
-                  <li class="ade-acred"><span class="ade-acred-logo">Pendiente logo</span></li>
-                  <li class="ade-acred"><span class="ade-acred-logo">Pendiente logo</span></li>
-                  <li class="ade-acred"><span class="ade-acred-logo">Pendiente logo</span></li>
+              <div class="colab-logos-viewport">
+                <ul class="colab-logos">
+                  <li class="colab-logo colab-logo-pendiente">
+                    <span class="colab-logo-falta">Logotipo pendiente</span>
+                  </li>
+                  <li class="colab-logo colab-logo-pendiente">
+                    <span class="colab-logo-falta">Logotipo pendiente</span>
+                  </li>
+                  <li class="colab-logo colab-logo-pendiente">
+                    <span class="colab-logo-falta">Logotipo pendiente</span>
+                  </li>
+                  <li class="colab-logo colab-logo-pendiente">
+                    <span class="colab-logo-falta">Logotipo pendiente</span>
+                  </li>
+                  <li class="colab-logo colab-logo-pendiente">
+                    <span class="colab-logo-falta">Logotipo pendiente</span>
+                  </li>
+                  <li class="colab-logo colab-logo-pendiente">
+                    <span class="colab-logo-falta">Logotipo pendiente</span>
+                  </li>
+                  <li class="colab-logo colab-logo-pendiente">
+                    <span class="colab-logo-falta">Logotipo pendiente</span>
+                  </li>
+                  <li class="colab-logo colab-logo-pendiente">
+                    <span class="colab-logo-falta">Logotipo pendiente</span>
+                  </li>
                 </ul>
               </div>
               <p class="ade-acred-nota">Acreditaciones y membresías de la Facultad de Economía y Negocios y de la Universidad Anáhuac México.</p>
