@@ -1795,3 +1795,5 @@ mover Psicología sin revisarla; quedan propuestos para promoción al componente
 2026-12-10: usuaria autoriza commit, merge y push de Música Contemporánea y Teatro y Actuación: retiro de nueve y ocho rótulos redundantes de semestre en paneles de materias, respectivamente; navegación y asignaturas intactas.
 
 2026-12-10: usuaria autoriza commit, merge y push del índice con Artes Visuales, Música Contemporánea y Teatro y Actuación EN REVISIÓN COORDINADOR. Etiquetas moradas y conteos conservados.
+
+2026-12-10: usuaria autoriza commit, merge y push del índice con Derecho, Pedagogía Organizacional y Educativa y Relaciones Internacionales EN REVISIÓN COORDINADOR. Se conservan conteos, color y cambios recientes de GitHub.

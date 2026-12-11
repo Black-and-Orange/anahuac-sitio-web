@@ -1008,3 +1008,7 @@ Carrusel limitado a: Quirófano; Laboratorio de fisiología; Proteómica y genó
 2026-12-10: usuaria solicita EN REVISIÓN COORDINADOR para Artes Visuales, Música Contemporánea y Teatro y Actuación en el índice. Se conserva etiqueta morada is-review y conteo34 en revisión;60 páginas totales. Solo local.
 
 2026-12-10: usuaria autoriza commit, merge y push del índice con Artes Visuales, Música Contemporánea y Teatro y Actuación EN REVISIÓN COORDINADOR. Etiquetas moradas y conteos conservados.
+
+2026-12-10: usuaria solicita EN REVISIÓN COORDINADOR en índice para Derecho, Pedagogía Organizacional y Educativa y Relaciones Internacionales. Se conserva etiqueta morada y conteo de revisión; se integraron primero20 commits remotos por fast-forward, incluidos cambios recientes del índice. Solo local.
+
+2026-12-10: usuaria autoriza commit, merge y push del índice con Derecho, Pedagogía Organizacional y Educativa y Relaciones Internacionales EN REVISIÓN COORDINADOR. Se conservan conteos, color y cambios recientes de GitHub.
