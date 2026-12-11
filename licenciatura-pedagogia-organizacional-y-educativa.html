@@ -831,7 +831,9 @@
            áreas verdes del folleto (págs. 18 y 22); Biblioteca, foto oficial del
            sitio de la Biblioteca Anáhuac (anahuac.mx/mexico/biblioteca, página
            «Ubicación»). [PENDIENTE] foto real de cafetería y restaurantes de
-           Campus Norte: mientras tanto, recuadro «Foto pendiente». -->
+           Campus Norte: mientras tanto, recuadro «Foto pendiente».
+           Carrusel del molde (.lic-inst-slider de psicologia.css), como las demás
+           carreras con más de dos espacios (pedido de la clienta, 11-dic-2026). -->
       <section class="lic-campus lic-campus--inst section-pad" id="instalaciones">
         <div class="container">
           <div class="section-intro wide reveal" data-reveal>
@@ -840,23 +842,42 @@
             <p>Conoce los espacios de Campus Norte donde vas a aprender, estudiar y convivir: salas para trabajar en equipo, la Biblioteca de la Universidad, áreas verdes comunes, cafetería y restaurantes.</p>
           </div>
 
-          <div class="lic-inst-showcase reveal" data-reveal>
-            <article class="porque-card lic-inst-card">
-              <img class="lic-inst-foto" src="assets/pedagogia-organizacional-y-educativa/aula-pedagogia.webp" alt="Sala de trabajo con estudiantes de Pedagogía Organizacional y Educativa de la Universidad Anáhuac México" loading="lazy" />
-              <h3>Salas para trabajar en equipo</h3>
-            </article>
-            <article class="porque-card lic-inst-card">
-              <img class="lic-inst-foto pe-inst-biblioteca" src="assets/pedagogia-organizacional-y-educativa/biblioteca-campus-norte.jpg" alt="Entrada de la Biblioteca de la Universidad Anáhuac México en Campus Norte, con estudiantes en la terraza" loading="lazy" />
-              <h3>Biblioteca de la Universidad</h3>
-            </article>
-            <article class="porque-card lic-inst-card">
-              <img class="lic-inst-foto" src="assets/pedagogia-organizacional-y-educativa/alumnos-campus.webp" alt="Estudiantes en las áreas verdes de la Universidad Anáhuac México" loading="lazy" />
-              <h3>Áreas verdes comunes</h3>
-            </article>
-            <article class="porque-card lic-inst-card">
-              <div class="lic-inst-foto pe-inst-pendiente" role="img" aria-label="Foto pendiente de la cafetería y los restaurantes de Campus Norte"><span>Foto pendiente</span></div>
-              <h3>Cafetería y restaurantes</h3>
-            </article>
+          <div class="campus-slider lic-inst-slider reveal" data-campus-slider data-reveal>
+            <div class="campus-slider-viewport">
+              <ul class="campus-slides">
+                <li>
+                <article class="porque-card lic-inst-card">
+                  <img class="lic-inst-foto" src="assets/pedagogia-organizacional-y-educativa/aula-pedagogia.webp" alt="Sala de trabajo con estudiantes de Pedagogía Organizacional y Educativa de la Universidad Anáhuac México" loading="lazy" />
+                  <h3>Salas para trabajar en equipo</h3>
+                </article>
+                </li>
+                <li>
+                <article class="porque-card lic-inst-card">
+                  <img class="lic-inst-foto pe-inst-biblioteca" src="assets/pedagogia-organizacional-y-educativa/biblioteca-campus-norte.jpg" alt="Entrada de la Biblioteca de la Universidad Anáhuac México en Campus Norte, con estudiantes en la terraza" loading="lazy" />
+                  <h3>Biblioteca de la Universidad</h3>
+                </article>
+                </li>
+                <li>
+                <article class="porque-card lic-inst-card">
+                  <img class="lic-inst-foto" src="assets/pedagogia-organizacional-y-educativa/alumnos-campus.webp" alt="Estudiantes en las áreas verdes de la Universidad Anáhuac México" loading="lazy" />
+                  <h3>Áreas verdes comunes</h3>
+                </article>
+                </li>
+                <li>
+                <article class="porque-card lic-inst-card">
+                  <div class="lic-inst-foto pe-inst-pendiente" role="img" aria-label="Foto pendiente de la cafetería y los restaurantes de Campus Norte"><span>Foto pendiente</span></div>
+                  <h3>Cafetería y restaurantes</h3>
+                </article>
+                </li>
+              </ul>
+            </div>
+            <button class="campus-slider-arrow campus-slider-prev" type="button" aria-label="Instalación anterior">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6" /></svg>
+            </button>
+            <button class="campus-slider-arrow campus-slider-next" type="button" aria-label="Instalación siguiente">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6" /></svg>
+            </button>
+            <div class="campus-slider-dots" aria-label="Instalaciones de la Licenciatura en Pedagogía Organizacional y Educativa"></div>
           </div>
           <p class="lic-inst-cta reveal" data-reveal>Agenda un tour presencial o una cita virtual <a href="#">aquí</a>.</p>
         </div>

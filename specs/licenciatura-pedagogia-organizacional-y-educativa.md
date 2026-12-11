@@ -61,3 +61,4 @@
 ## Cambios del 11-dic-2026 (clienta, MARA-307)
 
 - Instalaciones: título «Instalaciones de tu licenciatura.» y cuatro espacios: Salas para trabajar en equipo (folleto), Biblioteca de la Universidad (foto oficial de la página «Ubicación» del sitio de la Biblioteca Anáhuac), Áreas verdes comunes (folleto) y Cafetería y restaurantes ([PENDIENTE] foto real; recuadro «Foto pendiente»).
+- Instalaciones pasa al carrusel del molde (.lic-inst-slider), como las demás carreras con más de dos espacios.
