@@ -23,7 +23,8 @@ Fuera de esas dos fuentes solo se usaron: el catálogo de la cuenta (`norte/clie
 | Perfil de egreso | Folleto, «Perfil de egreso» (6 viñetas, en segunda persona). 378 créditos (Profesional 282 + Anáhuac 54 + Interdisciplinario 42). |
 | Plan de estudios | Plan de referencia del folleto (p. 13): 8 semestres, 66 asignaturas. Cada semestre cuadra con su total (42, 45, 51, 51, 48, 45, 48, 48) y cada bloque con el suyo. Regionales: las dos Historias antiguas de Mesoamérica (sem. 1 y 2). |
 | Campo laboral | Folleto («¿En dónde podrás trabajar?», p. 12), agrupado en 6 ámbitos. Responde la objeción del levantamiento («solo profesor o museo»). |
-| Banda | Becas del concurso de Historia (levantamiento), sin cifras. |
+| Banda de campo laboral | Empleabilidad (11-dic-2026): los alumnos han encontrado trabajo en sus instituciones de prácticas y en preparatorias, muchos dan clases mientras cursan su posgrado (levantamiento, «Red de egresados y empleabilidad»); Ciclo de Conferencias de Egresados de Historia Anáhuac (levantamiento y micrositio de la licenciatura). Sin cifra: no hay una propia del programa. |
+| Banda del concurso (en «¿Por qué?», sustituye al cintillo) | 11-dic-2026, mismo módulo que Diseño Industrial. «Bases Concurso Historia 2026» (12.º Concurso de Historia «Historia ¿para qué?», PDF enlazado desde https://licenciatura-en-historia.my.canva.site/licenciatura-en-historia/): ensayo «¿Por qué es necesaria la historia en el mundo actual?», 5 finalistas ante jurado, 1.º 100 %, 2.º 80 %, 3.º 70 % de beca. Estado «Convocatoria cerrada» (registro cerró el 30-oct-2026). Sello: arte oficial del concurso, extraído del PDF (`assets/historia/concurso-historia-sello.jpg`). |
 | Instalaciones | CEICA (folleto p. 12), Campus Norte (catálogo), dos campus con transporte intercampus gratuito (folleto p. 3). 3 tarjetas: las fuentes no describen más espacios. |
 | Claustro | Karla Sandoval Téllez (levantamiento), cargo entre corchetes, y 3 tarjetas de docente por llenar. |
 | Vinculación | 8 tarjetas «Pendiente logo». |
@@ -42,7 +43,7 @@ Fuera de esas dos fuentes solo se usaron: el catálogo de la cuenta (`norte/clie
 
 1. Confirmar la doble titulación en Inglaterra: nombre de la universidad, requisitos y desde cuándo aplica (Karla Sandoval quedó de mandar el flyer). Es un claim.
 2. Cargo y grado de Karla Sandoval Téllez, y lista de docentes. Los retratos son de relleno (banco de Psicología) y no pueden ir a producción.
-3. Nombre del concurso de Historia y qué becas da.
+3. ~~Nombre del concurso de Historia y qué becas da.~~ Resuelto el 11-dic-2026 con las bases 2026. Queda: actualizar el estado y las fechas cuando se publique la próxima convocatoria.
 4. Fotos propias del programa (salidas a museos y zonas arqueológicas, archivos, CEICA, congresos). Hoy: una foto del folleto y dos institucionales.
 5. Video de la licenciatura, si existe.
 6. Testimonios de egresados con permiso (el ciclo anual de conferencias con egresados puede ser la fuente).

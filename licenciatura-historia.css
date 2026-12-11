@@ -409,3 +409,141 @@
   display: inline-flex;
   margin-top: 20px;
 }
+
+/* -----------------------------------------------------------------------------
+   13. BANDA DEL CONCURSO DE HISTORIA (11-dic-2026)
+   Mismo módulo que la banda del Concurso de Diseño (diseno-industrial.css, M3),
+   con alcance .pagina-historia. Sustituye al cintillo del molde.
+   El sello es un JPG cuadrado con esquinas negras: se recorta en círculo.
+   -------------------------------------------------------------------------- */
+.pagina-historia .porque-plan--concurso {
+  background: var(--purple-1);
+  color: var(--white);
+  align-items: center;
+}
+.pagina-historia .concurso-main {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  flex: 1 1 520px;
+}
+.pagina-historia .porque-plan--concurso .porque-plan-copy {
+  max-width: none;
+}
+/* Frase de convocatoria en su propia línea, bajo la descripción. */
+.pagina-historia .porque-plan-cerrada {
+  margin-top: 10px;
+}
+/* Arte del concurso: lockup del sello + el título de la convocatoria, en el
+   espacio antes vacío a la derecha de la banda. */
+.pagina-historia .concurso-arte {
+  flex: 0 0 auto;
+  margin: 0;
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+}
+.pagina-historia .concurso-sello {
+  display: block;
+  width: 190px;
+  max-width: 100%;
+  height: auto;
+}
+.pagina-historia .concurso-lockup {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.12;
+}
+.pagina-historia .concurso-lockup-pre {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--lilac-1);
+}
+.pagina-historia .concurso-lockup-main {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--white);
+}
+.pagina-historia .porque-plan-rotulo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 12px;
+}
+.pagina-historia .porque-plan-eyebrow {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--lilac-1);
+}
+.pagina-historia .concurso-estado {
+  display: inline-block;
+  padding: 3px 12px;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--white);
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+}
+.pagina-historia .porque-plan-title {
+  margin: 0 0 6px;
+  font-family: var(--font-heading);
+  font-size: 30px;
+  line-height: 1.2;
+  color: var(--white);
+}
+/* Edición del concurso como subtítulo, bajo el título. */
+.pagina-historia .concurso-edicion {
+  margin: 0 0 16px;
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-size: 18px;
+  line-height: 1.3;
+  color: var(--lilac-1);
+}
+.pagina-historia .porque-plan--concurso .porque-plan-text {
+  color: var(--white);
+}
+.pagina-historia .porque-plan--concurso .porque-plan-text strong {
+  color: var(--accent-yellow);
+}
+.pagina-historia .porque-plan-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  flex-shrink: 0;
+}
+/* Los dos CTAs igualados: mismo tamaño de texto que el naranja y más aire
+   lateral para que el texto no quede pegado a los costados del botón. */
+.pagina-historia .porque-plan-ctas .btn {
+  padding: 15px 30px;
+  font-size: 21px;
+}
+@media (max-width: 900px) {
+  .pagina-historia .porque-plan--concurso {
+    align-items: flex-start;
+  }
+  .pagina-historia .porque-plan-title {
+    font-size: 25px;
+  }
+  .pagina-historia .concurso-arte {
+    align-self: center;
+  }
+}
+
+.pagina-historia .concurso-sello {
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
