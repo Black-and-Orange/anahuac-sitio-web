@@ -142,53 +142,11 @@
 }
 
 /* -----------------------------------------------------------------------------
-   M9 · «Acreditaciones y miembros de» (rejilla de logos)
-   Rejilla provisional: mientras no haya archivos de logo oficiales, cada ítem
-   muestra el acrónimo como marcador y el nombre completo debajo.
+   M9 · «Vinculaciones y Alianzas»
+   Desde el 11-dic-2026 (MARA-377) el bloque usa el carrusel de logos compartido
+   (`[data-colab-carousel]`, psicologia.css / psicologia.js), igual que «Aliados
+   nacionales» de Terapia Física. Aquí solo queda la nota de abajo.
    -------------------------------------------------------------------------- */
-.pagina-administracion-empresas .ade-acred-grid {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 16px;
-}
-
-.pagina-administracion-empresas .ade-acred {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  align-items: center;
-  text-align: center;
-  padding: 20px 16px;
-  background: var(--surface, #fff);
-  border: 1px solid rgba(0, 0, 0, 0.12);
-  border-radius: var(--radius, 20px);
-}
-
-.pagina-administracion-empresas .ade-acred-logo {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 96px;
-  padding: 10px 14px;
-  border-radius: 10px;
-  background: var(--gray, #f2f2f2);
-  font-family: var(--font-heading);
-  font-size: 18px;
-  font-weight: 700;
-  letter-spacing: 0.4px;
-  color: var(--purple-1, #432f64);
-}
-
-.pagina-administracion-empresas .ade-acred-nombre {
-  font-family: var(--font-body);
-  font-size: 13px;
-  line-height: 1.4;
-  color: var(--color-text-secondary);
-}
-
 .pagina-administracion-empresas .ade-acred-nota {
   margin: 20px 0 0;
   max-width: 62ch;
@@ -196,18 +154,6 @@
   font-size: 14px;
   line-height: 1.6;
   color: var(--color-text-secondary);
-}
-
-@media (max-width: 900px) {
-  .pagina-administracion-empresas .ade-acred-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 480px) {
-  .pagina-administracion-empresas .ade-acred-grid {
-    grid-template-columns: 1fr;
-  }
 }
 
 /* -----------------------------------------------------------------------------
