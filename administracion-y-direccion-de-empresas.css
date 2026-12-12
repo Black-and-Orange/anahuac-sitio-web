@@ -142,21 +142,6 @@
 }
 
 /* -----------------------------------------------------------------------------
-   M9 · «Vinculaciones y Alianzas»
-   Desde el 11-dic-2026 (MARA-377) el bloque usa el carrusel de logos compartido
-   (`[data-colab-carousel]`, psicologia.css / psicologia.js), igual que «Aliados
-   nacionales» de Terapia Física. Aquí solo queda la nota de abajo.
-   -------------------------------------------------------------------------- */
-.pagina-administracion-empresas .ade-acred-nota {
-  margin: 20px 0 0;
-  max-width: 62ch;
-  font-family: var(--font-body);
-  font-size: 14px;
-  line-height: 1.6;
-  color: var(--color-text-secondary);
-}
-
-/* -----------------------------------------------------------------------------
    M9 · Claustro docente sin carrusel (fallback que monta el JS de la página)
    El JS cambia `.colab-docentes-carousel` / `.colab-docentes-track` por
    `.gas-docentes-vista` / `.gas-docentes-fila` cuando hay 4 docentes o menos,
