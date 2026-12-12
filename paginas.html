@@ -142,6 +142,15 @@
       .idx-pill.is-review { background: rgba(146, 103, 220, 0.16); color: var(--purple-3); }
       .idx-pill.is-adjusting { background: color-mix(in srgb, var(--accent-blue) 12%, transparent); color: var(--accent-blue); }
       .idx-pill.is-overdue { background: color-mix(in srgb, var(--accent-red) 12%, transparent); color: var(--accent-red); }
+      /* Etiquetas = columna E («Aprobado») del Excel de seguimiento, con el mismo color de celda */
+      .idx-pill.xl-verde { background: #00ff00; color: #000; }
+      .idx-pill.xl-amarillo { background: #ffff00; color: #000; }
+      .idx-pill.xl-morado { background: #b4a7d6; color: #000; }
+      .idx-pill.xl-azul { background: #4285f4; color: #000; }
+      .idx-pill.xl-gris { background: #cccccc; color: #000; }
+      .idx-pill.xl-naranja { background: #ff9900; color: #000; }
+      .idx-pill.xl-rojo { background: #ff0000; color: #000; }
+      .idx-pill.xl-blanco { background: #ffffff; color: #000; box-shadow: inset 0 0 0 1px #999; }
       .idx-card .idx-bottom { gap: var(--space-3); }
       .idx-open {
         flex-shrink: 0;
@@ -180,8 +189,8 @@
           revisarlas. Esta página se actualiza cada vez que creamos una nueva.
         </p>
         <div class="idx-meta">
-          <span><b>12</b> autorizadas · <b>34</b> en revisión · <b>1</b> por enviar · <b>5</b> pendientes de cliente · <b>2</b> sin respuesta · <b>4</b> en ajustes · <b>2</b> en etapa final · <b>1</b> sin estatus</span>
-          <span>Última actualización: <b>11 dic 2026</b></span>
+          <span><b>13</b> autorizadas · <b>29</b> en revisión coordinador o pendientes de información · <b>7</b> en ajustes · <b>4</b> pendientes de páginas para ajustar · <b>6</b> pendientes de egresados o logos · <b>3</b> por enviar · <b>2</b> sin respuesta · <b>1</b> NA</span>
+          <span>Última actualización: <b>12 dic 2026</b></span>
         </div>
       </header>
 
@@ -192,7 +201,7 @@
           <a class="idx-card" href="Inicio.html">
             <span class="idx-name">Inicio</span>
             <span class="idx-file">Inicio.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-auth">AUTORIZADA</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-verde">AUTORIZADA</span><span class="idx-open">Abrir ›</span></span>
           </a>
         </div>
       </section>
@@ -204,42 +213,42 @@
           <a class="idx-card" href="oferta-academica.html">
             <span class="idx-name">Oferta académica</span>
             <span class="idx-file">oferta-academica.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-auth">AUTORIZADA</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-verde">AUTORIZADA</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="area-ciencias-de-la-salud.html">
             <span class="idx-name">Área · Ciencias de la Salud</span>
             <span class="idx-file">area-ciencias-de-la-salud.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-pending">PENDIENTE EGRESADOS</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-amarillo">PENDIENTE EGRESADOS</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="area-turismo-gastronomia-y-hospitalidad.html">
             <span class="idx-name">Área · Turismo, Gastronomía y Hospitalidad</span>
             <span class="idx-file">area-turismo-gastronomia-y-hospitalidad.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="area-ingenierias-ciencias.html">
             <span class="idx-name">Área · Ingeniería y Ciencias</span>
             <span class="idx-file">area-ingenierias-ciencias.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-adjusting">PENDIENTE PÁGINAS PARA AJUSTAR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-amarillo">PENDIENTE PÁGINAS PARA AJUSTAR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="area-negocios-y-economia.html">
             <span class="idx-name">Área · Negocios y Economía</span>
             <span class="idx-file">area-negocios-y-economia.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-adjusting">PENDIENTE PÁGINAS PARA AJUSTAR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-gris">PENDIENTE PÁGINAS PARA AJUSTAR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="area-ejecutivas.html">
             <span class="idx-name">Área · Ejecutivas</span>
             <span class="idx-file">area-ejecutivas.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-adjusting">PENDIENTE PÁGINAS PARA AJUSTAR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-gris">PENDIENTE PÁGINAS PARA AJUSTAR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="area-artes-y-humanidades.html">
             <span class="idx-name">Área · Artes y Humanidades</span>
             <span class="idx-file">area-artes-y-humanidades.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-adjusting">PENDIENTE PÁGINAS PARA AJUSTAR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-gris">PENDIENTE PÁGINAS PARA AJUSTAR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="area-ciencias-sociales-y-derecho.html">
             <span class="idx-name">Área · Ciencias Sociales y Derecho</span>
             <span class="idx-file">area-ciencias-sociales-y-derecho.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-gris">PENDIENTE PÁGINAS PARA AJUSTAR</span><span class="idx-open">Abrir ›</span></span>
           </a>
         </div>
       </section>
@@ -251,52 +260,52 @@
           <a class="idx-card" href="licenciatura-engineering-management.html">
             <span class="idx-name">Ingeniería de Negocios (Engineering Management)</span>
             <span class="idx-file">licenciatura-engineering-management.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-azul">EN AJUSTES</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="licenciatura-ingenieria-industrial-para-la-direccion.html">
             <span class="idx-name">Ingeniería Industrial para la Dirección</span>
             <span class="idx-file">licenciatura-ingenieria-industrial-para-la-direccion.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="licenciatura-ingenieria-mecatronica.html">
             <span class="idx-name">Ingeniería Mecatrónica</span>
             <span class="idx-file">licenciatura-ingenieria-mecatronica.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-azul">EN AJUSTES</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="licenciatura-ingenieria-quimica.html">
             <span class="idx-name">Ingeniería Química</span>
             <span class="idx-file">licenciatura-ingenieria-quimica.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-azul">EN AJUSTES</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="licenciatura-ingenieria-civil.html">
             <span class="idx-name">Ingeniería Civil</span>
             <span class="idx-file">licenciatura-ingenieria-civil.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="licenciatura-ingenieria-biomedica.html">
             <span class="idx-name">Ingeniería Biomédica</span>
             <span class="idx-file">licenciatura-ingenieria-biomedica.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="licenciatura-ingenieria-ambiental.html">
             <span class="idx-name">Ingeniería Ambiental</span>
             <span class="idx-file">licenciatura-ingenieria-ambiental.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="licenciatura-ingenieria-en-sistemas-y-tecnologia-de-la-informacion.html">
             <span class="idx-name">Ingeniería en Sistemas y Tecnologías de la Información</span>
             <span class="idx-file">licenciatura-ingenieria-en-sistemas-y-tecnologia-de-la-informacion.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="licenciatura-ciencia-de-datos.html">
             <span class="idx-name">Ciencia de Datos</span>
             <span class="idx-file">licenciatura-ciencia-de-datos.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="licenciatura-actuaria.html">
             <span class="idx-name">Actuaría</span>
             <span class="idx-file">licenciatura-actuaria.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
         </div>
       </section>
@@ -308,32 +317,32 @@
           <a class="idx-card" href="medicina.html">
             <span class="idx-name">Medicina</span>
             <span class="idx-file">medicina.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-pending">PENDIENTE EGRESADOS</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-amarillo">P. EGRESADOS</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="licenciatura-cirujano-dentista.html">
             <span class="idx-name">Cirujano Dentista</span>
             <span class="idx-file">licenciatura-cirujano-dentista.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-overdue">SIN RESPUESTA</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-rojo">SIN RESPUESTA</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="nutricion.html">
             <span class="idx-name">Nutrición</span>
             <span class="idx-file">nutricion.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-overdue">SIN RESPUESTA</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-rojo">SIN RESPUESTA</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="licenciatura-terapia-fisica-y-rehabilitacion.html">
             <span class="idx-name">Terapia Física y Rehabilitación</span>
             <span class="idx-file">licenciatura-terapia-fisica-y-rehabilitacion.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-pending">PENDIENTE LOGOS</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-amarillo">P. LOGOS</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="licenciatura-biotecnologia.html">
             <span class="idx-name">Biotecnología</span>
             <span class="idx-file">licenciatura-biotecnologia.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-auth">AUTORIZADA</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-verde">AUTORIZADA/ P.EGRESADO</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="psicologia.html">
             <span class="idx-name">Psicología</span>
             <span class="idx-file">psicologia.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-auth">AUTORIZADA</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-verde">AUTORIZADA/ F. EGRESADOS</span><span class="idx-open">Abrir ›</span></span>
           </a>
         </div>
       </section>
@@ -345,22 +354,22 @@
           <a class="idx-card" href="gastronomia.html">
             <span class="idx-name">Gastronomía</span>
             <span class="idx-file">gastronomia.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-pending">PENDIENTE CONVENIOS/EGRESADOS</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-amarillo">P. EGRESADOS Y LOGOS</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="administracion-turistica.html">
             <span class="idx-name">Administración Turística</span>
             <span class="idx-file">administracion-turistica.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-azul">EN AJUSTES</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="direccion-de-restaurantes.html">
             <span class="idx-name">Dirección de Restaurantes</span>
             <span class="idx-file">direccion-de-restaurantes.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-azul">EN AJUSTES</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="direccion-internacional-de-hoteles.html">
             <span class="idx-name">Dirección Internacional de Hoteles</span>
             <span class="idx-file">direccion-internacional-de-hoteles.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-azul">EN AJUSTES</span><span class="idx-open">Abrir ›</span></span>
           </a>
         </div>
       </section>
@@ -372,22 +381,22 @@
           <a class="idx-card" href="comunicacion.html">
             <span class="idx-name">Comunicación</span>
             <span class="idx-file">comunicacion.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-pending">PENDIENTE CONVENIOS/EGRESADOS</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-amarillo">P. EGRESADOS Y LOGOS</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="arquitectura.html">
             <span class="idx-name">Arquitectura</span>
             <span class="idx-file">arquitectura.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">En revisión</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="arquitectura-de-interiores.html">
             <span class="idx-name">Arquitectura de Interiores</span>
             <span class="idx-file">arquitectura-de-interiores.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">En revisión</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="diseno-industrial.html">
             <span class="idx-name">Diseño Industrial</span>
             <span class="idx-file">diseno-industrial.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">En revisión</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
         </div>
       </section>
@@ -399,22 +408,22 @@
           <a class="idx-card" href="licenciatura-artes-visuales.html">
             <span class="idx-name">Artes Visuales</span>
             <span class="idx-file">licenciatura-artes-visuales.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="licenciatura-musica-contemporanea.html">
             <span class="idx-name">Música Contemporánea</span>
             <span class="idx-file">licenciatura-musica-contemporanea.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="licenciatura-teatro-y-actuacion.html">
             <span class="idx-name">Teatro y Actuación</span>
             <span class="idx-file">licenciatura-teatro-y-actuacion.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="licenciatura-historia.html">
             <span class="idx-name">Historia</span>
             <span class="idx-file">licenciatura-historia.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
         </div>
       </section>
@@ -426,22 +435,22 @@
           <a class="idx-card" href="licenciatura-derecho.html">
             <span class="idx-name">Derecho</span>
             <span class="idx-file">licenciatura-derecho.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="licenciatura-relaciones-internacionales.html">
             <span class="idx-name">Relaciones Internacionales</span>
             <span class="idx-file">licenciatura-relaciones-internacionales.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="licenciatura-pedagogia-organizacional-y-educativa.html">
             <span class="idx-name">Pedagogía Organizacional y Educativa</span>
             <span class="idx-file">licenciatura-pedagogia-organizacional-y-educativa.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="licenciatura-global-development.html">
             <span class="idx-name">Global Development</span>
             <span class="idx-file">licenciatura-global-development.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-naranja">POR ENVIAR</span><span class="idx-open">Abrir ›</span></span>
           </a>
         </div>
       </section>
@@ -453,42 +462,42 @@
           <a class="idx-card" href="administracion-y-direccion-de-empresas.html">
             <span class="idx-name">Administración y Dirección de Empresas</span>
             <span class="idx-file">administracion-y-direccion-de-empresas.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="direccion-financiera.html">
             <span class="idx-name">Dirección Financiera</span>
             <span class="idx-file">direccion-financiera.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="mercadotecnia-estrategica.html">
             <span class="idx-name">Mercadotecnia Estratégica</span>
             <span class="idx-file">mercadotecnia-estrategica.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="negocios-internacionales.html">
             <span class="idx-name">Negocios Internacionales</span>
             <span class="idx-file">negocios-internacionales.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="finanzas-y-contaduria-publica.html">
             <span class="idx-name">Finanzas y Contaduría Pública</span>
             <span class="idx-file">finanzas-y-contaduria-publica.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="economia.html">
             <span class="idx-name">Economía</span>
             <span class="idx-file">economia.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="global-management.html">
             <span class="idx-name">Global Management</span>
             <span class="idx-file">global-management.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-naranja">POR ENVIAR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="direccion-del-deporte.html">
             <span class="idx-name">Dirección del Deporte</span>
             <span class="idx-file">direccion-del-deporte.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
         </div>
       </section>
@@ -500,22 +509,22 @@
           <a class="idx-card" href="licenciatura-educacion.html">
             <span class="idx-name">Educación</span>
             <span class="idx-file">licenciatura-educacion.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="licenciatura-ciencias-religiosas.html">
             <span class="idx-name">Ciencias Religiosas</span>
             <span class="idx-file">licenciatura-ciencias-religiosas.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="licenciatura-administracion-de-negocios.html">
             <span class="idx-name">Administración de Negocios</span>
             <span class="idx-file">licenciatura-administracion-de-negocios.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">EN REVISIÓN COORDINADOR</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="licenciatura-business-wealth-management.html">
             <span class="idx-name">Business &amp; Wealth Management</span>
             <span class="idx-file">licenciatura-business-wealth-management.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-dev">POR ENVIAR</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-naranja">POR ENVIAR</span><span class="idx-open">Abrir ›</span></span>
           </a>
         </div>
       </section>
@@ -527,27 +536,27 @@
           <a class="idx-card" href="test-vocacional/index.html">
             <span class="idx-name">Test vocacional</span>
             <span class="idx-file">test-vocacional/index.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-morado">PENDIENTE INFORMACIÓN CLIENTE</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="proceso-de-admision.html">
             <span class="idx-name">Proceso de admisión</span>
             <span class="idx-file">proceso-de-admision.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-auth">AUTORIZADA</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-verde">AUTORIZADA</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="fechas-de-examenes.html">
             <span class="idx-name">Fechas de examen</span>
             <span class="idx-file">fechas-de-examenes.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-auth">AUTORIZADA</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-verde">AUTORIZADA</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="revalidacion-equivalencia.html">
             <span class="idx-name">Revalidación y equivalencia</span>
             <span class="idx-file">revalidacion-equivalencia.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">EN REVISIÓN FINAL</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-verde">AUTORIZADA</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="curso-examen-admision.html">
             <span class="idx-name">Curso para examen de admisión</span>
             <span class="idx-file">curso-examen-admision.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-auth">AUTORIZADA</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-verde">AUTORIZADA</span><span class="idx-open">Abrir ›</span></span>
           </a>
         </div>
       </section>
@@ -559,12 +568,12 @@
           <a class="idx-card" href="costos-becas.html">
             <span class="idx-name">Costos y becas</span>
             <span class="idx-file">costos-becas.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-live">SIN ESTATUS</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-blanco">NA</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="apoyos-economicos.html">
             <span class="idx-name">Apoyos económicos</span>
             <span class="idx-file">apoyos-economicos.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-auth">AUTORIZADA</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-verde">AUTORIZADA</span><span class="idx-open">Abrir ›</span></span>
           </a>
         </div>
       </section>
@@ -576,22 +585,22 @@
           <a class="idx-card" href="estudia-con-nosotros.html">
             <span class="idx-name">Estudia con nosotros (Vida universitaria)</span>
             <span class="idx-file">estudia-con-nosotros.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-review">POR APROBAR FINAL</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-azul">EN AJUSTES</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="foraneos.html">
             <span class="idx-name">Estudiantes foráneos</span>
             <span class="idx-file">foraneos.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-auth">AUTORIZADA</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-verde">AUTORIZADA</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="campus-norte.html">
             <span class="idx-name">Campus Norte</span>
             <span class="idx-file">campus-norte.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-auth">AUTORIZADA</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-verde">AUTORIZADA</span><span class="idx-open">Abrir ›</span></span>
           </a>
           <a class="idx-card" href="campus-sur.html">
             <span class="idx-name">Campus Sur</span>
             <span class="idx-file">campus-sur.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-auth">AUTORIZADA</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-verde">AUTORIZADA</span><span class="idx-open">Abrir ›</span></span>
           </a>
         </div>
       </section>
@@ -602,7 +611,7 @@
           <a class="idx-card" href="contacto.html">
             <span class="idx-name">Contacto</span>
             <span class="idx-file">contacto.html</span>
-            <span class="idx-bottom"><span class="idx-pill is-auth">AUTORIZADA</span><span class="idx-open">Abrir ›</span></span>
+            <span class="idx-bottom"><span class="idx-pill xl-verde">AUTORIZADA</span><span class="idx-open">Abrir ›</span></span>
           </a>
         </div>
       </section>
@@ -610,7 +619,7 @@
       <p class="idx-foot">
         <strong>Cómo actualizar este índice:</strong> al crear una página nueva, duplica un bloque
         <code>&lt;a class="idx-card"&gt;</code> dentro del grupo que corresponda (o crea un grupo nuevo),
-        pon su nombre, archivo y estado (<code>is-live</code> / <code>is-dev</code>), y actualiza la
+        pon su nombre, archivo y la etiqueta de la columna E («Aprobado») del Excel de seguimiento, con la clase de su color (<code>xl-verde</code>, <code>xl-amarillo</code>, <code>xl-morado</code>, <code>xl-azul</code>, <code>xl-gris</code>, <code>xl-naranja</code>, <code>xl-rojo</code> o <code>xl-blanco</code>), y actualiza la
         fecha y el conteo de la cabecera. En producción (HubSpot) los slugs cambian; estos enlaces son
         los del entorno de revisión (GitHub Pages) y se abren con el nombre de archivo.
       </p>
