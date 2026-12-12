@@ -1,5 +1,5 @@
 /* =============================================
-   DIRECCIÓN Y ADMINISTRACIÓN DEL DEPORTE — interacciones propias de la página
+   DIRECCIÓN DEL DEPORTE — interacciones propias de la página
    (hereda la lógica del molde de Gastronomía).
    Todo lo de este archivo es opcional: la página funciona completa sin JS.
    El segundo IIFE (carrusel de convenios) no encuentra sus anclas en esta
